@@ -1,0 +1,273 @@
+PRINCE2 IN PRACTICE: PARKRIDE
+Plain-text explanations and dialogue
+Fictional teaching example. Older BM522 themes vocabulary.
+
+
+
+PAGE 1: PRINCE2 in practice
+
+PRINCE2 gives a project clear responsibilities and a way to make decisions. We will follow one fictional e-bike hire scheme.
+
+ParkRide example: ParkRide: the council commissions bikes, docking stations and an app.
+
+SCENARIO DIALOGUE
+
+Priya · Project Manager: We need bikes, stations and an app. Let’s agree who does what.
+
+Rider: I need a safe, easy way to make short trips.
+
+PAGE 2: The three sevens
+
+Principles guide decisions. Themes are areas to keep managing. Processes organise the activities and decisions throughout the project.
+
+ParkRide example: A forecast delay links manage by exception, Progress and Controlling a Stage.
+
+SCENARIO DIALOGUE
+
+Priya · Project Manager: Principles guide our decisions. Themes tell us what to manage.
+
+Team Manager: Processes organise the work. We use all three together.
+
+PAGE 3: The ParkRide example
+
+Illustrative plan: £400,000 over nine months, 50 bikes, five stations and an app. Year-one targets: 1,000 users and 10% fewer short car trips.
+
+ParkRide example: The £60,000 annual hire figure is revenue before operating costs. All figures are fictional.
+
+SCENARIO DIALOGUE
+
+Council Executive: Our fictional delivery budget is £400,000 over nine months.
+
+Priya · Project Manager: After launch, we must check whether people use the bikes and short car trips fall.
+
+Operations Manager: Hire income still has to cover operating costs.
+
+PAGE 4: Roles and accountability
+
+The Executive represents business justification, the Senior User represents user needs and benefits, and the Senior Supplier represents delivery capability. Together they form the Project Board.
+
+ParkRide example: Priya manages daily work within authority. Team Managers lead the agreed delivery work.
+
+SCENARIO DIALOGUE
+
+Executive: I check whether this remains worth the money.
+
+Senior User: I represent the people who will use the service.
+
+Senior Supplier: I represent the people and resources needed to deliver it.
+
+PAGE 5: Principles: justification to stage control
+
+Keep a worthwhile business reason. Apply lessons from experience. Agree clear roles. Plan and authorise one management stage at a time.
+
+ParkRide example: Earlier dock vandalism informs anti-theft design before the Board approves the next stage.
+
+SCENARIO DIALOGUE
+
+Mechanic: An earlier dock was damaged. We should apply that lesson here.
+
+Priya · Project Manager: Let’s review the business reason and our roles before requesting the next stage.
+
+Executive: We will review the evidence before approving more work.
+
+PAGE 6: Principles: exception, products and tailoring
+
+Escalate a forecast beyond agreed limits. Define products and their quality before planning the work. Adapt controls to the project while keeping the principles.
+
+ParkRide example: An agreed weekly email can be a Highlight Report when it contains the required information.
+
+SCENARIO DIALOGUE
+
+Mechanic: We agreed the dock’s requirements before starting the work.
+
+Priya · Project Manager: Our weekly email can be the Highlight Report if it includes the agreed information.
+
+Executive: Tell us early if a forecast goes beyond your agreed limits.
+
+PAGE 7: Themes: justification, people, quality and plans
+
+Business Case: why is it worthwhile? Organisation: who is responsible? Quality: what standard must products meet? Plans: how will we deliver them?
+
+ParkRide example: ParkRide compares costs and benefits, appoints its team, agrees bike tests and plans the next stage.
+
+SCENARIO DIALOGUE
+
+Executive: Why is this investment worthwhile?
+
+Priya · Project Manager: Who is responsible, and what is our delivery plan?
+
+Mechanic: I will test the brakes against our agreed quality requirements.
+
+PAGE 8: Themes: risk, change and progress
+
+Risk concerns uncertainty. Change controls proposed changes and issues. Progress compares results and forecasts with approved plans.
+
+ParkRide example: Possible flooding is a risk. A site that has already flooded needs issue management.
+
+SCENARIO DIALOGUE
+
+Priya · Project Manager: This site might flood. That uncertainty is a risk.
+
+Site Manager: This other site has already flooded. We need to manage the issue.
+
+Executive: Report how it changes the forecast and what decision we need.
+
+PAGE 9: Processes: starting, directing and initiating
+
+Starting up checks whether initiation is worthwhile. Initiating establishes the Business Case, plan and controls. Directing is the Board’s continuing decision-making role.
+
+ParkRide example: Permission to initiate allows investigation and preparation. Delivery needs a further authorisation.
+
+SCENARIO DIALOGUE
+
+Executive: First, check whether initiation is worthwhile.
+
+Priya · Project Manager: Then we establish the Business Case, plans and controls.
+
+Senior User: The Board must authorise the project before full delivery starts.
+
+PAGE 10: Processes: delivery, boundaries and closure
+
+The PM coordinates a stage while teams deliver agreed Work Packages. Stage boundaries support the next investment decision. Closure confirms acceptance, handover and follow-on responsibilities.
+
+ParkRide example: Teams test the dock. Priya reviews evidence. The Board decides whether to authorise the next commitment.
+
+SCENARIO DIALOGUE
+
+Team Manager: We will deliver and test the agreed Work Package.
+
+Priya · Project Manager: I review progress and prepare the next stage or closure recommendation.
+
+Executive: The Board authorises the next commitment and project closure.
+
+PAGE 11: A forecast exception
+
+An exception is a forecast beyond an agreed tolerance. Priya must escalate before the limit is actually exceeded. The Board may request an Exception Plan.
+
+ParkRide example: Stage tolerance allows two weeks of delay, but Priya forecasts three. She assesses options and sends an Exception Report.
+
+SCENARIO DIALOGUE
+
+Team Manager: The stage forecast is now three weeks late.
+
+Priya · Project Manager: Our limit is two weeks. I must send an Exception Report now.
+
+Executive: We will review the options and decide within our authority.
+
+PAGE 12: Spot the project management problem
+
+Unclear requirements need product agreement. Falling demand needs a business review. Forecast breaches need escalation. Flooding that has happened is an issue.
+
+ParkRide example: Ask what happened, which controls apply and who has authority to decide. Capture useful lessons at closure.
+
+SCENARIO DIALOGUE
+
+Mechanic: The requirements are unclear. Let’s agree them before building.
+
+Priya · Project Manager: Which controls apply, and who has authority to decide?
+
+Site Manager: The flood has happened. We need to record and manage the issue.
+
+PAGE 13: Quick quiz
+
+Choose one answer for each question. 1: Which item is a principle? 2: Which process develops the PID? 3: Which theme manages uncertainty?
+
+ParkRide example: Use the three categories as clues. The next page explains the answers.
+
+SCENARIO DIALOGUE
+
+Learner: Which option is a principle, and which is a process?
+
+Tutor: Use what each category means. Choose one answer before checking the explanation.
+
+PAGE 14: Quiz explanations
+
+1: Manage by exception is a principle. 2: Initiating a Project develops the PID. 3: Risk is the theme that addresses uncertainty.
+
+ParkRide example: A possible theft is a risk. If a theft has happened, the team also needs to manage the resulting issue.
+
+SCENARIO DIALOGUE
+
+Tutor: Manage by exception is a principle. Initiating a Project is a process.
+
+Learner: Risk is the theme about uncertainty. I can explain why each answer fits.
+
+PAGE 15: A developed 20-mark answer
+
+Define the concept, explain how it works, apply it to a project and evaluate benefits and limitations. Finish with a justified judgement.
+
+ParkRide example: Trackers may reduce theft exposure, but cost, monitoring and remaining risks still need consideration.
+
+SCENARIO DIALOGUE
+
+Learner: Trackers may reduce theft, but they cost money and need monitoring.
+
+Tutor: Good. Apply the idea, consider benefits and limitations, then justify your judgement.
+
+PAGE 16: Connections across the method
+
+Principles, themes and processes work together. They do not form fixed one-to-one pairs. One forecast can affect plans, risk, change and progress reporting.
+
+ParkRide example: During Controlling a Stage, Priya uses this information to choose corrective action or escalation.
+
+SCENARIO DIALOGUE
+
+Team Manager: The new delay changes our delivery forecast.
+
+Priya · Project Manager: I must review plans, risks and proposed changes together.
+
+Executive: Use that evidence to explain the decision we need.
+
+PAGE 17: Revision recap
+
+Recall all seven principles, seven themes and seven processes. Explain their purposes and use examples. The full lists are in the notes and app.
+
+ParkRide example: Try explaining one ParkRide decision using a principle, a theme and a process.
+
+SCENARIO DIALOGUE
+
+Learner: I can name the seven principles, themes and processes. Are the rows fixed pairs?
+
+Tutor: No. Explain their purposes and use them together in a ParkRide example.
+
+PAGE 18: Sources and terminology
+
+ParkRide is a fictional teaching case. This lesson uses the older BM522 themes vocabulary. PRINCE2 7 uses practices and updates some labels.
+
+ParkRide example: Use your lecturer’s guidance and course materials. Exam date: 9 December 2026, confirmed by Florin.
+
+SCENARIO DIALOGUE
+
+Learner: Is this a real council project, and is it PRINCE2 7?
+
+Tutor: ParkRide is fictional. This lesson follows your older BM522 themes terminology. Check your lecturer’s guidance.
+
+FULL COURSE LISTS
+
+PRINCIPLES
+ - Continued business justification: Keep a worthwhile reason for starting and continuing.: A rival opens. The Board reviews forecast demand, costs and benefits before further investment.
+ - Learn from experience: Seek, record and apply lessons throughout delivery.: Earlier dock vandalism informs anti-theft design. An owner checks whether the response works.
+ - Defined roles and responsibilities: Agree authority and represent business, user and supplier interests.: The Executive owns justification. The Senior User defines user needs. VeloTech represents delivery interests.
+ - Manage by stages: Plan and authorise one management stage at a time.: Illustrative stages: initiation, stations, app pilot and launch. The Board approves the next Stage Plan.
+ - Manage by exception: Delegate within tolerances and escalate forecast breaches.: Stage tolerance is two weeks. Priya forecasts a three-week delay and raises an Exception Report before the limit is exceeded.
+ - Focus on products: Agree what must be delivered and its quality before planning the work.: Describe a dock for ten bikes, its charging performance and app connection, with measurable tests.
+ - Tailor to suit the project environment: Adapt controls to size, risk and circumstances while retaining the principles.: An agreed weekly email serves as the Highlight Report, with the required status, forecasts and decisions.
+
+THEMES
+ - Business Case: Why?: Compare £400,000 delivery cost, operating costs, risks and expected benefits. Illustrative £60,000 annual hire revenue is income, not profit.
+ - Organisation: Who?: Appoint the Board, Priya and team managers. Set communication arrangements for residents, shops and suppliers.
+ - Quality: What standard?: Agree bike safety tests and app response criteria under stated conditions. Ten user testers alone do not prove acceptance.
+ - Plans: How, when and how much?: Maintain a Project Plan and Stage Plans. Use Team Plans where useful and agree resources and dependencies.
+ - Risk: What if?: Assess uncertain theft or vandalism. Assign an owner and choose responses such as trackers and insurance.
+ - Change: What is the impact?: Log a request for a sixth station. Assess scope, cost, time, quality, benefits and risk before the authorised decision.
+ - Progress: Where are we now?: Team Managers send Checkpoint Reports to Priya. Priya sends Highlight Reports to the Board and escalates forecast exceptions.
+
+PROCESSES
+ - Starting up a Project: Executive and PM: Appoint key roles, seek lessons and prepare the Project Brief and Initiation Stage Plan.
+ - Directing a Project: Project Board: Authorise initiation, project, Stage or Exception Plans and closure. Give direction throughout.
+ - Initiating a Project: PM: Develop the PID, detailed Business Case, Project Plan, controls and management strategies.
+ - Controlling a Stage: PM: Authorise Work Packages, review progress, manage issues and risks, report and take corrective action within authority.
+ - Managing Product Delivery: Team Managers: Accept, execute and deliver Work Packages. Carry out quality checks and send Checkpoint Reports.
+ - Managing a Stage Boundary: PM: Report achievements and lessons. Update justification and forecasts, and prepare the next Stage Plan or requested Exception Plan.
+ - Closing a Project: PM, then Board direction: Confirm acceptance and handover, evaluate performance, capture lessons and plan later benefits reviews. Recommend closure for Board authorisation.
+
