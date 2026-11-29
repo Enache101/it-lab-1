@@ -1,7 +1,7 @@
 'use strict';
 // Keep reading inside the app, including an installed iPhone web app.
 (() => {
- const documents = new Set(['BM522_Mock_Exam.pdf','BM522_Mock_Answers.pdf','BM522_12_Questions_With_Clues.pdf','BM522_100_Practice_Questions.pdf']);
+ const documents = new Set(['PRINCE2_ParkRide_Visual_Lesson.pdf','BM522_Mock_Exam.pdf','BM522_Mock_Answers.pdf','BM522_12_Questions_With_Clues.pdf','BM522_100_Practice_Questions.pdf']);
  const dialog = document.createElement('dialog');
  dialog.id = 'pdfReader';
  dialog.setAttribute('aria-labelledby','pdfReaderTitle');
@@ -113,3 +113,4 @@
   event.preventDefault();openReader(anchor);
  });
 })();
+
