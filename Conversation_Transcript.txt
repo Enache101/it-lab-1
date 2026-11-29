@@ -1,0 +1,16 @@
+VOICE CONTRAST SAMPLE
+Uses installed Mac computer voices, not neural dialogue generation.
+
+Narrator: The ParkRide team has a problem. The docking stations may arrive late.
+
+Tom: Priya, I've just heard from the supplier. We're looking at a three week delay.
+
+Priya: Three weeks? Our agreed limit is two. Can we recover any of that time?
+
+Tom: Possibly. Another supplier could help, but it'll cost more.
+
+Executive: Bring us the options, including the cost and risks. We'll decide what to approve.
+
+Priya: Right. I'll raise an exception report now, before we go beyond the limit.
+
+Narrator: That's manage by exception. Priya handles daily work within agreed limits, then refers a forecast breach to the Board.

@@ -1,0 +1,1695 @@
+1
+00:00:00,000 --> 00:00:08,814
+ParkRide is a fictional council project: 50 e-bikes, five stations and an app.
+
+2
+00:00:08,814 --> 00:00:13,123
+Its illustrative budget is £400,000 over nine months.
+
+3
+00:00:13,123 --> 00:00:16,818
+Every example and number in this lesson is invented for learning.
+
+4
+00:00:16,818 --> 00:00:21,553
+The council wants fewer short car trips, not simply more equipment.
+
+5
+00:00:21,553 --> 00:00:26,490
+Executive: Before we buy bikes, show why the town needs this service.
+
+6
+00:00:26,490 --> 00:00:33,595
+Priya, Project Manager: We will compare the options, costs, risks and expected benefits.
+
+7
+00:00:33,595 --> 00:00:38,996
+A project is temporary work organised to deliver agreed products and enable change.
+
+8
+00:00:38,996 --> 00:00:42,097
+Business as usual runs the service afterwards.
+
+9
+00:00:42,097 --> 00:00:45,954
+Is maintaining the bikes every week the same as setting up the scheme?
+
+10
+00:00:45,954 --> 00:00:46,443
+No.
+
+11
+00:00:46,443 --> 00:00:48,825
+Establishing the scheme is the project.
+
+12
+00:00:48,825 --> 00:00:52,275
+Routine maintenance belongs to ongoing operations.
+
+13
+00:00:52,275 --> 00:00:59,696
+Screening means checking proposals before committing to them.
+
+14
+00:00:59,696 --> 00:01:04,928
+First apply mandatory conditions, such as safety and legal compliance.
+
+15
+00:01:04,928 --> 00:01:07,156
+Then compare eligible options.
+
+16
+00:01:07,156 --> 00:01:10,049
+A checklist asks whether each condition is met.
+
+17
+00:01:10,049 --> 00:01:14,927
+A weighted scoring model gives more importance to the criteria that matter most.
+
+18
+00:01:14,927 --> 00:01:17,530
+Executive: Safety is essential.
+
+19
+00:01:17,530 --> 00:01:20,203
+An unsafe option cannot win by being cheap.
+
+20
+00:01:20,203 --> 00:01:27,854
+Priya: For eligible options, let us weight strategic fit at 60% and affordability at 40%.
+
+21
+00:01:27,854 --> 00:01:32,500
+A scores 4 and 2; B scores 3 and 4, all out of five.
+
+22
+00:01:32,500 --> 00:01:39,873
+Weighted score: A = 0.6 × 4 + 0.4 × 2 = 3.2.
+
+23
+00:01:39,873 --> 00:01:46,156
+B = 0.6 × 3 + 0.4 × 4 = 3.4.
+
+24
+00:01:46,156 --> 00:01:48,676
+B ranks higher under these assumptions.
+
+25
+00:01:48,676 --> 00:01:52,159
+Scores and weights need evidence and sensitivity checks.
+
+26
+00:01:52,159 --> 00:01:55,562
+Does the highest score guarantee a successful project?
+
+27
+00:01:55,562 --> 00:01:56,051
+No.
+
+28
+00:01:56,051 --> 00:01:57,887
+Ratings can be subjective.
+
+29
+00:01:57,887 --> 00:02:03,692
+Check mandatory conditions, feasibility and how the ranking changes with assumptions.
+
+30
+00:02:03,692 --> 00:02:14,898
+Net present value, or NPV, compares the investment now with future cash flows adjusted for their timing.
+
+31
+00:02:14,898 --> 00:02:21,413
+An illustrative £10,000 investment returns £6,000 at the end of each of two years.
+
+32
+00:02:21,413 --> 00:02:31,423
+At a 10% discount rate, the present values are about £5,455 and £4,959.
+
+33
+00:02:31,423 --> 00:02:37,637
+Executive: Six thousand pounds next year is not the same as six thousand available today.
+
+34
+00:02:37,637 --> 00:02:46,786
+Priya: After discounting both returns and subtracting £10,000, NPV is approximately £413.
+
+35
+00:02:46,786 --> 00:03:01,753
+NPV = −10,000 + 6,000/1.10 + 6,000/1.10² ≈ £413.
+
+36
+00:03:01,753 --> 00:03:06,643
+A positive forecast supports the financial case at the chosen discount rate.
+
+37
+00:03:06,643 --> 00:03:11,092
+It does not guarantee those cash flows or measure every social benefit.
+
+38
+00:03:11,092 --> 00:03:14,228
+What if fewer riders use the bikes than forecast?
+
+39
+00:03:14,228 --> 00:03:16,146
+Income and NPV may fall.
+
+40
+00:03:16,146 --> 00:03:20,158
+Test lower-adoption scenarios before relying on the base case.
+
+41
+00:03:20,158 --> 00:03:26,278
+An output is what the project produces.
+
+42
+00:03:26,278 --> 00:03:28,567
+An outcome is the change from using it.
+
+43
+00:03:28,567 --> 00:03:32,018
+A benefit is a measurable improvement someone values.
+
+44
+00:03:32,018 --> 00:03:35,230
+The bikes and app do not prove that traffic has fallen.
+
+45
+00:03:35,230 --> 00:03:39,397
+The council must measure use and changed travel against a baseline.
+
+46
+00:03:39,397 --> 00:03:43,709
+Tom, Engineer: We delivered bikes, stations and an app.
+
+47
+00:03:43,709 --> 00:03:45,008
+Those are outputs.
+
+48
+00:03:45,008 --> 00:03:48,690
+Rider: I now cycle to the shops instead of driving.
+
+49
+00:03:48,690 --> 00:03:51,078
+That changed behaviour is an outcome.
+
+50
+00:03:51,078 --> 00:03:55,747
+Operations Manager: A measured fall in short car trips is a benefit.
+
+51
+00:03:55,747 --> 00:04:02,030
+A disbenefit is an expected negative consequence, such as the loss of some parking spaces.
+
+52
+00:04:02,030 --> 00:04:06,304
+Record it in the Business Case rather than hiding it as an uncertain risk.
+
+53
+00:04:06,304 --> 00:04:11,868
+Is £60,000 of annual hire revenue the same as £60,000 profit?
+
+54
+00:04:11,868 --> 00:04:12,357
+No.
+
+55
+00:04:12,357 --> 00:04:16,830
+Operating, maintenance and other applicable costs must be considered.
+
+56
+00:04:16,830 --> 00:04:20,112
+The illustrative revenue figure is income before costs.
+
+57
+00:04:20,112 --> 00:04:27,916
+A methodology gives people a shared way to organise work and decisions.
+
+58
+00:04:27,916 --> 00:04:31,967
+PRINCE2 is a project management method with governance and control.
+
+59
+00:04:31,967 --> 00:04:34,824
+Waterfall is a sequential delivery approach.
+
+60
+00:04:34,824 --> 00:04:37,242
+Agile is a broad adaptive approach.
+
+61
+00:04:37,242 --> 00:04:40,724
+Scrum is a framework, and Kanban manages flow.
+
+62
+00:04:40,724 --> 00:04:43,127
+PMBOK is a body-of-knowledge guide.
+
+63
+00:04:43,127 --> 00:04:49,339
+Priya: Choose according to our uncertainty, risks, constraints and need for feedback.
+
+64
+00:04:49,339 --> 00:04:56,225
+Executive: Tell me who decides, how we see progress and how the approach helps us deliver value.
+
+65
+00:04:56,225 --> 00:04:58,407
+These terms are not interchangeable.
+
+66
+00:04:58,407 --> 00:05:03,597
+PRINCE2 can govern projects that use sequential, adaptive or hybrid delivery.
+
+67
+00:05:03,597 --> 00:05:05,746
+No method guarantees success.
+
+68
+00:05:05,746 --> 00:05:09,463
+Does using Agile mean there is no planning or budget control?
+
+69
+00:05:09,463 --> 00:05:09,952
+No.
+
+70
+00:05:09,952 --> 00:05:17,814
+Adaptive work still needs goals, priorities, funding limits, quality criteria and regular inspection.
+
+71
+00:05:17,814 --> 00:05:32,665
+For this example, the dock design is sufficiently stable to use a sequential approach: agree requirements, complete the design, build, test and hand over.
+
+72
+00:05:32,665 --> 00:05:34,977
+Work depends on earlier decisions.
+
+73
+00:05:34,977 --> 00:05:39,701
+The team still needs reviews, risk management and controlled changes.
+
+74
+00:05:39,701 --> 00:05:44,385
+Tom: We must agree the foundation design before installing these docks.
+
+75
+00:05:44,385 --> 00:05:48,518
+Priya: A late change could mean removing concrete and rebuilding.
+
+76
+00:05:48,518 --> 00:05:50,308
+Assess it before approving it.
+
+77
+00:05:50,308 --> 00:05:53,642
+Linear-sequential delivery is often called Waterfall.
+
+78
+00:05:53,642 --> 00:05:58,633
+Strengths include clear milestones and suitability for stable requirements.
+
+79
+00:05:58,633 --> 00:06:02,432
+A weakness is the cost of learning late when assumptions were wrong.
+
+80
+00:06:02,432 --> 00:06:06,218
+What clue suggests sequential delivery in an exam question?
+
+81
+00:06:06,218 --> 00:06:09,888
+One delivery step follows completion of the previous step.
+
+82
+00:06:09,888 --> 00:06:13,278
+Check the whole scenario rather than relying on one word.
+
+83
+00:06:13,278 --> 00:06:21,837
+The team does not yet know which booking screen riders will find easiest.
+
+84
+00:06:21,837 --> 00:06:28,689
+It builds a small usable feature, asks riders to try it, and changes priorities using feedback.
+
+85
+00:06:28,689 --> 00:06:30,850
+Iteration refines the solution.
+
+86
+00:06:30,850 --> 00:06:33,116
+Increments add usable capability.
+
+87
+00:06:33,116 --> 00:06:37,497
+Aisha, Developer: Please book a bike with this working version.
+
+88
+00:06:37,497 --> 00:06:41,319
+Rider: I cannot tell which station has available bikes.
+
+89
+00:06:41,319 --> 00:06:45,572
+Aisha: We will inspect that feedback and improve the next version.
+
+90
+00:06:45,572 --> 00:06:49,405
+Adaptive delivery enables early learning and usable results.
+
+91
+00:06:49,405 --> 00:06:53,181
+It requires stakeholder involvement and scope trade-offs.
+
+92
+00:06:53,181 --> 00:06:56,399
+A fixed budget does not allow unlimited features.
+
+93
+00:06:56,399 --> 00:07:00,568
+Why show working software instead of only a written description?
+
+94
+00:07:00,568 --> 00:07:03,772
+People can discover practical problems through use.
+
+95
+00:07:03,772 --> 00:07:07,843
+Feedback helps the team improve before committing to the full solution.
+
+96
+00:07:07,843 --> 00:07:14,985
+For the app, the Product Owner orders the Product Backlog.
+
+97
+00:07:14,985 --> 00:07:19,294
+Developers select and plan work with a Sprint Goal during Sprint Planning.
+
+98
+00:07:19,294 --> 00:07:22,381
+The Scrum Master supports Scrum effectiveness.
+
+99
+00:07:22,381 --> 00:07:27,468
+A Sprint lasts one month or less; this fictional team chooses two weeks.
+
+100
+00:07:27,468 --> 00:07:31,752
+Product Owner: Bike booking has priority over loyalty points.
+
+101
+00:07:31,752 --> 00:07:36,156
+Aisha, Developer: Our Sprint Goal is a usable booking feature.
+
+102
+00:07:36,156 --> 00:07:38,445
+We will inspect progress each day.
+
+103
+00:07:38,445 --> 00:07:42,856
+Scrum Master: Let us remove obstacles and improve how we work.
+
+104
+00:07:42,856 --> 00:07:47,545
+The Daily Scrum helps Developers inspect progress towards the Sprint Goal.
+
+105
+00:07:47,545 --> 00:07:50,879
+A Sprint Review inspects results with stakeholders.
+
+106
+00:07:50,879 --> 00:07:53,854
+A Retrospective improves team effectiveness.
+
+107
+00:07:53,854 --> 00:07:56,956
+A usable Increment must meet the Definition of Done.
+
+108
+00:07:56,956 --> 00:08:01,346
+Is the Daily Scrum a meeting where the manager assigns everyone tasks?
+
+109
+00:08:01,346 --> 00:08:01,836
+No.
+
+110
+00:08:01,836 --> 00:08:07,353
+It is an event for Developers to inspect progress and adapt their plan towards the Sprint Goal.
+
+111
+00:08:07,353 --> 00:08:15,516
+The maintenance team receives a continuing stream of tasks.
+
+112
+00:08:15,516 --> 00:08:23,994
+It visualises work, agrees workflow policies, controls work in progress and actively manages blocked or ageing items.
+
+113
+00:08:23,994 --> 00:08:26,956
+It pulls new work when capacity exists.
+
+114
+00:08:26,956 --> 00:08:30,140
+A board alone does not establish effective Kanban.
+
+115
+00:08:30,140 --> 00:08:33,163
+Tom: Two repairs are already in progress.
+
+116
+00:08:33,163 --> 00:08:34,872
+Our agreed limit is two.
+
+117
+00:08:34,872 --> 00:08:39,100
+Mechanic: I will help finish a repair before pulling another task.
+
+118
+00:08:39,100 --> 00:08:41,589
+Kanban focuses on the flow of value.
+
+119
+00:08:41,589 --> 00:08:46,653
+Monitor work in progress, throughput, work-item age and cycle time.
+
+120
+00:08:46,653 --> 00:08:53,494
+It can expose bottlenecks, but poorly chosen limits or ignored policies can leave problems unresolved.
+
+121
+00:08:53,494 --> 00:08:56,270
+Must Kanban always use two-week Sprints?
+
+122
+00:08:56,270 --> 00:08:56,759
+No.
+
+123
+00:08:56,759 --> 00:08:59,017
+Kanban does not require Sprints.
+
+124
+00:08:59,017 --> 00:09:03,389
+Teams can combine practices when they understand the purpose of each.
+
+125
+00:09:03,389 --> 00:09:13,213
+ParkRide combines sequential installation work with iterative app delivery.
+
+126
+00:09:13,213 --> 00:09:16,599
+The Board still controls funding and stage decisions.
+
+127
+00:09:16,599 --> 00:09:24,241
+App iterations and installation activities must fit shared dependencies, quality requirements and the launch plan.
+
+128
+00:09:24,241 --> 00:09:26,725
+Priya: Build the docks in sequence.
+
+129
+00:09:26,725 --> 00:09:29,293
+Improve the app through feedback cycles.
+
+130
+00:09:29,293 --> 00:09:32,677
+Tom: The app must connect to the docks we install.
+
+131
+00:09:32,677 --> 00:09:36,663
+Aisha: We need an agreed interface and integration tests.
+
+132
+00:09:36,663 --> 00:09:39,221
+Hybrid combines delivery approaches.
+
+133
+00:09:39,221 --> 00:09:48,012
+It can fit different types of work, but coordination becomes harder if teams use incompatible commitments or report progress differently.
+
+134
+00:09:48,012 --> 00:09:52,669
+Does a two-week Sprint automatically equal a PRINCE2 management stage?
+
+135
+00:09:52,669 --> 00:09:53,158
+No.
+
+136
+00:09:53,158 --> 00:09:55,726
+A management stage is a governance interval.
+
+137
+00:09:55,726 --> 00:10:00,337
+It may contain several delivery iterations or specialist activities.
+
+138
+00:10:00,337 --> 00:10:22,979
+Remember the seven older-course PRINCE2 principles: continued business justification; learn from experience; defined roles and responsibilities; manage by stages; manage by exception; focus on products; tailor to suit the project environment.
+
+139
+00:10:22,979 --> 00:10:25,418
+Each should influence real decisions.
+
+140
+00:10:25,418 --> 00:10:28,427
+Executive: A rival service has opened.
+
+141
+00:10:28,427 --> 00:10:30,763
+Is further spending still worthwhile?
+
+142
+00:10:30,763 --> 00:10:35,261
+Tom: Earlier vandalism tells us to reconsider dock security.
+
+143
+00:10:35,261 --> 00:10:41,194
+Priya: We will apply the lessons, review the case and request approval for the next stage.
+
+144
+00:10:41,194 --> 00:10:46,097
+For each principle, connect its meaning to an action, an owner and an effect.
+
+145
+00:10:46,097 --> 00:10:49,639
+Documents alone do not prove that the principle is followed.
+
+146
+00:10:49,639 --> 00:10:53,709
+Tailoring simplifies proportionately while keeping the principles.
+
+147
+00:10:53,709 --> 00:10:56,114
+Name two principles shown in the scene.
+
+148
+00:10:56,114 --> 00:10:59,938
+Continued business justification and learn from experience.
+
+149
+00:10:59,938 --> 00:11:03,815
+Stage authorisation also illustrates manage by stages.
+
+150
+00:11:03,815 --> 00:11:12,014
+The Project Board brings together business, user and supplier interests.
+
+151
+00:11:12,014 --> 00:11:17,095
+The Executive owns business justification and overall project accountability.
+
+152
+00:11:17,095 --> 00:11:20,135
+The Senior User represents needs and benefits.
+
+153
+00:11:20,135 --> 00:11:23,628
+The Senior Supplier represents delivery capability.
+
+154
+00:11:23,628 --> 00:11:27,994
+Priya manages daily work; Team Managers lead agreed delivery.
+
+155
+00:11:27,994 --> 00:11:31,258
+Executive: I am answerable for the investment.
+
+156
+00:11:31,258 --> 00:11:35,312
+Senior User: Riders need a safe and accessible service.
+
+157
+00:11:35,312 --> 00:11:39,781
+Senior Supplier: We must supply the skills and resources to deliver it.
+
+158
+00:11:39,781 --> 00:11:45,900
+Priya: Agree responsibilities before work starts, and review them when people change.
+
+159
+00:11:45,900 --> 00:11:49,336
+Project Support helps with administration and records.
+
+160
+00:11:49,336 --> 00:11:54,421
+Project Assurance checks on behalf of the Board independently of the Project Manager.
+
+161
+00:11:54,421 --> 00:12:00,368
+A PMO has the authority its mandate gives it; it does not automatically replace the Board.
+
+162
+00:12:00,368 --> 00:12:05,190
+Can Priya independently assure her own project management on behalf of the Board?
+
+163
+00:12:05,190 --> 00:12:05,679
+No.
+
+164
+00:12:05,679 --> 00:12:12,058
+Keep Project Assurance independent of the management work being assured, including on a small project.
+
+165
+00:12:12,058 --> 00:12:28,209
+Older BM522 materials use seven themes: Business Case, Organisation, Quality, Plans, Risk, Change and Progress.
+
+166
+00:12:28,209 --> 00:12:36,057
+They ask why, who, what standard, how and when, what if, what is the impact, and where are we now.
+
+167
+00:12:36,057 --> 00:12:37,983
+They need continuing attention.
+
+168
+00:12:37,983 --> 00:12:40,874
+Priya: A dock delay changes our plan.
+
+169
+00:12:40,874 --> 00:12:45,055
+It may also change risks, cost and expected benefits.
+
+170
+00:12:45,055 --> 00:12:50,096
+Executive: Bring those effects together so we can make an informed decision.
+
+171
+00:12:50,096 --> 00:12:58,560
+PRINCE2 7 uses practices, including organizing and issues, with updated terminology and an explicit people element.
+
+172
+00:12:58,560 --> 00:13:00,732
+Use the edition named in the question.
+
+173
+00:13:00,732 --> 00:13:04,885
+The older course names are retained in the 100-question companion.
+
+174
+00:13:04,885 --> 00:13:08,497
+Does each principle match only one theme and one process?
+
+175
+00:13:08,497 --> 00:13:08,987
+No.
+
+176
+00:13:08,987 --> 00:13:10,889
+These are interacting elements.
+
+177
+00:13:10,889 --> 00:13:15,650
+One decision can involve several principles, themes and processes.
+
+178
+00:13:15,650 --> 00:13:29,782
+Product-based planning starts by agreeing the overall project product, breaking it into products, writing Product Descriptions and mapping product dependencies.
+
+179
+00:13:29,782 --> 00:13:34,517
+Then estimate activities, resources, costs and durations.
+
+180
+00:13:34,517 --> 00:13:39,256
+A product breakdown shows what; a product flow shows dependencies.
+
+181
+00:13:39,256 --> 00:13:44,776
+Tom: This dock must hold ten bikes and meet agreed charging and safety criteria.
+
+182
+00:13:44,776 --> 00:13:48,959
+Aisha: Its connection to the app also needs a measurable test.
+
+183
+00:13:48,959 --> 00:13:52,744
+Priya: Now we can identify the work and resources needed.
+
+184
+00:13:52,744 --> 00:14:02,170
+The Project Plan gives the overall view; Stage Plans give detail for management stages; optional Team Plans help teams organise delivery.
+
+185
+00:14:02,170 --> 00:14:04,158
+A plan includes more than dates.
+
+186
+00:14:04,158 --> 00:14:10,521
+Work Packages agree products, checks, constraints, tolerances and reporting.
+
+187
+00:14:10,521 --> 00:14:13,622
+Why is a list of tasks insufficient on its own?
+
+188
+00:14:13,622 --> 00:14:17,523
+People may complete activities yet produce the wrong result.
+
+189
+00:14:17,523 --> 00:14:22,390
+Agree products, quality and acceptance before estimating their delivery.
+
+190
+00:14:22,390 --> 00:14:29,659
+Agree what good means before production.
+
+191
+00:14:29,659 --> 00:14:37,313
+A Product Description states quality criteria, allowed tolerances, checking methods and responsibilities.
+
+192
+00:14:37,313 --> 00:14:43,104
+The Quality Register records planned and completed quality activities and links to evidence.
+
+193
+00:14:43,104 --> 00:14:46,275
+Different products need suitable different checks.
+
+194
+00:14:46,275 --> 00:14:49,287
+Tom: This brake failed its agreed test.
+
+195
+00:14:49,287 --> 00:14:51,065
+We must fix it and retest.
+
+196
+00:14:51,065 --> 00:14:58,520
+Senior User: Test evidence helps, but the authorised approval and acceptance decisions still need recording.
+
+197
+00:14:58,520 --> 00:15:01,707
+Quality planning defines requirements and checks.
+
+198
+00:15:01,707 --> 00:15:04,057
+Quality control checks products.
+
+199
+00:15:04,057 --> 00:15:11,362
+Independent quality assurance checks organisational quality arrangements; Project Assurance supports the Board.
+
+200
+00:15:11,362 --> 00:15:17,784
+A review can use a chair, presenter, reviewer and administrator, with follow-up actions.
+
+201
+00:15:17,784 --> 00:15:22,105
+Does a passed test prove that every required approval has been obtained?
+
+202
+00:15:22,105 --> 00:15:22,594
+No.
+
+203
+00:15:22,594 --> 00:15:29,681
+Quality evidence, product approval and project acceptance are related but distinct records and decisions.
+
+204
+00:15:29,681 --> 00:15:38,263
+A fishbone diagram organises possible causes for investigation.
+
+205
+00:15:38,263 --> 00:15:42,828
+A Pareto chart ranks defect categories using observed counts.
+
+206
+00:15:42,828 --> 00:15:48,217
+A control chart monitors a repeated process using statistically derived limits.
+
+207
+00:15:48,217 --> 00:15:51,242
+Each tool should lead to an evidence-based decision.
+
+208
+00:15:51,242 --> 00:15:53,789
+Aisha: The app fails repeatedly.
+
+209
+00:15:53,789 --> 00:15:59,003
+Let us investigate software, device, process and training causes.
+
+210
+00:15:59,003 --> 00:16:03,067
+Priya: Rank the recorded failures so we can prioritise.
+
+211
+00:16:03,067 --> 00:16:08,131
+For a stable repeated measure, investigate unusual variation over time.
+
+212
+00:16:08,131 --> 00:16:10,409
+A fishbone does not prove a cause.
+
+213
+00:16:10,409 --> 00:16:14,614
+A Pareto chart does not guarantee an 80/20 split.
+
+214
+00:16:14,614 --> 00:16:19,501
+Statistical control limits differ from customer specification limits.
+
+215
+00:16:19,501 --> 00:16:23,823
+A simple checklist can be more proportionate for a small one-off check.
+
+216
+00:16:23,823 --> 00:16:26,749
+Which tool helps organise possible causes?
+
+217
+00:16:26,749 --> 00:16:29,515
+A fishbone or cause-and-effect diagram.
+
+218
+00:16:29,515 --> 00:16:33,998
+Verify the suspected causes using evidence before choosing the fix.
+
+219
+00:16:33,998 --> 00:16:41,616
+Risk is uncertainty that could affect objectives.
+
+220
+00:16:41,616 --> 00:16:45,187
+Threats can harm them; opportunities can help them.
+
+221
+00:16:45,187 --> 00:16:48,579
+Describe the cause, uncertain event and effect.
+
+222
+00:16:48,579 --> 00:16:56,558
+Identify risks through interviews, brainstorming, lessons, expert input or structured methods such as Delphi.
+
+223
+00:16:56,558 --> 00:17:01,422
+Priya: Because this site is beside the river, flooding may delay installation.
+
+224
+00:17:01,422 --> 00:17:05,595
+Tom: I will check the exposure and possible site protection.
+
+225
+00:17:05,595 --> 00:17:13,747
+Older PRINCE2 procedure: identify, assess, plan responses and implement them, with communication throughout.
+
+226
+00:17:13,747 --> 00:17:18,103
+Assess probability, impact, timing and overall exposure.
+
+227
+00:17:18,103 --> 00:17:25,950
+The Risk Register records each risk, owner, responses and status; the strategy defines how risk is managed.
+
+228
+00:17:25,950 --> 00:17:30,015
+What is the difference between Delphi and an ordinary group discussion?
+
+229
+00:17:30,015 --> 00:17:38,074
+Delphi uses structured rounds of expert input, usually anonymously, with feedback between rounds to develop judgement.
+
+230
+00:17:38,074 --> 00:17:49,082
+Threat responses can include avoid, reduce, fallback, transfer, accept or share.
+
+231
+00:17:49,082 --> 00:17:55,771
+Opportunities can be exploited, enhanced, shared or rejected under the older course vocabulary.
+
+232
+00:17:55,771 --> 00:17:59,417
+Choose proportionate responses and check their effectiveness.
+
+233
+00:17:59,417 --> 00:18:02,900
+Priya: A backup supplier may reduce delay risk.
+
+234
+00:18:02,900 --> 00:18:05,958
+Tom: But its parts may not fit our docks.
+
+235
+00:18:05,958 --> 00:18:08,142
+We must assess that new risk too.
+
+236
+00:18:08,142 --> 00:18:13,508
+Executive: Tell us what remains, who owns it and what the response costs.
+
+237
+00:18:13,508 --> 00:18:19,684
+The risk owner is accountable for managing a risk; a risk actionee carries out a response task.
+
+238
+00:18:19,684 --> 00:18:22,484
+Residual risk remains after a response.
+
+239
+00:18:22,484 --> 00:18:24,863
+Secondary risk is created by it.
+
+240
+00:18:24,863 --> 00:18:30,879
+A risk budget funds authorised responses; it is not permission for uncontrolled spending.
+
+241
+00:18:30,879 --> 00:18:34,190
+Does insurance remove every consequence of theft?
+
+242
+00:18:34,190 --> 00:18:34,679
+No.
+
+243
+00:18:34,679 --> 00:18:41,333
+It may transfer some financial consequences, while service disruption and other exposure remain.
+
+244
+00:18:41,333 --> 00:18:48,394
+The site might flood: uncertainty, managed as risk.
+
+245
+00:18:48,394 --> 00:18:52,190
+The site has flooded: a present event needing issue management.
+
+246
+00:18:52,190 --> 00:18:58,345
+An issue can be a request for change, an off-specification, or a problem or concern.
+
+247
+00:18:58,345 --> 00:19:01,273
+Record what has happened and assess the effects.
+
+248
+00:19:01,273 --> 00:19:04,610
+Tom: Water has reached the installation site.
+
+249
+00:19:04,610 --> 00:19:06,608
+Work cannot continue safely.
+
+250
+00:19:06,608 --> 00:19:11,855
+Priya: Log the issue, assess options and tell me what it does to our forecast.
+
+251
+00:19:11,855 --> 00:19:16,548
+An off-specification means an agreed requirement is missing or cannot be met.
+
+252
+00:19:16,548 --> 00:19:20,010
+A request for change proposes changing a baseline.
+
+253
+00:19:20,010 --> 00:19:26,096
+A flooded site is a problem or concern; it is not automatically a request for extra scope.
+
+254
+00:19:26,096 --> 00:19:30,193
+Should a failed brake test be hidden by changing the specification?
+
+255
+00:19:30,193 --> 00:19:30,682
+No.
+
+256
+00:19:30,682 --> 00:19:37,685
+Record the shortfall, assess corrective action or an authorised concession, and retain the decision history.
+
+257
+00:19:37,685 --> 00:19:45,245
+A baseline is an approved reference version.
+
+258
+00:19:45,245 --> 00:19:55,812
+In the older procedure, capture the request, examine its impacts, propose options, obtain an authorised decision and implement the agreed response.
+
+259
+00:19:55,812 --> 00:20:03,152
+Assess scope, quality, time, cost, benefits and risk, including cumulative effects.
+
+260
+00:20:03,152 --> 00:20:06,634
+Shopkeeper: Could you add a station outside my shop?
+
+261
+00:20:06,634 --> 00:20:13,728
+Priya: We must assess land, installation, access, maintenance and benefits before a decision.
+
+262
+00:20:13,728 --> 00:20:18,757
+Executive: A change budget alone does not make every request acceptable.
+
+263
+00:20:18,757 --> 00:20:21,484
+The Daily Log supports informal matters.
+
+264
+00:20:21,484 --> 00:20:26,380
+The Issue Register tracks formal issues; an Issue Report provides detail.
+
+265
+00:20:26,380 --> 00:20:29,958
+A Change Authority may decide within explicit limits.
+
+266
+00:20:29,958 --> 00:20:34,545
+Preserve approved versions and decision records through configuration management.
+
+267
+00:20:34,545 --> 00:20:39,401
+If the change does not delay launch, can the team skip recording approval?
+
+268
+00:20:39,401 --> 00:20:39,890
+No.
+
+269
+00:20:39,890 --> 00:20:47,113
+Assess and record the actual effects, authorised decision and necessary updates even if the date stays the same.
+
+270
+00:20:47,113 --> 00:20:58,238
+Changing an approved project requirement and helping people adopt a new way of working are connected but different tasks.
+
+271
+00:20:58,238 --> 00:21:08,423
+For adoption, identify affected groups, explain the reason, involve them, train them, provide support and check whether behaviour changes.
+
+272
+00:21:08,423 --> 00:21:13,313
+Operations Manager: Staff will need to maintain docks and support riders.
+
+273
+00:21:13,313 --> 00:21:21,846
+Priya: Sponsors need costs and decisions; technicians need detailed instructions; riders need demonstrations and help.
+
+274
+00:21:21,846 --> 00:21:25,203
+Rider: Please let us try the app before launch.
+
+275
+00:21:25,203 --> 00:21:28,805
+A stakeholder can affect the project or be affected by it.
+
+276
+00:21:28,805 --> 00:21:31,883
+Review influence and information needs over time.
+
+277
+00:21:31,883 --> 00:21:38,619
+A communication plan should state audience, purpose, method, timing, owner and feedback.
+
+278
+00:21:38,619 --> 00:21:43,939
+A power-interest grid supports judgement; people can move between categories.
+
+279
+00:21:43,939 --> 00:21:48,421
+Why might a single identical email be ineffective for every stakeholder?
+
+280
+00:21:48,421 --> 00:21:53,531
+Different people need different detail, actions and opportunities to respond.
+
+281
+00:21:53,531 --> 00:21:57,026
+Check understanding rather than merely counting messages.
+
+282
+00:21:57,026 --> 00:22:04,423
+The Board gives Priya defined authority and tolerances.
+
+283
+00:22:04,423 --> 00:22:07,983
+Team Managers report to Priya through Checkpoint Reports.
+
+284
+00:22:07,983 --> 00:22:11,025
+Priya reports to the Board through Highlight Reports.
+
+285
+00:22:11,025 --> 00:22:15,723
+Forecast a breach early and refer it to the management level that has authority.
+
+286
+00:22:15,723 --> 00:22:19,733
+Tom: We now forecast the stage finishing three weeks late.
+
+287
+00:22:19,733 --> 00:22:22,380
+Priya: My allowed delay is two weeks.
+
+288
+00:22:22,380 --> 00:22:24,845
+I must raise an Exception Report now.
+
+289
+00:22:24,845 --> 00:22:27,750
+Executive: We will consider options.
+
+290
+00:22:27,750 --> 00:22:31,049
+A breach of our own project limits goes above the Board.
+
+291
+00:22:31,049 --> 00:22:39,179
+Older PRINCE2 uses six performance aspects: time, cost, quality, scope, benefits and risk.
+
+292
+00:22:39,179 --> 00:22:42,836
+PRINCE2 7 adds sustainability as a seventh aspect.
+
+293
+00:22:42,836 --> 00:22:49,723
+A report explains the exception; a requested and approved Exception Plan replaces the affected plan.
+
+294
+00:22:49,723 --> 00:22:53,069
+A Work Package breach is first referred to the PM.
+
+295
+00:22:53,069 --> 00:22:56,702
+Should Priya wait until the stage is actually three weeks late?
+
+296
+00:22:56,702 --> 00:22:57,191
+No.
+
+297
+00:22:57,191 --> 00:22:59,782
+Escalation is triggered by the forecast.
+
+298
+00:22:59,782 --> 00:23:02,150
+Scheduled reporting must not delay it.
+
+299
+00:23:02,150 --> 00:23:09,919
+A dependency means one task relies on another.
+
+300
+00:23:09,919 --> 00:23:17,649
+The critical path is the longest-duration path through the logical network and determines the earliest finish under its assumptions.
+
+301
+00:23:17,649 --> 00:23:21,924
+Resource shortages can make a logically possible schedule infeasible.
+
+302
+00:23:21,924 --> 00:23:25,528
+Tom: Two parallel paths take eight and eleven days.
+
+303
+00:23:25,528 --> 00:23:29,742
+Priya: A two-day delay to the eight-day path makes it ten days.
+
+304
+00:23:29,742 --> 00:23:32,745
+The eleven-day path still determines the finish.
+
+305
+00:23:32,745 --> 00:23:38,845
+Tom: But if both need our only electrician, we must also resolve that resource conflict.
+
+306
+00:23:38,845 --> 00:23:46,682
+PERT expected duration = (optimistic + 4 × most likely + pessimistic) ÷ 6.
+
+307
+00:23:46,682 --> 00:23:50,842
+For 2, 5 and 8 days, the result is 5 days.
+
+308
+00:23:50,842 --> 00:23:51,935
+It is an estimate.
+
+309
+00:23:51,935 --> 00:23:58,370
+A work breakdown structure organises work; it does not itself establish a feasible schedule.
+
+310
+00:23:58,370 --> 00:24:01,564
+Does every delayed activity delay the whole project?
+
+311
+00:24:01,564 --> 00:24:02,053
+No.
+
+312
+00:24:02,053 --> 00:24:08,659
+Check the critical path, available float, constraints and resources before predicting the effect.
+
+313
+00:24:08,659 --> 00:24:18,356
+Planned value, PV, is the budgeted value of work scheduled.
+
+314
+00:24:18,356 --> 00:24:23,055
+Earned value, EV, is the budgeted value of work performed.
+
+315
+00:24:23,055 --> 00:24:26,947
+Actual cost, AC, is what that work cost.
+
+316
+00:24:26,947 --> 00:24:30,447
+Compare achievement with spending, not spending alone.
+
+317
+00:24:30,447 --> 00:24:39,282
+Priya: We planned £120,000 of work, earned £80,000 of value and spent £100,000.
+
+318
+00:24:39,282 --> 00:24:45,310
+Executive: Spending below the plan does not mean we are doing well if we delivered much less work.
+
+319
+00:24:45,310 --> 00:24:50,092
+CPI = EV/AC = 0.80.
+
+320
+00:24:50,092 --> 00:24:55,331
+SPI = EV/PV ≈ 0.67.
+
+321
+00:24:55,331 --> 00:25:01,361
+Cost variance = EV − AC = −£20,000.
+
+322
+00:25:01,361 --> 00:25:05,780
+These indicate poorer cost efficiency and less earned progress than planned.
+
+323
+00:25:05,780 --> 00:25:09,347
+SPI is not a direct percentage of calendar delay.
+
+324
+00:25:09,347 --> 00:25:12,390
+What should the manager do after seeing these measures?
+
+325
+00:25:12,390 --> 00:25:21,668
+Investigate causes, review risks and forecasts, assess corrective options and escalate if a delegated limit is forecast to be breached.
+
+326
+00:25:21,668 --> 00:25:28,822
+The project mandate starts the request.
+
+327
+00:25:28,822 --> 00:25:36,994
+Starting up a Project appoints key roles, seeks lessons and develops enough information to judge whether initiation is worthwhile.
+
+328
+00:25:36,994 --> 00:25:42,589
+The Project Brief includes the project definition, outline Business Case and approach.
+
+329
+00:25:42,589 --> 00:25:44,994
+Prepare an Initiation Stage Plan.
+
+330
+00:25:44,994 --> 00:25:50,024
+Executive: Investigate whether the idea is worth establishing as a project.
+
+331
+00:25:50,024 --> 00:25:56,270
+Priya: I will clarify the need, initial scope, likely approach and who must be involved.
+
+332
+00:25:56,270 --> 00:25:58,963
+Starting up is a proportionate initial check.
+
+333
+00:25:58,963 --> 00:26:01,809
+It is not the detailed planning of the whole delivery.
+
+334
+00:26:01,809 --> 00:26:08,022
+Permission to initiate authorises investigation and preparation, not the entire investment.
+
+335
+00:26:08,022 --> 00:26:12,261
+Does authorising initiation allow the supplier to build every station?
+
+336
+00:26:12,261 --> 00:26:12,751
+No.
+
+337
+00:26:12,751 --> 00:26:19,364
+Full delivery requires the further project authorisation based on the foundations established in initiation.
+
+338
+00:26:19,364 --> 00:26:32,358
+Initiating a Project establishes the detailed Business Case, Project Plan, controls and management arrangements.
+
+339
+00:26:32,358 --> 00:26:39,730
+Project Initiation Documentation, or PID, provides the agreed basis for management and assessment.
+
+340
+00:26:39,730 --> 00:26:45,027
+Its components need consistent responsibilities, reporting and decisions.
+
+341
+00:26:45,027 --> 00:26:51,110
+Priya: Agree how we manage risk, quality, communication and controlled changes.
+
+342
+00:26:51,110 --> 00:26:57,881
+Executive: We need reliable costs, benefits and delivery plans before authorising the project.
+
+343
+00:26:57,881 --> 00:27:03,998
+The PID is a collection of management information, not necessarily one enormous document.
+
+344
+00:27:03,998 --> 00:27:10,130
+Record tailoring and control authorised updates while preserving the original authorisation record.
+
+345
+00:27:10,130 --> 00:27:14,767
+Copying a template without adapting it does not establish effective control.
+
+346
+00:27:14,767 --> 00:27:18,193
+What distinguishes the Project Brief from the PID?
+
+347
+00:27:18,193 --> 00:27:20,767
+The brief supports the decision to initiate.
+
+348
+00:27:20,767 --> 00:27:27,012
+The PID establishes the more detailed agreed foundations used to manage the authorised project.
+
+349
+00:27:27,012 --> 00:27:34,746
+Directing a Project continues throughout the project.
+
+350
+00:27:34,746 --> 00:27:43,705
+The Board authorises initiation, the project, Stage or Exception Plans and closure, and gives direction between those decisions.
+
+351
+00:27:43,705 --> 00:27:48,421
+It secures commitment and acts within authority from the business or corporate level.
+
+352
+00:27:48,421 --> 00:27:52,893
+Executive: Priya manages daily work within the limits we agreed.
+
+353
+00:27:52,893 --> 00:27:57,572
+Priya: I will bring decisions beyond those limits with evidence and options.
+
+354
+00:27:57,572 --> 00:28:02,920
+The Board should neither disappear after approval nor take over every operational decision.
+
+355
+00:28:02,920 --> 00:28:10,512
+Stage boundaries let it assess results, future forecasts and continued justification before further commitment.
+
+356
+00:28:10,512 --> 00:28:14,943
+The Executive is the key project decision-maker within the Board arrangements.
+
+357
+00:28:14,943 --> 00:28:19,011
+Can the Board expand project limits that corporate management set?
+
+358
+00:28:19,011 --> 00:28:26,025
+It must refer a forecast breach to the authority above it rather than independently granting itself more authority.
+
+359
+00:28:26,025 --> 00:28:40,946
+The Project Manager authorises Work Packages, reviews status, manages risks and issues, reports and chooses corrective action within authority.
+
+360
+00:28:40,946 --> 00:28:47,041
+Priya considers the whole stage, including dependencies between installation and app teams.
+
+361
+00:28:47,041 --> 00:28:52,579
+Priya: Agree what you will deliver, the checks, limits and reporting before starting.
+
+362
+00:28:52,579 --> 00:28:56,601
+Tom: If our forecast changes, we will tell you early.
+
+363
+00:28:56,601 --> 00:29:00,750
+Aisha: Our app integration depends on the installed docks.
+
+364
+00:29:00,750 --> 00:29:05,038
+Completed effort does not automatically prove completed products.
+
+365
+00:29:05,038 --> 00:29:07,824
+Use quality evidence and product status.
+
+366
+00:29:07,824 --> 00:29:13,936
+Keep the Stage Plan, Work Packages and forecasts consistent with authorised decisions.
+
+367
+00:29:13,936 --> 00:29:19,708
+Refer forecast exceptions when local corrective action cannot keep within delegated limits.
+
+368
+00:29:19,708 --> 00:29:23,087
+Why must Priya review several Work Packages together?
+
+369
+00:29:23,087 --> 00:29:28,790
+A delay or change in one team can affect others, the stage forecast and the Business Case.
+
+370
+00:29:28,790 --> 00:29:37,662
+Team Managers accept, execute and deliver Work Packages.
+
+371
+00:29:37,662 --> 00:29:41,821
+Acceptance means agreeing realistic commitments and controls.
+
+372
+00:29:41,821 --> 00:29:48,800
+During execution, teams produce products, perform checks, maintain records and report.
+
+373
+00:29:48,800 --> 00:29:52,679
+Delivery returns the agreed products with the required evidence.
+
+374
+00:29:52,679 --> 00:29:57,990
+Tom: Our team accepts the dock installation work under these agreed conditions.
+
+375
+00:29:57,990 --> 00:30:02,634
+Priya: Send Checkpoint Reports and raise forecast problems promptly.
+
+376
+00:30:02,634 --> 00:30:08,107
+Tom: We will deliver the tested products, not just say the team worked hard.
+
+377
+00:30:08,107 --> 00:30:10,419
+A Team Plan is optional where useful.
+
+378
+00:30:10,419 --> 00:30:15,140
+Team Managers should not add work or change commitments without appropriate agreement.
+
+379
+00:30:15,140 --> 00:30:22,828
+A forecast Work Package breach is raised to the PM; it does not automatically create a Board-level Exception Plan.
+
+380
+00:30:22,828 --> 00:30:28,494
+Which process focuses on the delivery team accepting, executing and delivering work?
+
+381
+00:30:28,494 --> 00:30:30,214
+Managing Product Delivery.
+
+382
+00:30:30,214 --> 00:30:33,714
+Controlling a Stage is the PM side of the relationship.
+
+383
+00:30:33,714 --> 00:30:46,371
+Priya reviews achievements and lessons, updates the Business Case and Project Plan, and prepares the next Stage Plan.
+
+384
+00:30:46,371 --> 00:30:50,953
+The End Stage Report gives evidence about completed and outstanding work.
+
+385
+00:30:50,953 --> 00:30:54,305
+The Board decides whether to authorise the next commitment.
+
+386
+00:30:54,305 --> 00:31:00,632
+Priya: Here are the tested pilot results, unresolved issues and next-stage forecast.
+
+387
+00:31:00,632 --> 00:31:05,905
+Executive: We will review continuing value and risks before approving more spending.
+
+388
+00:31:05,905 --> 00:31:08,113
+Preparation is not authorisation.
+
+389
+00:31:08,113 --> 00:31:15,314
+If requested after an exception, this process also prepares a proposed Exception Plan for the affected work.
+
+390
+00:31:15,314 --> 00:31:21,242
+That replacement needs approval from the appropriate authority before becoming the controlling plan.
+
+391
+00:31:21,242 --> 00:31:25,726
+Is an attractive next plan enough if the expected benefit has collapsed?
+
+392
+00:31:25,726 --> 00:31:26,215
+No.
+
+393
+00:31:26,215 --> 00:31:31,871
+Update the Business Case and assess options, including changing or stopping the project.
+
+394
+00:31:31,871 --> 00:31:45,585
+Closing a Project confirms acceptance, operational handover, achievement against objectives, lessons and follow-on responsibilities.
+
+395
+00:31:45,585 --> 00:31:48,963
+Priya recommends closure; the Board authorises it.
+
+396
+00:31:48,963 --> 00:31:54,086
+Handover must identify support, remaining work, owners and records.
+
+397
+00:31:54,086 --> 00:31:59,185
+Operations Manager: Who supports riders and repairs the docks after handover?
+
+398
+00:31:59,185 --> 00:32:06,198
+Priya: Here are the accepted products, manuals, support contacts and outstanding actions.
+
+399
+00:32:06,198 --> 00:32:11,030
+Executive: Confirm the arrangements before disbanding the project team.
+
+400
+00:32:11,030 --> 00:32:13,969
+An End Project Report evaluates performance.
+
+401
+00:32:13,969 --> 00:32:16,932
+A Lessons Report communicates useful learning.
+
+402
+00:32:16,932 --> 00:32:20,673
+Updated benefits-review arrangements assign later measurement.
+
+403
+00:32:20,673 --> 00:32:27,743
+Premature closure still requires controlled transfer of useful products, unfinished work and commitments.
+
+404
+00:32:27,743 --> 00:32:32,389
+Must the delivery project stay open until every long-term benefit is measured?
+
+405
+00:32:32,389 --> 00:32:32,878
+No.
+
+406
+00:32:32,878 --> 00:32:40,996
+Agree responsibility, method and timing for post-project reviews rather than recording forecast benefits as already achieved.
+
+407
+00:32:40,996 --> 00:32:46,373
+Read the command words.
+
+408
+00:32:46,373 --> 00:32:47,826
+Define gives the meaning.
+
+409
+00:32:47,826 --> 00:32:49,697
+Explain shows how or why.
+
+410
+00:32:49,697 --> 00:32:52,707
+Apply links the idea to a specific project.
+
+411
+00:32:52,707 --> 00:32:56,737
+Evaluate weighs benefits, limitations and conditions.
+
+412
+00:32:56,737 --> 00:33:00,422
+Compare explains relevant similarities and differences.
+
+413
+00:33:00,422 --> 00:33:03,603
+Use the named edition and the lecturer’s marking guidance.
+
+414
+00:33:03,603 --> 00:33:08,283
+Learner: Manage by exception gives Priya limits for daily decisions.
+
+415
+00:33:08,283 --> 00:33:09,746
+Tutor: Apply it.
+
+416
+00:33:09,746 --> 00:33:13,045
+What happens when the forecast exceeds her authority?
+
+417
+00:33:13,045 --> 00:33:18,224
+Learner: A three-week forecast against a two-week tolerance needs escalation.
+
+418
+00:33:18,224 --> 00:33:24,043
+It enables timely decisions, but depends on reliable forecasts and clear authority.
+
+419
+00:33:24,043 --> 00:33:29,466
+Build your answer from meaning, action, example, consequence and judgement.
+
+420
+00:33:29,466 --> 00:33:37,840
+For the methodology question, name alternatives, choose one, apply it and explain its advantages and disadvantages.
+
+421
+00:33:37,840 --> 00:33:42,603
+For a seven-process question, cover all seven and their relationships.
+
+422
+00:33:42,603 --> 00:33:46,818
+What makes an example stronger than simply writing the name ParkRide?
+
+423
+00:33:46,818 --> 00:33:52,796
+Specify who acts, what they decide, what evidence they use and the effect on the project.
+
+424
+00:33:52,796 --> 00:33:54,966
+Then assess a relevant limitation.

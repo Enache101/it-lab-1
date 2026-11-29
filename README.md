@@ -26,3 +26,9 @@ Supports plain-text files and pasted text only. Word/PDF content must be copied 
 ## Data attribution
 
 Timetable and assignment deadline/link data were supplied by Florin from the university portal. Links require the institution's own access permissions. Questions are the separately authored scenario bank from the existing IT lab 1 source, plus original entry-level statements; official sample-paper banks are excluded. Institutional and PRINCE2 affiliation or endorsement is not claimed.
+
+
+
+## Narrated film and companion update
+
+The Film and question explanations section opens film.html: a 32-scene narrated MP4, captions, chapter selection, 327 searchable question entries and selectable scene explanations. Downloads include the MP4, question companion PDF, companion ZIP (video downloaded separately), transcript and timestamps. A separate four-voice computer-speech sample is provided for review; the main soundtrack is not yet replaced. Large MP4/ZIP downloads are excluded from automatic service-worker caching, and range requests are left to the browser. Existing quiz and saved-work keys are unchanged. Coverage limitations remain visible.

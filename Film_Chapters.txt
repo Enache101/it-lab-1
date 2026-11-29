@@ -1,0 +1,32 @@
+00:00:00  Scene 01  Why are we doing this?
+00:00:52  Scene 02  Screening: which idea should we choose?
+00:02:03  Scene 03  Screening: money arriving later
+00:03:20  Scene 04  Output, outcome and benefit
+00:04:20  Scene 05  Choose a way to manage and deliver
+00:05:17  Scene 06  Waterfall: agreed sequence
+00:06:13  Scene 07  Agile: learn from a working version
+00:07:07  Scene 08  Scrum: a goal for a short Sprint
+00:08:07  Scene 09  Kanban: finish work and manage flow
+00:09:03  Scene 10  Hybrid: different work, suitable controls
+00:10:00  Scene 11  Seven principles: decisions that matter
+00:11:03  Scene 12  Who decides and who delivers?
+00:12:12  Scene 13  Seven themes: keep asking the questions
+00:13:15  Scene 14  Products before activities
+00:14:22  Scene 15  Quality: test, approve, accept
+00:15:29  Scene 16  Three tools for quality problems
+00:16:33  Scene 17  Risk: something uncertain might happen
+00:17:38  Scene 18  Risk: choose and monitor a response
+00:18:41  Scene 19  A risk has become an issue
+00:19:37  Scene 20  Change: a shop asks for a sixth station
+00:20:47  Scene 21  Helping people adopt the change
+00:21:57  Scene 22  Progress and delegated limits
+00:23:02  Scene 23  Schedules: what determines the finish?
+00:24:08  Scene 24  Costs: spending less can mislead
+00:25:21  Scene 25  Starting up: is initiation worthwhile?
+00:26:19  Scene 26  Initiating: establish firm foundations
+00:27:27  Scene 27  Directing: the Board remains involved
+00:28:26  Scene 28  Controlling a Stage: Priya coordinates
+00:29:28  Scene 29  Managing Product Delivery: team work
+00:30:33  Scene 30  Managing a Stage Boundary: the next decision
+00:31:31  Scene 31  Closing: hand over responsibly
+00:32:40  Scene 32  Turn the scene into an exam answer
