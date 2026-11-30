@@ -1,0 +1,10 @@
+.download-control{display:inline-flex;vertical-align:top;flex-direction:column;align-items:flex-start;gap:.3rem;max-width:100%;margin:.25rem .5rem .6rem 0}
+html body [data-download-state]{display:inline-block;background:#14683f!important;color:#fff!important;border:2px solid #0d5130!important;border-radius:12px;padding:.7rem 1rem;text-decoration:none!important;line-height:1.4;box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+html body [data-download-state=requested],html body [data-download-state=saved]{background:#a52d3c!important;border-color:#81202d!important;color:#fff!important}
+html body [data-download-state]:hover{filter:brightness(1.12)}
+html body [data-download-state]:focus-visible,.download-actions button:focus-visible{outline:3px solid #e6a900;outline-offset:3px}
+.download-note{font-size:.82rem;line-height:1.45;max-width:35ch;color:inherit}
+.download-actions{display:flex;flex-wrap:wrap;gap:.35rem}
+html body .download-actions button{font:inherit;font-size:.78rem;padding:.35rem .55rem;min-height:32px;border:1px solid #64748b;border-radius:8px;background:#fff;color:#17303b;box-shadow:none;cursor:pointer}
+.download-actions [hidden]{display:none!important}
+.download-legend{padding:1rem;border:1px solid #64748b;border-radius:12px;font-size:.9rem;line-height:1.6}

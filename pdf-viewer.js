@@ -12,7 +12,7 @@
   <p class="pdf-reader-note">Your place in the app is kept. To tick or edit PDF form fields, save a copy and open it in a compatible PDF reader.</p></div>`;
  document.body.append(dialog);
  const el = id => dialog.querySelector('#'+id);
- let library, task, pdf, rendering, bytes, filename, pageNumber=1, zoom=1, revision=0, returnFocus, returnY=0, opening=false, resizeTimer;
+ let library, task, pdf, rendering, bytes, filename, pageNumber=1, zoom=1, revision=0, returnFocus, returnY=0, opening=false, resizeTimer, currentURL;
  function controls(busy=false) {
   el('pdfReaderPrev').disabled=!pdf||busy||pageNumber<=1;
   el('pdfReaderNext').disabled=!pdf||busy||pageNumber>=pdf.numPages;
@@ -75,17 +75,18 @@
   if(!bytes)return;
   const file=new File([bytes],filename,{type:'application/pdf'});
   if(navigator.canShare?.({files:[file]})&&navigator.share){
-   try{await navigator.share({files:[file],title:el('pdfReaderTitle').textContent});return;}
+   try{await navigator.share({files:[file],title:el('pdfReaderTitle').textContent});document.dispatchEvent(new CustomEvent('itlab-download-requested',{detail:{url:currentURL}}));return;}
    catch(error){if(error?.name==='AbortError')return;}
   }
   const url=URL.createObjectURL(file),a=document.createElement('a');
   a.href=url;a.download=filename;a.target='_blank';a.rel='noopener noreferrer';a.click();
+  document.dispatchEvent(new CustomEvent('itlab-download-requested',{detail:{url:currentURL}}));
   setTimeout(()=>URL.revokeObjectURL(url),60000);
   el('pdfReaderStatus').textContent='A PDF copy was requested. If your browser opens a separate viewer, return to IT Lab 1 when finished.';
  };
  async function openReader(anchor){
   if(opening||dialog.open)return;
-  const url=new URL(anchor.href,location.href);filename=url.pathname.split('/').pop();
+  const url=new URL(anchor.href,location.href);filename=url.pathname.split('/').pop();currentURL=url.href;
   if(url.origin!==location.origin||!documents.has(filename))return;
   opening=true;returnFocus=document.activeElement;returnY=window.scrollY;pageNumber=1;zoom=1;
   el('pdfReaderTitle').textContent=anchor.dataset.pdfTitle||'PDF reader';
@@ -113,4 +114,5 @@
   event.preventDefault();openReader(anchor);
  });
 })();
+
 
