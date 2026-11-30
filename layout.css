@@ -1,0 +1,39 @@
+/* Keep each action, its information control and its status in one aligned unit. */
+html body .action-help{display:inline-grid;grid-template-columns:minmax(0,1fr) 44px;align-items:center;gap:.6rem;vertical-align:top;max-width:100%;box-sizing:border-box;border-radius:22px}
+html body .action-help>button,html body .action-help>a{margin:0!important;box-sizing:border-box}
+html body .action-help>a,html body .action-help>button:not(.action-info){display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.4;min-width:0;overflow-wrap:anywhere}
+html body .download-control{display:inline-grid;grid-template-columns:minmax(0,1fr);align-content:start;gap:.45rem;vertical-align:top;max-width:100%;margin:0}
+.download-control>.action-help{width:100%;min-height:4.5rem}
+html body .download-control>.action-help>a{align-self:stretch;min-height:4.5rem}
+html body .download-note{display:block;line-height:1.45;margin:0;max-width:100%;padding:0 .15rem}
+.download-actions:empty{display:none}
+/* Downloads in the visual lesson now form a real responsive grid, not a loose row. */
+html body #parkride .park-downloads{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.25rem;align-items:start;margin:1.2rem 0}
+.park-downloads>.action-help,.park-downloads>.download-control{width:100%;min-width:0}
+html body .park-downloads>.action-help{min-height:4.5rem}
+html body .park-downloads>.action-help>a{align-self:stretch;min-height:4.5rem}
+html body .pdf-resource{display:grid;grid-template-columns:minmax(0,1fr);align-content:start;gap:.9rem;min-width:0}
+.pdf-resource>.action-help,.pdf-resource>.download-control{display:grid;width:100%;min-width:0}
+.pdf-resource>.action-help{min-height:4.5rem}
+html body .pdf-resource>.action-help>a{align-self:stretch;min-height:4.5rem}
+.pdf-resource>h2,.pdf-resource>h3{margin:0 0 .25rem}
+.pdf-resource>p{margin:.1rem 0}
+html body .toolbar{align-items:center;gap:.8rem;margin-bottom:1rem}
+html body .toolbar>button{margin:0}
+.toolbar>.action-help{align-self:center}
+.controls,.tabs{align-items:center}
+/* Mouse proximity highlights the whole button/info pair; direct hover is stronger. */
+@media(hover:hover) and (pointer:fine){
+ html body .action-help{padding:.25rem;transition:box-shadow .15s ease,background-color .15s ease}
+ html body .action-help:hover{background-color:rgba(255,192,77,.12);box-shadow:0 0 0 2px rgba(235,166,35,.8)}
+ html body button:not(:disabled):hover,html body a.button:hover,html body a[data-download-state]:hover{cursor:pointer;outline:3px solid #ffc04d;outline-offset:3px;box-shadow:0 0 0 6px #174d4b,0 7px 22px #0004,inset 0 1px 0 #fff9;transform:translateY(-2px);filter:none}
+ html body a:not(.button):not([data-download-state]):hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+ html body button:disabled{cursor:not-allowed}
+}
+@media(max-width:600px){
+ html body #parkride .park-downloads{grid-template-columns:minmax(0,1fr);gap:1.15rem}
+ html body .action-help{gap:.5rem}
+ html body .toolbar{gap:.6rem}
+}
+@media(prefers-reduced-motion:reduce){html body .action-help,html body button,html body a.button{transition:none!important;transform:none!important}}
+@media(forced-colors:active){html body .action-help:hover{outline:2px solid Highlight;box-shadow:none}html body button:not(:disabled):hover,html body a.button:hover,html body a[data-download-state]:hover{outline-color:Highlight;box-shadow:none}}
