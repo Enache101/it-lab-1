@@ -1,0 +1,17 @@
+#review .review-upload{padding:1.1rem;border:1px solid var(--line);border-radius:16px;margin:1rem 0}
+#review .review-upload h2{margin-top:0}
+#review .review-identifiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:.8rem}
+#review .review-identifiers input{width:100%}
+#review input[type=checkbox]{width:22px;height:22px;vertical-align:middle;accent-color:#187541}
+#review .review-confirm{padding:.8rem;border:2px solid var(--line);border-radius:10px}
+#review #reviewCheckStatus{min-height:1.5em;font-weight:650}
+#review .review-finding{border:1px solid var(--line);border-left-width:5px;border-radius:10px;padding:1rem;margin:.8rem 0}
+#review .review-finding h4{margin:0 0 .5rem}
+#review .review-finding p{margin:.3rem 0}
+#review .review-signal{background:#e5f4e9;color:#17452b;border-color:#3e7854}
+#review .review-attention{background:#fff0d9;color:#593700;border-color:#b77e13}
+#review .review-manual{background:#edf3fa;color:#183c5b;border-color:#5b7b9d}
+#review .review-finding blockquote{margin:.7rem 0 0;padding:.65rem;border-left:3px solid currentColor;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.9rem}
+#review #finalReviewChecklist{padding-left:1.3rem}
+#review #finalReviewChecklist label{margin:.7rem 0}
+#review .review-ai-status{padding:1rem;border:1px solid var(--line);border-radius:12px}

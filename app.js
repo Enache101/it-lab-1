@@ -1,7 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id), key='itlab-public-v1';
-let state={draft:'',requirements:'',marks:{},answers:[],theme:'system',size:'100'};
-function valid(x){return x&&typeof x==='object'&&typeof x.draft==='string'&&x.draft.length<=2000000&&typeof x.requirements==='string'&&x.marks&&typeof x.marks==='object'&&!Array.isArray(x.marks)&&Object.values(x.marks).every(v=>typeof v==='boolean')&&(x.longAnswers===undefined||(x.longAnswers&&typeof x.longAnswers==='object'&&!Array.isArray(x.longAnswers)&&Object.values(x.longAnswers).every(v=>typeof v==='string'&&v.length<=100000)))&&Array.isArray(x.answers)&&x.answers.length<=10000&&x.answers.every(v=>v&&typeof v.id==='string'&&typeof v.correct==='boolean')&&['system','light','dark'].includes(x.theme)&&['100','120','140'].includes(x.size);}
+let state={briefText:'',draft:'',requirements:'',marks:{},answers:[],theme:'system',size:'100'};
+function valid(x){return x&&typeof x==='object'&&(x.briefText===undefined||(typeof x.briefText==='string'&&x.briefText.length<=2000000))&&typeof x.draft==='string'&&x.draft.length<=2000000&&typeof x.requirements==='string'&&x.marks&&typeof x.marks==='object'&&!Array.isArray(x.marks)&&Object.values(x.marks).every(v=>typeof v==='boolean')&&(x.longAnswers===undefined||(x.longAnswers&&typeof x.longAnswers==='object'&&!Array.isArray(x.longAnswers)&&Object.values(x.longAnswers).every(v=>typeof v==='string'&&v.length<=100000)))&&Array.isArray(x.answers)&&x.answers.length<=10000&&x.answers.every(v=>v&&typeof v.id==='string'&&typeof v.correct==='boolean')&&['system','light','dark'].includes(x.theme)&&['100','120','140'].includes(x.size);}
 try{const x=JSON.parse(localStorage.getItem(key));if(valid(x))state=x;}catch{}
 function save(){try{localStorage.setItem(key,JSON.stringify(state));$('saveState').textContent='Saved on this browser.';}catch{$('saveState').textContent='Browser saving is unavailable. Download a backup before closing.';}}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
@@ -31,21 +31,21 @@ for(const [id,field]of[['draft','draft'],['requirements','requirements']])$(id).
 let importRun=0;
 $('document').onchange=async e=>{
  const f=e.target.files[0];if(!f)return;const run=++importRun,status=$('documentStatus');
- $('document').disabled=true;$('checkDraft').disabled=true;$('review').setAttribute('aria-busy','true');
+ $('document').disabled=true;$('briefFile').disabled=true;$('prepareAIReview').disabled=true;$('checkDraft').disabled=true;$('review').setAttribute('aria-busy','true');
  status.textContent='Reading '+f.name+' on this device…';
  try{
   const result=await window.ITLabImport.read(f,text=>{if(run===importRun)status.textContent=text;});
   if(run!==importRun)return;
   if($('draft').value.trim()&&$('draft').value!==result.text&&!confirm('Replace the text currently in the assignment box with this file?')){status.textContent='Import cancelled. Your existing text is unchanged.';return;}
-  $('draft').value=state.draft=result.text;save();$('reviewResult').textContent='';
+  $('draft').value=state.draft=result.text;window.ITLabAssignmentFacts={text:result.text,facts:result.facts||null};save();$('reviewResult').textContent='';$('draft').dispatchEvent(new Event('input',{bubbles:true}));
   status.textContent=f.name+' loaded. '+result.note+' This has not submitted your assignment to the university.';
  }catch(error){status.textContent=(error?.message||'The file could not be read.')+' Your existing text is unchanged.';}
- finally{if(run===importRun){$('document').disabled=false;$('checkDraft').disabled=false;$('review').removeAttribute('aria-busy');$('document').value='';}}
+ finally{if(run===importRun){$('document').disabled=false;$('briefFile').disabled=false;$('prepareAIReview').disabled=false;$('checkDraft').disabled=false;$('review').removeAttribute('aria-busy');$('document').value='';}}
 };
-$('checkDraft').onclick=()=>{const text=$('draft').value.trim(),min=Number($('minWords').value),max=Number($('maxWords').value);if(!text){$('reviewResult').textContent='Add your main assignment text first.';return;}if(!Number.isInteger(min)||!Number.isInteger(max)||min<0||max<min){$('reviewResult').textContent='Enter a valid word range.';return;}const count=(text.match(/\S+/gu)||[]).length,req=$('requirements').value.split('\n').map(x=>x.trim()).filter(Boolean);$('reviewResult').innerHTML='<h2>Basic check results</h2><p>Approximate word count: <strong>'+count+'</strong>. '+(count<min?'Below the entered range.':count>max?'Above the entered range.':'Within the entered range.')+'</p><p>This count may differ from Microsoft Word. Verify your brief’s inclusion rules.</p>'+(!req.length?'<p>Add the brief’s required headings or phrases for a presence check.</p>':'<ul>'+req.map(r=>'<li>'+esc(r)+': <strong>'+(text.toLocaleLowerCase().includes(r.toLocaleLowerCase())?'phrase found':'not found')+'</strong>. Quality needs manual review.</li>').join('')+'</ul>');};
+
 $('saveDraft').onclick=()=>download('IT_lab_1_draft.txt',$('draft').value);
 $('exportProgress').onclick=()=>download('IT_lab_1_backup.json',JSON.stringify({version:1,savedAt:new Date().toISOString(),state},null,2),'application/json');
-$('restoreProgress').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{if(f.size>3000000)throw Error();const x=JSON.parse(await f.text());if(x.version!==1||!valid(x.state))throw Error();if(!confirm('Replace the study data on this browser with this backup?'))return;state=x.state;save();location.reload();}catch{alert('This is not a supported IT lab 1 study backup.');}};
+$('restoreProgress').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{if(f.size>15000000)throw Error();const x=JSON.parse(await f.text());if(x.version!==1||!valid(x.state))throw Error();if(!confirm('Replace the study data on this browser with this backup?'))return;state=x.state;save();location.reload();}catch{alert('This is not a supported IT lab 1 study backup.');}};
 $('clearData').onclick=()=>{if(confirm('Clear this browser’s saved progress and draft? Download a backup first if needed.')){try{localStorage.removeItem(key);}catch{}location.reload();}};
 const config=window.ITLAB_CONFIG||{};function link(id,status,url,ready){try{const u=new URL(url);if(u.protocol!=='https:')return;$(id).href=u.href;$(id).hidden=false;$(id).target='_blank';$(id).rel='noopener noreferrer';$(status).textContent=ready;}catch{}}
 link('bookLink','bookingState',config.bookingURL,'Booking needs internet. Follow the connected calendar’s confirmation and cancellation instructions.');link('registerLink','registerState',config.protectedRegisterURL,'Access is controlled by the separate register service. Only authorised classmates should be granted view access.');

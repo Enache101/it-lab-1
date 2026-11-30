@@ -41,7 +41,13 @@
   }
   walk(body);const text=limit(parts.join(''));
   if(!text)throw Error('This Word file has no readable main text. If it contains scanned pictures, use text recognition first.');
-  return {text,note:'Word main text and tables imported. Formatting, images, headers, footers and footnotes are not checked. Review the extracted text before checking.'};
+  const fieldCodes=tree=>Array.from(tree.getElementsByTagNameNS('*','instrText')).map(x=>x.textContent).join(' ')+ ' '+Array.from(tree.getElementsByTagNameNS('*','fldSimple')).map(x=>Array.from(x.attributes).find(a=>a.localName==='instr')?.value||'').join(' ');
+  let fields=fieldCodes(doc);
+  for(const footer of zip.file(/^word\/(?:footer|header)\d+\.xml$/)){
+   const tree=new DOMParser().parseFromString(await xmlText(footer),'application/xml');fields+=' '+fieldCodes(tree);
+  }
+  const facts={format:'docx',tables:body.getElementsByTagNameNS('*','tbl').length,images:body.getElementsByTagNameNS('*','drawing').length+body.getElementsByTagNameNS('*','pict').length,pageNumberFields:/\b(?:PAGE|NUMPAGES)\b/i.test(fields),contentsFields:/\bTOC\b/i.test(fields)};
+  return {text,facts,note:'Word main text and tables imported. Formatting, images, headers, footers and footnotes are not checked. Review the extracted text before checking.'};
  }
  async function pdf(file,report){
   report('Opening PDF…');
