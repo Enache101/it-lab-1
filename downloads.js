@@ -6,6 +6,43 @@
  let states={};
  try { const value=JSON.parse(localStorage.getItem(storageKey)||'{}'); if(value&&typeof value==='object'&&!Array.isArray(value))states=value; } catch {}
  const entries=new Map();
+ const helpDialog=document.createElement('dialog');
+ helpDialog.id='actionHelpDialog';
+ helpDialog.className='action-help-dialog';
+ helpDialog.setAttribute('aria-labelledby','actionHelpTitle');
+ helpDialog.setAttribute('aria-describedby','actionHelpText');
+ helpDialog.innerHTML='<h2 id="actionHelpTitle"></h2><div id="actionHelpText"></div><button type="button" class="action-help-close" autofocus>Close information</button>';
+ document.body.append(helpDialog);
+ let helpFocus;
+ helpDialog.querySelector('button').onclick=()=>helpDialog.close();
+ helpDialog.addEventListener('close',()=>{if(helpFocus?.isConnected)helpFocus.focus();});
+ function infoButton(title,paragraphs){
+  const button=document.createElement('button');button.type='button';button.className='action-info';button.textContent='ⓘ';
+  button.setAttribute('aria-label',title+' information');button.setAttribute('aria-haspopup','dialog');button.setAttribute('aria-controls',helpDialog.id);
+  button.onclick=()=>{
+   helpFocus=button;helpDialog.querySelector('h2').textContent=title;
+   const text=helpDialog.querySelector('#actionHelpText');text.replaceChildren();
+   for(const content of paragraphs){const p=document.createElement('p');p.textContent=content;text.append(p);}
+   helpDialog.showModal();
+  };
+  return button;
+ }
+ const downloadHelp=['Green = ready. Red = download requested or saved. After saving, tap I saved it to mark a copy Downloaded.','The app cannot check your Files folder. Status stays on this browser only, and Reset status lets you correct it. You can always download again.','On a phone, your browser may open a preview or sharing options. Choose Save to Files or Download, then return to the app.'];
+ const pdfHelp=['View PDF opens a reader inside IT Lab 1. Use Previous page and Next page to move through the document, or A− and A+ to change its size.','Back to IT Lab 1 returns to your place in the app. Save PDF copy opens your device’s sharing or download options. If you cancel those options, no saved copy is confirmed.','For a printed copy, save the PDF and use your device’s Print option. PDF check boxes can be edited in a compatible PDF reader; save the file to keep your ticks.'];
+ const actionHelp=[
+  ['[data-install]','Add to Home Screen',['Open the app’s device-specific instructions. On iPhone, use Safari’s Share menu and Add to Home Screen. On Android or a computer, use Install or your browser’s app option when available.','Your browser controls installation. Adding the icon does not automatically download every document or the film.']],
+  ['a[data-pdf-view]','View and save a PDF',pdfHelp],
+  ['#pdfReaderSave','Save PDF copy',['Choose where to save the PDF using your device’s sharing or download options. On iPhone, choose Save to Files.','Return to the app afterwards. Confirm I saved it beside the matching download only after you have saved the file. Cancelling the sharing options does not confirm a saved copy.']],
+  ['#read','Read aloud',['Press Read aloud to hear the current section. Use the same button to pause and resume.','Speech uses your device’s voice service. Available voices and offline support depend on your browser. Keep the written text available alongside the audio.']],
+  ['#play','Play with voice',['Press Play with voice to hear the scene dialogue and move through the story. Use the same button to pause. Previous and Next let you move at your own pace.','This uses your device’s speech service. If a voice is unavailable, read the selectable dialogue instead.']],
+  ['#play-all','Play the film',['Play whole lesson starts the narrated film. Use the video controls to pause, adjust volume or show captions. Choose a scene to jump to a topic.','Watching here needs internet. Download the MP4 to watch an offline copy in your device’s video player.']],
+  ['#bankDownload, #bmDownload','Download your study notes',['This saves your current answer plans or longer-answer notes as a file. Choose a download location if your browser asks.','Your writing also stays on this browser. Keep a study backup if you want to restore your progress later.']],
+  ['#saveDraft','Download draft as text',['This saves the text currently in the draft box as a plain-text file. Check your Downloads or Files folder.','A text file does not keep Word formatting. Open it in your preferred editor if you want to continue writing.']],
+  ['#exportProgress','Download a study backup',['Save this backup file somewhere you can find it. It contains study progress and saved draft text from this browser.','To restore it, use Restore a study backup in Settings and select the file. Keep backups private, particularly when using a shared device.']],
+  ['#clearData','Clear study data',['This removes the app’s saved study progress and drafts from this browser. Download a study backup first if you want to keep them.','It does not delete documents already saved in your device’s Downloads or Files folder.']],
+  ['#print','Print this guide',['This opens your browser’s print options. Choose a printer, or Save as PDF when your device offers it.','Check the preview and paper size before printing.']],
+  ['#checkDraft','Check draft text',['Paste your own draft into the text box, then choose Check text to see the app’s study checks.','These checks support your review. They do not verify every fact, reference or requirement in your assignment brief.']]
+ ];
  function keyFor(href){try{const u=new URL(href,location.href);return u.origin===location.origin?u.pathname+u.search:null;}catch{return null;}}
  function save(){try{localStorage.setItem(storageKey,JSON.stringify(states));}catch{}}
  function draw(key){
@@ -23,7 +60,9 @@
   const key=keyFor(control.dataset.downloadFile||control.href);if(!key)return;
   control.dataset.downloadRegistered='true';control.dataset.downloadKey=key;
   const wrap=document.createElement('span');wrap.className='download-control';
-  control.before(wrap);wrap.append(control);
+  control.before(wrap);
+  const row=document.createElement('span');row.className='action-help';
+  row.append(control,infoButton('Download colours',downloadHelp));wrap.append(row);
   const note=document.createElement('small');note.className='download-note';note.setAttribute('role','status');
   const actions=document.createElement('span');actions.className='download-actions';
   const confirm=document.createElement('button');confirm.type='button';confirm.textContent='✓ I saved it';
@@ -35,7 +74,15 @@
   if(!entries.has(key))entries.set(key,[]);
   entries.get(key).push({control,note,confirm,reset});draw(key);
  }
- function scan(){document.querySelectorAll('a[download]:not([data-download-registered])').forEach(register);}
+ function scan(){
+  document.querySelectorAll('a[download]:not([data-download-registered])').forEach(register);
+  for(const [selector,title,paragraphs] of actionHelp){
+   document.querySelectorAll(selector).forEach(control=>{
+    if(control.dataset.infoRegistered)return;control.dataset.infoRegistered='true';
+    const wrap=document.createElement('span');wrap.className='action-help';control.before(wrap);wrap.append(control,infoButton(title,paragraphs));
+   });
+  }
+ }
  document.addEventListener('click',event=>{const a=event.target.closest('a[download]');if(a&&!event.defaultPrevented&&event.button===0)request(a.href);});
  document.addEventListener('itlab-download-requested',event=>request(event.detail?.url));
  window.addEventListener('storage',event=>{if(event.key===storageKey){try{states=JSON.parse(event.newValue||'{}')||{};}catch{states={};}entries.forEach((_,key)=>draw(key));}});
@@ -48,7 +95,7 @@
     const old=control.dataset.downloadKey;
     if(old===keyFor(control.href))continue;
     entries.set(old,(entries.get(old)||[]).filter(item=>item.control!==control));
-    const wrapper=control.parentElement;
+    const wrapper=control.closest('.download-control');
     if(wrapper?.classList.contains('download-control'))wrapper.replaceWith(control);
     delete control.dataset.downloadRegistered;delete control.dataset.downloadKey;
    }
