@@ -15,3 +15,9 @@
 #review #finalReviewChecklist{padding-left:1.3rem}
 #review #finalReviewChecklist label{margin:.7rem 0}
 #review .review-ai-status{padding:1rem;border:1px solid var(--line);border-radius:12px}
+
+#review #aiOwnerPilot summary{font-weight:750;cursor:pointer;padding:.6rem}
+#review #aiOwnerPilot textarea,#review #aiOwnerPilot input[type=password]{width:100%;box-sizing:border-box}
+#review .ai-review-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;padding:1.1rem;background:#edf6f4;color:#113c38;border:1px solid #547b72;border-radius:12px}
+#review #aiPilotStatus{font-weight:650;min-height:1.5em}
+#review #aiPilotResult h3{margin-top:1.2rem}
