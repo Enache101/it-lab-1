@@ -28,7 +28,7 @@
  const quick=document.createElement('div');quick.className='itlab-bot-quick';quick.setAttribute('aria-label','Example questions');
  const form=document.createElement('form'),label=document.createElement('label'),input=document.createElement('input'),send=document.createElement('button');label.htmlFor='itlabBotQuestion';label.textContent='Your question';input.id='itlabBotQuestion';input.type='text';input.maxLength=300;input.autocomplete='off';input.placeholder='For example: Where is the library?';input.required=true;send.type='submit';send.textContent='Ask →';form.append(label,input,send);
  dialog.append(header,intro,log,quick,form);document.body.append(button,dialog);
- function navigate(section){dialog.close();if(typeof show==='function'&&document.getElementById(section))show(section);else location.href='./?lesson='+encodeURIComponent(section);}
+ function navigate(section){dialog.close();if(typeof show==='function'&&document.getElementById(section))show(section);else location.href='./?helpPage='+encodeURIComponent(section);}
  function linkOrButton(a){let node;if(a.section){node=document.createElement('button');node.type='button';node.onclick=()=>navigate(a.section);}else{node=document.createElement('a');node.href=a.url;if(/^https:/.test(a.url)){node.target='_blank';node.rel='noopener noreferrer';}}node.textContent=a.label;return node;}
  function append(text,fromBot){const article=document.createElement('article');article.className=fromBot?'itlab-bot-reply':'itlab-bot-question';const p=document.createElement('p');p.textContent=text;article.append(p);log.append(article);while(log.children.length>20)log.firstElementChild.remove();return article;}
  function respond(question){
@@ -45,5 +45,8 @@
  function open(){if(dialog.open)return;dialog.showModal();if(!log.children.length)append('Hello! Ask me about app pages, study resources or how to use IT Lab. For college dates I need an official source.',true);input.focus();}
  button.onclick=open;close.onclick=()=>dialog.close();dialog.addEventListener('close',()=>{log.replaceChildren();input.value='';button.focus();});
  form.onsubmit=e=>{e.preventDefault();const q=input.value.trim();if(q){respond(q);input.value='';input.focus();}};
+ const requestedPage=new URLSearchParams(location.search).get('helpPage');
+ const allowedPages=['home','library','modules','review','assignments','booking','flashcards','help','film','parkride','bm522','quiz','settings','timetable'];
+ if(requestedPage&&allowedPages.includes(requestedPage)&&typeof show==='function')show(requestedPage);
  window.ITLabBot={open};
 })();
