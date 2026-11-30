@@ -1,7 +1,7 @@
 /* Glass-inspired controls. Reading surfaces remain opaque for easy reading. */
 :root{--glass-edge:rgba(255,255,255,.58);--glass-shadow:0 7px 18px rgba(28,35,60,.14),inset 0 1px 0 rgba(255,255,255,.65),inset 0 -1px 0 rgba(0,0,0,.08)}
 body{background-image:radial-gradient(ellipse at 8% 0%,rgba(93,173,211,.12),transparent 48%),radial-gradient(ellipse at 95% 30%,rgba(145,101,181,.09),transparent 43%);background-attachment:fixed}
-body button,body .button,body header select{border-radius:18px;box-shadow:var(--glass-shadow);background-image:linear-gradient(160deg,rgba(255,255,255,.2),rgba(255,255,255,.03) 45%,rgba(255,255,255,.1));background-clip:padding-box;transition:box-shadow .15s ease,transform .15s ease;border-top-color:var(--glass-edge)}
+body button,body .button,body header select{border-radius:18px;box-shadow:var(--glass-shadow);background-image:linear-gradient(160deg,rgba(255,255,255,.2),rgba(255,255,255,.03) 45%,rgba(255,255,255,.1))!important;background-clip:padding-box;transition:box-shadow .15s ease,transform .15s ease;border-top-color:var(--glass-edge)}
 body button:hover:not(:disabled),body .button:hover{box-shadow:0 10px 22px rgba(28,35,60,.2),inset 0 1px 0 rgba(255,255,255,.7);transform:translateY(-1px)}
 body button:active:not(:disabled),body .button:active{transform:translateY(1px)}
 body button:focus-visible,body a:focus-visible,body select:focus-visible{outline:3px solid #e0a500;outline-offset:4px}
@@ -13,7 +13,7 @@ body .toolbar button,body header [data-install],body .controls button,body .tabs
 /* Feedback and downloaded-file colours always take priority over decoration. */
 html body [data-download-state]{background-image:linear-gradient(160deg,rgba(255,255,255,.16),transparent 50%)!important;box-shadow:var(--glass-shadow);border-radius:18px}
 html body .download-actions button{background-image:none;box-shadow:none}
-html body button.correct,html body button.wrong{background-image:none;transform:none}
+html body button.correct,html body button.wrong{background-image:none!important;transform:none}
 html body #reveal{background-color:#187541;color:#fff}
 body .tabs button[aria-pressed=true]{background-color:#174b45;color:#fff;border:2px solid #0f3b36}
 html[data-theme=dark] .toolbar button{background-color:rgba(32,47,65,.96);color:#f1f5f9;border-color:#899db4}
