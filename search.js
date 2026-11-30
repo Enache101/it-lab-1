@@ -55,7 +55,10 @@
  for(const a of document.querySelectorAll('main>section a[href]')){
   const href=a.getAttribute('href');if(!/\.(pdf|pptx|txt|mp4|zip)(?:[?#]|$)/i.test(href)||a.hasAttribute('download'))continue;
   const section=a.closest('main>section');const signature=section.id+'|'+href;if(resources.has(signature))continue;resources.add(signature);
-  add(a.textContent+' · '+(section.id==='library'?'Learning library':section.id==='parkride'?'Visual lesson':'Film resources'),href+' library resources BM522', 'Resource · opens its page in the app',()=>{navigate(section.id);a.scrollIntoView({block:'center'});a.focus({preventScroll:true});});
+  const sectionName=Array.from(document.querySelectorAll('#menu option')).find(x=>x.value===section.id)?.textContent||section.id;
+  const heading=a.closest('.pdf-resource')?.querySelector('h2,h3')?.textContent;
+  const resourceName=/^\s*📖 View PDF\s*$/.test(a.textContent)&&heading?heading+' PDF':a.textContent;
+  add(resourceName+' · '+sectionName,href+' library resources BM522', 'Resource · opens its page in the app',()=>{navigate(section.id);a.scrollIntoView({block:'center'});a.focus({preventScroll:true});});
  }
  function render(){
   const q=normal(input.value);results.replaceChildren();clear.hidden=!input.value;
