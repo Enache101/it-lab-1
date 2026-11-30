@@ -28,7 +28,20 @@ readingButton();
 function download(name,text,type='text/plain'){const url=URL.createObjectURL(new Blob([text],{type}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 $('draft').value=state.draft;$('requirements').value=state.requirements;
 for(const [id,field]of[['draft','draft'],['requirements','requirements']])$(id).oninput=e=>{state[field]=e.target.value;save();};
-$('document').onchange=async e=>{const f=e.target.files[0];if(!f)return;if(!/\.(txt|md)$/i.test(f.name)||f.size>2000000){alert('Choose a .txt or .md file smaller than 2 MB, or paste the text.');return;}$('draft').value=state.draft=await f.text();save();};
+let importRun=0;
+$('document').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return;const run=++importRun,status=$('documentStatus');
+ $('document').disabled=true;$('checkDraft').disabled=true;$('review').setAttribute('aria-busy','true');
+ status.textContent='Reading '+f.name+' on this device…';
+ try{
+  const result=await window.ITLabImport.read(f,text=>{if(run===importRun)status.textContent=text;});
+  if(run!==importRun)return;
+  if($('draft').value.trim()&&$('draft').value!==result.text&&!confirm('Replace the text currently in the assignment box with this file?')){status.textContent='Import cancelled. Your existing text is unchanged.';return;}
+  $('draft').value=state.draft=result.text;save();$('reviewResult').textContent='';
+  status.textContent=f.name+' loaded. '+result.note+' This has not submitted your assignment to the university.';
+ }catch(error){status.textContent=(error?.message||'The file could not be read.')+' Your existing text is unchanged.';}
+ finally{if(run===importRun){$('document').disabled=false;$('checkDraft').disabled=false;$('review').removeAttribute('aria-busy');$('document').value='';}}
+};
 $('checkDraft').onclick=()=>{const text=$('draft').value.trim(),min=Number($('minWords').value),max=Number($('maxWords').value);if(!text){$('reviewResult').textContent='Add your main assignment text first.';return;}if(!Number.isInteger(min)||!Number.isInteger(max)||min<0||max<min){$('reviewResult').textContent='Enter a valid word range.';return;}const count=(text.match(/\S+/gu)||[]).length,req=$('requirements').value.split('\n').map(x=>x.trim()).filter(Boolean);$('reviewResult').innerHTML='<h2>Basic check results</h2><p>Approximate word count: <strong>'+count+'</strong>. '+(count<min?'Below the entered range.':count>max?'Above the entered range.':'Within the entered range.')+'</p><p>This count may differ from Microsoft Word. Verify your brief’s inclusion rules.</p>'+(!req.length?'<p>Add the brief’s required headings or phrases for a presence check.</p>':'<ul>'+req.map(r=>'<li>'+esc(r)+': <strong>'+(text.toLocaleLowerCase().includes(r.toLocaleLowerCase())?'phrase found':'not found')+'</strong>. Quality needs manual review.</li>').join('')+'</ul>');};
 $('saveDraft').onclick=()=>download('IT_lab_1_draft.txt',$('draft').value);
 $('exportProgress').onclick=()=>download('IT_lab_1_backup.json',JSON.stringify({version:1,savedAt:new Date().toISOString(),state},null,2),'application/json');
