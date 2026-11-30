@@ -1,6 +1,6 @@
-# AI review setup — connection pending
+# AI review setup — restricted owner pilot
 
-The public app currently runs local checks and prepares a portable AI review request. It does not send documents to a model and contains no API key.
+The app runs local checks and prepares portable requests. A separate restricted owner pilot sends only explicitly previewed sections through Cloudflare to Groq after consent. No provider API key is present in the app. Class AI access is not open.
 
 ## Suggested pilot: GroqCloud Free tier
 
@@ -34,4 +34,4 @@ Gemini is not the free recommendation for this UK-facing app: Google's current A
 - reviewer.js: two-document flow, identity confirmation, manual checklist and AI-request download.
 - document-import.js: local DOCX/PDF text import and limited DOCX structural signals. It does not visually verify layout.
 
-The missing prerequisites are the owner's provider account/key and an authenticated backend deployment. Do not mark AI connected until a real end-to-end test succeeds.
+Cloudflare encrypted secrets and DB quota binding are configured. A real fictional-sample request succeeded on 30 November 2026. Initial output was overly long and included unverified citation examples, so it must not be treated as trustworthy academic verification. Prompt guidance was tightened for concise mode-specific section feedback, no invented sources and no whole-document word-count conclusions. Review-model output remains fallible. Individual student access, full-rubric multi-section coverage, provider data-setting review and a fuller adversarial test suite remain before class rollout. Five owner requests per UTC day with a sixty-second gap; provider account free billing/limits must be checked independently. See backend/README.md.
