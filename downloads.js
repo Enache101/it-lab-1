@@ -21,7 +21,7 @@
  function register(control){
   if(control.dataset.downloadRegistered)return;
   const key=keyFor(control.dataset.downloadFile||control.href);if(!key)return;
-  control.dataset.downloadRegistered='true';
+  control.dataset.downloadRegistered='true';control.dataset.downloadKey=key;
   const wrap=document.createElement('span');wrap.className='download-control';
   control.before(wrap);wrap.append(control);
   const note=document.createElement('small');note.className='download-note';note.setAttribute('role','status');
@@ -40,5 +40,19 @@
  document.addEventListener('itlab-download-requested',event=>request(event.detail?.url));
  window.addEventListener('storage',event=>{if(event.key===storageKey){try{states=JSON.parse(event.newValue||'{}')||{};}catch{states={};}entries.forEach((_,key)=>draw(key));}});
  scan();
- new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});
+ new MutationObserver(changes=>{
+  // Story controls reuse the same link for different scene images.
+  for(const change of changes){
+   const control=change.target;
+   if(change.type==='attributes'&&control.matches('a[download][data-download-registered]')){
+    const old=control.dataset.downloadKey;
+    if(old===keyFor(control.href))continue;
+    entries.set(old,(entries.get(old)||[]).filter(item=>item.control!==control));
+    const wrapper=control.parentElement;
+    if(wrapper?.classList.contains('download-control'))wrapper.replaceWith(control);
+    delete control.dataset.downloadRegistered;delete control.dataset.downloadKey;
+   }
+  }
+  scan();
+ }).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['href']});
 })();
