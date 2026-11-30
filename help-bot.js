@@ -20,14 +20,15 @@
  }
  if(typeof module!=='undefined'&&module.exports)module.exports={answer};
  if(typeof document==='undefined')return;
- const button=document.createElement('button');button.type='button';button.className='itlab-bot-launch';button.id='askITLab';button.textContent='💬 Ask IT Lab';button.setAttribute('aria-haspopup','dialog');button.setAttribute('aria-controls','itlabBotDialog');
+ const button=document.createElement('button');button.type='button';button.className='itlab-bot-launch';button.id='askITLab';button.textContent='Ask IT Lab';button.setAttribute('aria-haspopup','dialog');button.setAttribute('aria-controls','itlabBotDialog');
  const dialog=document.createElement('dialog');dialog.id='itlabBotDialog';dialog.className='itlab-bot';dialog.setAttribute('aria-labelledby','itlabBotTitle');
- const header=document.createElement('header'),heading=document.createElement('h2'),close=document.createElement('button');heading.id='itlabBotTitle';heading.textContent='💬 Ask IT Lab';close.type='button';close.textContent='Close ✕';close.setAttribute('aria-label','Close Ask IT Lab');header.append(heading,close);
+ const header=document.createElement('header'),heading=document.createElement('h2'),close=document.createElement('button');heading.id='itlabBotTitle';heading.textContent='IT Lab helper';close.type='button';close.textContent='Close ✕';close.setAttribute('aria-label','Close Ask IT Lab');header.append(heading,close);
  const intro=document.createElement('p');intro.className='itlab-bot-intro';intro.textContent='Local app guide · no AI calls. Chat stays on this page and clears when you close it. Do not share private details.';
  const log=document.createElement('div');log.className='itlab-bot-log';log.setAttribute('role','log');log.setAttribute('aria-live','polite');log.setAttribute('aria-relevant','additions');log.setAttribute('aria-label','Conversation with IT Lab guide');
  const quick=document.createElement('div');quick.className='itlab-bot-quick';quick.setAttribute('aria-label','Example questions');
  const form=document.createElement('form'),label=document.createElement('label'),input=document.createElement('input'),send=document.createElement('button');label.htmlFor='itlabBotQuestion';label.textContent='Your question';input.id='itlabBotQuestion';input.type='text';input.maxLength=300;input.autocomplete='off';input.placeholder='For example: Where is the library?';input.required=true;send.type='submit';send.textContent='Ask →';form.append(label,input,send);
- dialog.append(header,intro,log,quick,form);document.body.append(button,dialog);
+ const info=document.createElement('details');info.className='itlab-bot-info';const infoTitle=document.createElement('summary');infoTitle.textContent='ⓘ Help & animation settings';info.append(infoTitle,intro);
+ dialog.append(header,info,log,quick,form);document.body.append(button,dialog);
  function navigate(section){dialog.close();if(typeof show==='function'&&document.getElementById(section))show(section);else location.href='./?helpPage='+encodeURIComponent(section);}
  function linkOrButton(a){let node;if(a.section){node=document.createElement('button');node.type='button';node.onclick=()=>navigate(a.section);}else{node=document.createElement('a');node.href=a.url;if(/^https:/.test(a.url)){node.target='_blank';node.rel='noopener noreferrer';}}node.textContent=a.label;return node;}
  function append(text,fromBot){const article=document.createElement('article');article.className=fromBot?'itlab-bot-reply':'itlab-bot-question';const p=document.createElement('p');p.textContent=text;article.append(p);log.append(article);while(log.children.length>20)log.firstElementChild.remove();return article;}
@@ -41,8 +42,9 @@
   for(const a of reply.actions||[]){if(a.run){const b=document.createElement('button');b.type='button';b.textContent=a.label;b.onclick=()=>{dialog.close();a.run();};article.append(b);}else article.append(linkOrButton(a));}
   log.scrollTop=log.scrollHeight;
  }
- for(const q of ['Christmas holidays','Where is the library?','Upload my assignment','Add to Home Screen']){const b=document.createElement('button');b.type='button';b.textContent=q;b.onclick=()=>respond(q);quick.append(b);}
- function open(){if(dialog.open)return;dialog.showModal();button.setAttribute('aria-expanded','true');if(!log.children.length){const hour=new Date().getHours();const greeting=hour<12?'Good morning':hour<18?'Good afternoon':'Good evening';append(greeting+'! How can I help you today? Ask about app pages, study resources or how to use IT Lab. For college dates I need an official source.',true);}input.focus();}
+ for(const [title,q] of [['Library','Where is the library?'],['Assignment help','Upload my assignment']]){const b=document.createElement('button');b.type='button';b.textContent=title;b.onclick=()=>respond(q);quick.append(b);}
+ function open(){if(dialog.open)return;dialog.showModal();button.setAttribute('aria-expanded','true');if(!log.children.length){const hour=new Date().getHours();const greeting=hour<12?'Good morning':hour<18?'Good afternoon':'Good evening';append(greeting+'! How can I help you? Choose a shortcut below or type your question.',true);}input.focus();}
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dialog.open){e.preventDefault();e.stopPropagation();dialog.close();}},true);
  button.onclick=open;close.onclick=()=>dialog.close();dialog.addEventListener('close',()=>{log.replaceChildren();input.value='';button.setAttribute('aria-expanded','false');button.focus();});
  form.onsubmit=e=>{e.preventDefault();const q=input.value.trim();if(q){respond(q);input.value='';input.focus();}};
  const requestedPage=new URLSearchParams(location.search).get('helpPage');
@@ -50,7 +52,7 @@
  if(requestedPage&&allowedPages.includes(requestedPage)&&typeof show==='function')show(requestedPage);
  const credit=document.createElement('p');credit.className='itlab-helper-credit';
  const artist=document.createElement('a');artist.href='https://lottiefiles.com/free-animation/robot-says-hello-iUyDAnJFQ3';artist.target='_blank';artist.rel='noopener noreferrer';artist.textContent='Robot artwork: Mikhail Voloshin';
- const licence=document.createElement('a');licence.href='https://lottiefiles.com/page/license';licence.target='_blank';licence.rel='noopener noreferrer';licence.textContent='Lottie Simple License';credit.append(artist,' · ',licence);dialog.append(credit);
+ const licence=document.createElement('a');licence.href='https://lottiefiles.com/page/license';licence.target='_blank';licence.rel='noopener noreferrer';licence.textContent='Lottie Simple License';credit.append(artist,' · ',licence);info.append(credit);
  const avatarScript=document.createElement('script');avatarScript.src='./helper-avatar.js?v=20261130-39';document.head.append(avatarScript);
  window.ITLabBot={open};
 })();
