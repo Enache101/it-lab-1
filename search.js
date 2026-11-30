@@ -78,6 +78,7 @@
   for(const a of data)add(a.code+' '+a.assessmentCode+' · '+a.name,'homework assignment brief '+a.code,'Assignment · show in the app',()=>{navigate('assignments');const filter=document.getElementById('assignmentSearch');filter.value=a.code+' '+a.assessmentCode;filter.dispatchEvent(new Event('input',{bubbles:true}));});
   renderModule();if(input.value)render();
  }).catch(()=>{});
+ window.ITLabSearch={find(text){const words=normal(text).split(' ').filter(Boolean);return words.length?entries.filter(e=>words.every(w=>e.words.includes(w))).slice(0,8).map(e=>({title:e.title,run:e.run})):[];}};
  const initial=new URLSearchParams(location.search).get('search');
  if(initial){input.value=initial.slice(0,80);render();}
 })();
