@@ -25,3 +25,17 @@ body{padding-bottom:5.5rem}
 .itlab-bot-quick button{margin:0;font-size:.85em!important;padding:.35rem .6rem!important}
 .itlab-bot form{padding:.45rem .8rem .7rem}
 @media(max-width:450px){.itlab-bot-intro{font-size:.85em;margin:.2rem 0}.itlab-bot-quick button{font-size:.8em!important}.itlab-bot-log{max-height:none}.itlab-bot form label{margin:.1rem 0}}
+
+/* Green helper: one short greeting, replay on hover/focus, device motion preference respected. */
+.itlab-bot-launch{display:flex!important;align-items:center;gap:.25rem;padding:.25rem .85rem .25rem .1rem!important;min-height:76px;max-width:calc(100vw - 2rem);font-weight:700}
+.itlab-helper-avatar{display:block;width:82px;height:72px;flex:0 0 82px;overflow:hidden;pointer-events:none}
+.itlab-helper-fallback{display:grid;place-items:center;height:100%;font-size:2.5rem}
+.itlab-helper-fallback[hidden]{display:none!important}
+.itlab-helper-render{display:block;width:100%;height:100%}
+.itlab-helper-render svg{width:100%!important;height:100%!important;display:block}
+.itlab-bot .itlab-helper-motion{align-self:flex-start;margin:0 .8rem .25rem;font-size:.8rem!important;min-height:36px;padding:.2rem .6rem!important}
+.itlab-bot .itlab-helper-motion:disabled{opacity:.8;cursor:default}
+.itlab-helper-credit{margin:.2rem .8rem .4rem;font-size:.7rem;flex-shrink:0;color:#315247}
+.itlab-bot .itlab-helper-credit a{display:inline!important;min-height:0;padding:0!important;margin:0;border:0!important;border-radius:0!important;background:transparent!important;color:#164f42!important;text-decoration:underline;font-size:inherit!important}
+body{padding-bottom:7.5rem}
+@media(max-width:450px){.itlab-helper-avatar{width:64px;height:64px;flex-basis:64px}.itlab-bot-launch{min-height:68px;font-size:.95rem!important}.itlab-helper-credit{font-size:.65rem}}

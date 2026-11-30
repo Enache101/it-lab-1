@@ -42,11 +42,15 @@
   log.scrollTop=log.scrollHeight;
  }
  for(const q of ['Christmas holidays','Where is the library?','Upload my assignment','Add to Home Screen']){const b=document.createElement('button');b.type='button';b.textContent=q;b.onclick=()=>respond(q);quick.append(b);}
- function open(){if(dialog.open)return;dialog.showModal();if(!log.children.length)append('Hello! Ask me about app pages, study resources or how to use IT Lab. For college dates I need an official source.',true);input.focus();}
- button.onclick=open;close.onclick=()=>dialog.close();dialog.addEventListener('close',()=>{log.replaceChildren();input.value='';button.focus();});
+ function open(){if(dialog.open)return;dialog.showModal();button.setAttribute('aria-expanded','true');if(!log.children.length){const hour=new Date().getHours();const greeting=hour<12?'Good morning':hour<18?'Good afternoon':'Good evening';append(greeting+'! How can I help you today? Ask about app pages, study resources or how to use IT Lab. For college dates I need an official source.',true);}input.focus();}
+ button.onclick=open;close.onclick=()=>dialog.close();dialog.addEventListener('close',()=>{log.replaceChildren();input.value='';button.setAttribute('aria-expanded','false');button.focus();});
  form.onsubmit=e=>{e.preventDefault();const q=input.value.trim();if(q){respond(q);input.value='';input.focus();}};
  const requestedPage=new URLSearchParams(location.search).get('helpPage');
  const allowedPages=['home','library','modules','review','assignments','booking','flashcards','help','film','parkride','bm522','quiz','settings','timetable'];
  if(requestedPage&&allowedPages.includes(requestedPage)&&typeof show==='function')show(requestedPage);
+ const credit=document.createElement('p');credit.className='itlab-helper-credit';
+ const artist=document.createElement('a');artist.href='https://lottiefiles.com/free-animation/robot-says-hello-iUyDAnJFQ3';artist.target='_blank';artist.rel='noopener noreferrer';artist.textContent='Robot artwork: Mikhail Voloshin';
+ const licence=document.createElement('a');licence.href='https://lottiefiles.com/page/license';licence.target='_blank';licence.rel='noopener noreferrer';licence.textContent='Lottie Simple License';credit.append(artist,' · ',licence);dialog.append(credit);
+ const avatarScript=document.createElement('script');avatarScript.src='./helper-avatar.js?v=20261130-39';document.head.append(avatarScript);
  window.ITLabBot={open};
 })();
