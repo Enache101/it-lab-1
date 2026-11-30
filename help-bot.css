@@ -18,3 +18,10 @@
 .itlab-bot input{min-width:0;width:100%;box-sizing:border-box;background:#fff!important;color:#102f29!important;border:2px solid #568477!important;border-radius:12px;padding:.6rem;font:inherit;min-height:48px}
 body{padding-bottom:5.5rem}
 @media(max-width:450px){.itlab-bot{width:calc(100vw - 1rem);max-height:calc(100dvh - 1rem)}.itlab-bot-log{max-height:40dvh}.itlab-bot-quick button{font-size:.9em!important}.itlab-bot header{gap:.3rem}}
+.itlab-bot[open]{display:flex;flex-direction:column;height:min(760px,calc(100dvh - 1.2rem));overflow:hidden}
+.itlab-bot header,.itlab-bot-intro,.itlab-bot-quick,.itlab-bot form{flex-shrink:0}
+.itlab-bot-log{flex:1;min-height:80px;max-height:none}
+.itlab-bot-quick{display:flex;flex-wrap:wrap;gap:.2rem;padding:.2rem .8rem;margin:.1rem 0}
+.itlab-bot-quick button{margin:0;font-size:.85em!important;padding:.35rem .6rem!important}
+.itlab-bot form{padding:.45rem .8rem .7rem}
+@media(max-width:450px){.itlab-bot-intro{font-size:.85em;margin:.2rem 0}.itlab-bot-quick button{font-size:.8em!important}.itlab-bot-log{max-height:none}.itlab-bot form label{margin:.1rem 0}}
