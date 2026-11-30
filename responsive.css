@@ -1,0 +1,28 @@
+/* Layout follows available space, including zoom and landscape. */
+html{scroll-padding-top:1rem}
+body,main,section,article,.grid>*{min-width:0}
+main img,main video,main canvas{max-width:100%;height:auto}
+main iframe{max-width:100%}
+main h1,main h2,main h3,main p,main a,main label{overflow-wrap:anywhere}
+body>header{max-width:100%;box-sizing:border-box}
+body>header>*{min-width:0}
+body>header select{max-width:100%}
+.itlab-bot{max-width:calc(100vw - 1rem);max-height:min(600px,calc(100dvh - 1rem));margin:auto}
+.itlab-bot header{padding-inline:.7rem!important}
+.itlab-bot header label{margin:0}
+.itlab-bot-log{overscroll-behavior:contain}
+@media(max-width:600px){
+ main{width:100%;box-sizing:border-box}
+ .itlab-bot{width:calc(100vw - 1rem)}
+ .itlab-bot form{padding-bottom:max(.5rem,env(safe-area-inset-bottom))}
+}
+@media(min-width:1600px){
+ html{font-size:112.5%}
+ body>main{max-width:1280px}
+}
+/* Short landscape windows keep controls visible and scroll messages. */
+@media(max-height:480px){
+ .itlab-bot{height:calc(100dvh - 1rem)}
+ .itlab-bot-info{max-height:20dvh}
+ .itlab-bot-log{min-height:0}
+}

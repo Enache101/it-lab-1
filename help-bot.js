@@ -43,7 +43,7 @@
   log.scrollTop=log.scrollHeight;
  }
  for(const [title,q] of [['Library','Where is the library?'],['Assignment help','Upload my assignment']]){const b=document.createElement('button');b.type='button';b.textContent=title;b.onclick=()=>respond(q);quick.append(b);}
- function open(){if(dialog.open)return;dialog.showModal();button.setAttribute('aria-expanded','true');if(!log.children.length){const hour=new Date().getHours();const greeting=hour<12?'Good morning':hour<18?'Good afternoon':'Good evening';append(greeting+'! How can I help you? Choose a shortcut below or type your question.',true);}input.focus();}
+ function open(){if(dialog.open)return;dialog.showModal();button.setAttribute('aria-expanded','true');if(!log.children.length){const hour=new Date().getHours();const greeting=hour<12?'Good morning':hour<18?'Good afternoon':'Good evening';append(greeting+'! How can I help you? Choose a shortcut below or type your question.',true);}if(matchMedia('(pointer:coarse)').matches)close.focus();else input.focus();}
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dialog.open){e.preventDefault();e.stopPropagation();dialog.close();}},true);
  button.onclick=open;close.onclick=()=>dialog.close();dialog.addEventListener('close',()=>{log.replaceChildren();input.value='';button.setAttribute('aria-expanded','false');button.focus();});
  form.onsubmit=e=>{e.preventDefault();const q=input.value.trim();if(q){respond(q);input.value='';input.focus();}};
