@@ -7,6 +7,19 @@
     "APP_ORIGIN": "https://enache101.github.io",
     "NOTIFICATIONS_ENABLED": "false"
   },
-  "triggers": { "crons": ["*/5 * * * *"] },
-  "observability": { "enabled": false }
+  "triggers": {
+    "crons": [
+      "*/5 * * * *"
+    ]
+  },
+  "observability": {
+    "enabled": false
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "it-lab-notifications",
+      "database_id": "f64d5904-c444-4c77-8b5a-5c1a30bb1f31"
+    }
+  ]
 }
