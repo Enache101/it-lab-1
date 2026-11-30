@@ -1,0 +1,12 @@
+{
+  "name": "it-lab-notifications",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-30",
+  "workers_dev": true,
+  "vars": {
+    "APP_ORIGIN": "https://enache101.github.io",
+    "NOTIFICATIONS_ENABLED": "false"
+  },
+  "triggers": { "crons": ["*/5 * * * *"] },
+  "observability": { "enabled": false }
+}
