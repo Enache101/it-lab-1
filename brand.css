@@ -1,0 +1,12 @@
+/* Approved IT Lab 1 book/play/progress identity. */
+body>header{background:#073e3d;color:#fff}
+html body .itlab-brand,html body .itlab-brand:visited{display:inline-flex;align-items:center;gap:.65rem;text-decoration:none;color:#fff;flex-shrink:0;line-height:1.1;text-align:left}
+.itlab-brand img{display:block;width:56px;height:56px;border-radius:14px;box-shadow:0 3px 12px #001e1d66;border:1px solid #65c7be66}
+html body .itlab-brand>span{font:800 1.3rem/1.15 system-ui,sans-serif;letter-spacing:.04em;color:#fff}
+.itlab-brand b{color:#ffc04d}
+.itlab-brand small{display:block;font:500 .66rem/1.5 system-ui,sans-serif;letter-spacing:.015em;margin-top:.2rem;color:#e2f4f1}
+.film-brand-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin:0 0 1.2rem;padding:1rem;border-radius:18px}
+body .film-brand-header>a:not(.itlab-brand){color:#fff}
+html body .itlab-brand:focus-visible{outline:3px solid #ffc04d;outline-offset:5px;border-radius:8px}
+@media(max-width:600px){.itlab-brand img{width:48px;height:48px}html body .itlab-brand>span{font-size:1.1rem}}
+@media(forced-colors:active){html body .itlab-brand,html body .itlab-brand>span,html body .itlab-brand small{color:LinkText}.itlab-brand b{color:LinkText}}
