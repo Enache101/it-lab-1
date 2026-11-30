@@ -11,3 +11,6 @@ Five total requests per UTC day with60seconds between requests. Counter updates 
 Bundled policy from review-policy.json. Plain-text response must be rendered as textContent, never untrusted HTML. Output may be incomplete and must be labelled. No document storage or application console logging. Database stores only daily usage counts/timestamps.
 
 Not ready for unrestricted class rollout: individual access/quotas, data settings, consent UI, live synthetic test and frontend integration remain. Do not distribute the owner access code.
+
+
+30 November 2026 live pilot: encrypted secrets configured, actual fictional-sample requests completed. Active validated Worker uses strict JSON responses, exact-excerpt checks and conservative attribution/number/expansion gates. Failed or unsupported feedback is withheld. These are partial safeguards, not proof of correctness. Final grammar sample passed; class access and full assignment coverage remain pending. No actual student assignment was sent during testing.
