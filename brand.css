@@ -156,13 +156,15 @@ body > .itlab-topbar {
   background: url("./assets/header/student-study.webp") 66.6667% 100% / 400% 200% no-repeat;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .itlab-student-character {
-    animation: itlab-student-exit 4.8s ease-in forwards,
-      itlab-student-poses 4.8s steps(1) forwards;
+  .itlab-student-scene[data-loop] .itlab-student-character {
+    animation: itlab-student-exit 4.8s ease-in infinite,
+      itlab-student-poses 4.8s steps(1) infinite;
   }
 }
 @keyframes itlab-student-exit {
+  0% { opacity: 0; }
   0%, 65% { left: 50%; transform: translateX(-50%); }
+  7%, 100% { opacity: 1; }
   100% { left: 100%; transform: translateX(0); }
 }
 @keyframes itlab-student-poses {

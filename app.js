@@ -71,6 +71,25 @@ function tick(){const seconds=Math.max(0,Math.ceil((deadline-Date.now())/1000));
 function renderQuestion(){if(position>=session.length){finish('All questions answered.');return;}checked=false;const q=session[position];$('quizProgress').textContent=`Question ${position+1} of ${session.length}`;$('question').innerHTML='<h2>'+esc(q.question)+'</h2>';$('feedback').textContent='';$('feedback').className='';$('nextQuestion').hidden=true;$('choices').replaceChildren();shuffle(q.options.map((text,index)=>({text,index}))).forEach(o=>{const b=document.createElement('button');b.textContent=o.text;b.onclick=()=>{if(checked||!deadline)return;if(Date.now()>=deadline){finish('60 minutes elapsed.');return;}checked=true;const correct=o.index===q.answer;b.className=correct?'correct':'wrong';$('choices').querySelectorAll('button').forEach(x=>x.disabled=true);$('feedback').className=correct?'correct':'wrong';$('feedback').textContent=(correct?'Correct. ':'Incorrect. Correct answer: '+q.options[q.answer]+'. ')+q.why;const record={id:q.id,correct};results.push(record);state.answers.push(record);state.answers=state.answers.slice(-10000);save();$('nextQuestion').hidden=false;summary();};$('choices').append(b);});}
 $('startQuiz').onclick=()=>{if(deadline&&!confirm('End the current session and start a new one?'))return;clearInterval(interval);const level=$('level').value;session=shuffle(questions.filter(q=>level==='all'||q.level===level));position=0;results=[];deadline=Date.now()+3600000;renderQuestion();tick();interval=setInterval(tick,500);};$('nextQuestion').onclick=()=>{if(!checked)return;position++;renderQuestion();};document.addEventListener('visibilitychange',()=>{if(deadline)tick();});
 function renderAssignments(){const q=$('assignmentSearch').value.toLowerCase();$('assignmentList').innerHTML=assignments.filter(a=>q.split(/\s+/).filter(Boolean).every(term=>(a.code+' '+a.name+' '+a.assessmentCode).toLowerCase().includes(term))).map(a=>{const due=new Date(a.due+'T14:00:00Z'),days=Math.ceil((due-Date.now())/86400000);return '<article><h2>'+esc(a.code+' · '+a.assessmentCode+' · '+a.name)+'</h2><p>Deadline: '+esc(a.due)+' before 14:00 UK time · '+(days<0?'Deadline passed':days===0?'Due today':days+' days remaining')+'</p><a href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer">Open assignment brief ↗</a></article>';}).join('')||'<p>No matching assignments.</p>';}$('assignmentSearch').oninput=renderAssignments;
+const loopStudent = $('loopStudent');
+const studentScene = document.querySelector('.itlab-student-scene');
+const studentMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let studentLoopEnabled = true;
+try { studentLoopEnabled = localStorage.getItem('itlab-student-loop') !== 'off'; } catch {}
+function updateStudentLoop() {
+ const enabled = studentLoopEnabled && !studentMotion.matches;
+ studentScene.toggleAttribute('data-loop', enabled);
+ loopStudent.checked = enabled;
+ loopStudent.disabled = studentMotion.matches;
+}
+loopStudent.onchange = () => {
+ studentLoopEnabled = loopStudent.checked;
+ try { localStorage.setItem('itlab-student-loop', studentLoopEnabled ? 'on' : 'off'); } catch {}
+ updateStudentLoop();
+};
+studentMotion.addEventListener('change', updateStudentLoop);
+updateStudentLoop();
+
 $('refreshApp').onclick = () => {
  const status = $('refreshAppStatus');
  if (!navigator.onLine) {
