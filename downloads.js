@@ -75,7 +75,7 @@
   entries.get(key).push({control,note,confirm,reset});draw(key);
  }
  function scan(){
-  document.querySelectorAll('a[download]:not([data-download-registered])').forEach(register);
+  document.querySelectorAll('a[download]:not([data-download-registered]):not([data-plain-download])').forEach(register);
   for(const [selector,title,paragraphs] of actionHelp){
    document.querySelectorAll(selector).forEach(control=>{
     if(control.dataset.infoRegistered)return;control.dataset.infoRegistered='true';
@@ -83,7 +83,7 @@
    });
   }
  }
- document.addEventListener('click',event=>{const a=event.target.closest('a[download]');if(a&&!event.defaultPrevented&&event.button===0)request(a.href);});
+ document.addEventListener('click',event=>{const a=event.target.closest('a[download]:not([data-plain-download])');if(a&&!event.defaultPrevented&&event.button===0)request(a.href);});
  document.addEventListener('itlab-download-requested',event=>request(event.detail?.url));
  window.addEventListener('storage',event=>{if(event.key===storageKey){try{states=JSON.parse(event.newValue||'{}')||{};}catch{states={};}entries.forEach((_,key)=>draw(key));}});
  scan();

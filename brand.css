@@ -21,7 +21,7 @@ html body .itlab-brand:focus-visible{outline:3px solid #ffc04d;outline-offset:5p
   display: block;
 }
 .itlab-header-qr img {
-  width: clamp(88px, 9vw, 112px);
+  width: clamp(72px, 8vw, 88px);
   height: auto;
 }
 .itlab-header-qr:focus-visible {
@@ -76,4 +76,56 @@ html body .itlab-brand:focus-visible{outline:3px solid #ffc04d;outline-offset:5p
 @keyframes itlab-banner-slide {
   from { transform: translateX(var(--slide-start, 100%)); }
   to { transform: translateX(0); }
+}
+
+/* Compact homepage header. Keep the QR's white scanning border clear. */
+body > .itlab-topbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 18rem);
+  gap: .45rem .85rem;
+  padding: .55rem max(.75rem, calc((100vw - 1050px) / 2));
+  border-bottom: 1px solid #83b9aa;
+  background: #103e3b;
+  background-image: radial-gradient(ellipse at 12% 0%, #327668a6, transparent 60%),
+    linear-gradient(145deg, #124942eb, #062f30f7);
+  box-shadow: inset 0 1px #ffffff40, 0 3px 12px #12332e25;
+}
+@supports (backdrop-filter: blur(12px)) or (-webkit-backdrop-filter: blur(12px)) {
+  body > .itlab-topbar {
+    background-color: #103e3bd9;
+    -webkit-backdrop-filter: blur(12px) saturate(1.25);
+    backdrop-filter: blur(12px) saturate(1.25);
+  }
+}
+.itlab-topbar .itlab-header-qr {
+  flex: none;
+  padding: 2px;
+  border: 1px solid #ffffff52;
+  border-radius: 6px;
+}
+.itlab-topbar #connection {
+  font-size: .8rem;
+  color: #e2f4f1;
+}
+.itlab-topbar .itlab-section-picker {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: .55rem;
+  width: 100%;
+  margin: 0;
+  font-size: .875rem;
+}
+.itlab-topbar #menu {
+  width: 100%;
+  min-height: 44px;
+}
+@media (max-width: 600px) {
+  body > .itlab-topbar { grid-template-columns: minmax(0, 1fr) auto; }
+  .itlab-topbar .itlab-section-picker { grid-column: 1 / -1; }
+  .itlab-topbar .itlab-brand { flex-shrink: 1; }
+}
+@media (forced-colors: active) {
+  body > .itlab-topbar { background: Canvas; color: CanvasText; }
+  .itlab-topbar #connection { color: CanvasText; }
 }
