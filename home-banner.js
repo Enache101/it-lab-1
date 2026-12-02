@@ -9,14 +9,16 @@
   const hover = matchMedia('(hover: hover)');
   let index = 0;
   let timer;
+  let touchStart;
+  let suppressTouchClick = false;
   let playing = !motion.matches;
 
   function scheduleRotation() {
     clearTimeout(timer);
     play.textContent = playing ? 'Pause rotation' : 'Start rotation';
     slideGroup.setAttribute('aria-live', playing ? 'off' : 'polite');
-    if (playing && !home.hidden && !document.hidden && !(hover.matches && banner.matches(':hover'))) {
-      timer = setTimeout(() => showSlide(1), 5500);
+    if (playing && !touchStart && !home.hidden && !document.hidden && !(hover.matches && banner.matches(':hover'))) {
+      timer = setTimeout(() => showSlide(1), 2000);
     }
   }
 
@@ -41,6 +43,36 @@
     showSlide(1);
   });
 
+  slideGroup.addEventListener('pointerdown', event => {
+    if (event.pointerType !== 'touch' || !event.isPrimary) return;
+    suppressTouchClick = false;
+    touchStart = { id: event.pointerId, x: event.clientX, y: event.clientY };
+    clearTimeout(timer);
+  });
+  slideGroup.addEventListener('pointerup', event => {
+    if (touchStart?.id !== event.pointerId) return;
+    const horizontal = event.clientX - touchStart.x;
+    const vertical = event.clientY - touchStart.y;
+    touchStart = undefined;
+    if (Math.abs(horizontal) >= 40 && Math.abs(horizontal) > 1.25 * Math.abs(vertical)) {
+      suppressTouchClick = true;
+      playing = false;
+      showSlide(horizontal < 0 ? 1 : -1);
+    } else {
+      scheduleRotation();
+    }
+  });
+  slideGroup.addEventListener('click', event => {
+    if (suppressTouchClick && event.pointerType === 'touch') {
+      event.preventDefault();
+      event.stopPropagation();
+    }
+  }, { capture: true });
+  slideGroup.addEventListener('pointercancel', event => {
+    if (touchStart?.id !== event.pointerId) return;
+    touchStart = undefined;
+    scheduleRotation();
+  });
   slideGroup.addEventListener('focusin', () => {
     playing = false;
     scheduleRotation();

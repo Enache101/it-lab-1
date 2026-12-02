@@ -48,6 +48,7 @@ html body .itlab-brand:focus-visible{outline:3px solid #ffc04d;outline-offset:5p
 }
 .home-banner-slides {
   overflow: clip;
+  touch-action: pan-y pinch-zoom;
 }
 .home-banner-slide:not([hidden]) {
   display: flex;
@@ -62,7 +63,7 @@ html body .itlab-brand:focus-visible{outline:3px solid #ffc04d;outline-offset:5p
     animation: itlab-home-reveal 240ms ease-out;
   }
   .home-banner-slide:not([hidden])[data-direction] {
-    animation: itlab-banner-slide 600ms ease-out;
+    animation: itlab-banner-slide 320ms ease-out;
   }
   .home-banner-slide[data-direction="previous"] {
     --slide-start: -100%;
