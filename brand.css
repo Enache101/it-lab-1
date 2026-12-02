@@ -100,22 +100,31 @@ body > .itlab-topbar {
 }
 html body .itlab-qr-share .itlab-qr-download {
   display: inline-flex;
+  justify-self: center;
   align-items: center;
   justify-content: center;
-  min-height: 30px;
-  padding: .15rem .35rem;
-  border-radius: 8px;
-  background: #d9f3e9;
+  min-width: 40px;
+  min-height: 34px;
+  padding: .1rem .3rem;
+  border: 1px solid #a3d5c4;
+  border-radius: 9px;
+  background: linear-gradient(165deg, #effff6, #a8debf);
   color: #07563c;
-  font-size: .72rem;
-  font-weight: 700;
-  text-align: center;
-  line-height: 1.2;
-  overflow-wrap: anywhere;
+  font-size: 1rem;
+  line-height: 1;
+  text-decoration: none;
+}
+html body .itlab-qr-share .itlab-qr-download[data-requested] {
+  border-color: #e6a4a8;
+  background: linear-gradient(165deg, #fff0ed, #f3aab1);
+  color: #8f1830;
 }
 html body .itlab-qr-share .itlab-qr-download:active {
-  color: #8f1830;
-  background: #fff0ee;
+  filter: brightness(.85);
+}
+html body .itlab-qr-share .itlab-qr-download:focus-visible {
+  outline: 2px solid #ffc04d;
+  outline-offset: 2px;
 }
 .itlab-topbar #connection {
   justify-self: start;

@@ -90,6 +90,14 @@ loopStudent.onchange = () => {
 studentMotion.addEventListener('change', updateStudentLoop);
 updateStudentLoop();
 
+const downloadBarcode = $('downloadBarcode');
+downloadBarcode.addEventListener('click', event => {
+ if (event.defaultPrevented) return;
+ downloadBarcode.setAttribute('data-requested', '');
+ downloadBarcode.setAttribute('aria-label', 'Download barcode again');
+ downloadBarcode.title = 'Download requested. Tap to download again.';
+});
+
 const updateAppButton = $('updateAppNow');
 const updateAppMessage = $('appUpdateMessage');
 const currentRelease = document.documentElement.dataset.release;
