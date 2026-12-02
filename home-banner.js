@@ -16,13 +16,14 @@
     play.textContent = playing ? 'Pause rotation' : 'Start rotation';
     slideGroup.setAttribute('aria-live', playing ? 'off' : 'polite');
     if (playing && !home.hidden && !document.hidden && !(hover.matches && banner.matches(':hover'))) {
-      timer = setTimeout(() => showSlide(1), 8000);
+      timer = setTimeout(() => showSlide(1), 5500);
     }
   }
 
   function showSlide(step) {
     slides[index].hidden = true;
     index = (index + step + slides.length) % slides.length;
+    slides[index].dataset.direction = step < 0 ? 'previous' : 'next';
     slides[index].hidden = false;
     scheduleRotation();
   }

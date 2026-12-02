@@ -11,31 +11,22 @@ html body .itlab-brand:focus-visible{outline:3px solid #ffc04d;outline-offset:5p
 @media(max-width:600px){.itlab-brand img{width:48px;height:48px}html body .itlab-brand>span{font-size:1.1rem}}
 @media(forced-colors:active){html body .itlab-brand,html body .itlab-brand>span,html body .itlab-brand small{color:LinkText}.itlab-brand b{color:LinkText}}
 
-.home-welcome {
-  display: grid;
-  gap: 1rem;
-  align-items: start;
-  margin-bottom: 1rem;
+.itlab-header-brand {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
 }
-.home-qr {
-  width: min(100%, 216px);
-}
-.home-qr img {
+.itlab-header-qr,
+.itlab-header-qr img {
   display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1;
 }
-@media (min-width: 720px) {
-  .home-welcome {
-    grid-template-columns: 216px minmax(0, 1fr);
-  }
-  .home-welcome > :first-child {
-    grid-area: 1 / 2;
-  }
-  .home-qr {
-    grid-area: 1 / 1;
-  }
+.itlab-header-qr img {
+  width: clamp(88px, 9vw, 112px);
+  height: auto;
+}
+.itlab-header-qr:focus-visible {
+  outline: 3px solid #ffc04d;
+  outline-offset: 4px;
 }
 
 .home-banner {
@@ -55,6 +46,9 @@ html body .itlab-brand:focus-visible{outline:3px solid #ffc04d;outline-offset:5p
   gap: .5rem;
   margin-bottom: .75rem;
 }
+.home-banner-slides {
+  overflow: clip;
+}
 .home-banner-slide:not([hidden]) {
   display: flex;
   flex-direction: column;
@@ -64,12 +58,21 @@ html body .itlab-brand:focus-visible{outline:3px solid #ffc04d;outline-offset:5p
   margin-top: 0;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .home-welcome,
-  .home-banner-slide:not([hidden]) {
+  .home-welcome {
     animation: itlab-home-reveal 240ms ease-out;
+  }
+  .home-banner-slide:not([hidden])[data-direction] {
+    animation: itlab-banner-slide 600ms ease-out;
+  }
+  .home-banner-slide[data-direction="previous"] {
+    --slide-start: -100%;
   }
 }
 @keyframes itlab-home-reveal {
   from { opacity: .65; transform: translateY(.3rem); }
   to { opacity: 1; transform: translateY(0); }
+}
+@keyframes itlab-banner-slide {
+  from { transform: translateX(var(--slide-start, 100%)); }
+  to { transform: translateX(0); }
 }

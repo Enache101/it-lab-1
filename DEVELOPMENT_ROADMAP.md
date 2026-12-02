@@ -2,8 +2,8 @@
 
 | Priority | Feature | Status | Evidence or remaining work |
 | --- | --- | --- | --- |
-| 1 | Green QR with original logo | Completed | Live on GitHub Pages. Software decoding and responsive layout verified at five browser viewport sizes. |
-| 2 | Animated homepage and rotating banner | Completed | Chromium checks covered auto-rotation, pause, manual controls, quiz navigation, reduced motion and offline reload, from 320 to 1920 pixels wide. |
+| 1 | Green QR with original logo | Completed | Top-left header QR, replacing the homepage copy. Software decoding verified at five Chromium viewport sizes. |
+| 2 | Animated homepage and rotating banner | Completed | Slides now move horizontally. Chromium checks covered real-time auto-rotation, both directions, reduced motion and offline reload, from 320 to 1920 pixels wide. |
 | 3 | Site-wide responsive layout | Pending | Audit all primary views and shared controls on phone, tablet, laptop and projector layouts. |
 | 4 | Responsive green assistant | Pending | Review the existing viewport adaptations and test the assistant across screen sizes. |
 | 5 | Remove the assistant's white message icon | Pending | Identify and remove the extra welcome icon while retaining the launcher. |
