@@ -81,7 +81,7 @@ html body .itlab-brand:focus-visible{outline:3px solid #ffc04d;outline-offset:5p
 /* Compact homepage header. Keep the QR's white scanning border clear. */
 body > .itlab-topbar {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 18rem);
+  grid-template-columns: auto minmax(0, 16rem) minmax(0, 1fr);
   gap: .45rem .85rem;
   padding: .55rem max(.75rem, calc((100vw - 1050px) / 2));
   border-bottom: 1px solid #83b9aa;
@@ -104,10 +104,13 @@ body > .itlab-topbar {
   border-radius: 6px;
 }
 .itlab-topbar #connection {
+  grid-area: 1 / 3;
+  justify-self: end;
   font-size: .8rem;
   color: #e2f4f1;
 }
 .itlab-topbar .itlab-section-picker {
+  grid-area: 1 / 2;
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
   align-items: center;
@@ -122,7 +125,12 @@ body > .itlab-topbar {
 }
 @media (max-width: 600px) {
   body > .itlab-topbar { grid-template-columns: minmax(0, 1fr) auto; }
-  .itlab-topbar .itlab-section-picker { grid-column: 1 / -1; }
+  .itlab-topbar #connection { grid-area: 1 / 2; }
+  .itlab-topbar .itlab-section-picker {
+    grid-area: 2 / 1 / 3 / -1;
+    width: min(100%, clamp(12rem, 68%, 15rem));
+    justify-self: start;
+  }
   .itlab-topbar .itlab-brand { flex-shrink: 1; }
 }
 @media (forced-colors: active) {
