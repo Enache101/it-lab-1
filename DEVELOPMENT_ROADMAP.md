@@ -6,7 +6,7 @@
 | 2 | Animated homepage and rotating banner | Completed | Horizontal slides rotate every two seconds. Swipe or use Previous and Next for manual control. Details from the earlier homepage plan are tracked below. |
 | 3 | Site-wide responsive layout | Completed | Checked 109 Chromium screen and viewport combinations, including phone landscape and large text. Fixed narrow-screen audio overflow and enabled projector text scaling. ParkRide diagrams keep their own scroll areas. Real-device Safari and Android Chrome testing remains a release QA item. |
 | 4 | Responsive green assistant | Completed | Compact launcher and narrower panel. Header and question form stay visible while the conversation, help details and shortcuts scroll together. Tested in Chromium across seven viewports, including a simulated keyboard resize, and on standalone pages and offline. Physical iPhone keyboard testing remains pending. |
-| 5 | Remove the assistant's white message icon | Pending | Identify and remove the extra welcome icon while retaining the launcher. |
+| 5 | Remove the assistant's white message icon | Completed | Removed the white Hello bubble from the robot artwork. The launcher, motion settings and offline helper remain available. |
 | 6 | British and American male and female voices | Pending | Verify availability, naturalness and licence terms before integrating free voices. |
 | 7 | Assistant gestures | Pending | Review existing animations, then add waving, pointing, thinking and celebrating. |
 | 8 | Text visibility, contrast and accessibility | Pending | Audit readability, focus and keyboard use across supported themes. |

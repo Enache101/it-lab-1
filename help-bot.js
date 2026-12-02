@@ -74,6 +74,6 @@
  const credit=document.createElement('p');credit.className='itlab-helper-credit';
  const artist=document.createElement('a');artist.href='https://lottiefiles.com/free-animation/robot-says-hello-iUyDAnJFQ3';artist.target='_blank';artist.rel='noopener noreferrer';artist.textContent='Robot artwork: Mikhail Voloshin';
  const licence=document.createElement('a');licence.href='https://lottiefiles.com/page/license';licence.target='_blank';licence.rel='noopener noreferrer';licence.textContent='Lottie Simple License';credit.append(artist,' · ',licence);info.append(credit);
- const avatarScript=document.createElement('script');avatarScript.src='./helper-avatar.js?v=20261130-39';document.head.append(avatarScript);
+ const avatarScript=document.createElement('script');avatarScript.src='./helper-avatar.js?v=20261202-robot';document.head.append(avatarScript);
  window.ITLabBot={open};
 })();

@@ -32,7 +32,7 @@
   if(!window.lottie)return;
   try{
    const canvas=document.createElement('span');canvas.className='itlab-helper-render';visual.append(canvas);
-   animation=window.lottie.loadAnimation({container:canvas,renderer:'svg',loop:false,autoplay:false,path:'./assets/helper/green-helper.json',rendererSettings:{preserveAspectRatio:'xMidYMid meet'}});
+   animation=window.lottie.loadAnimation({container:canvas,renderer:'svg',loop:false,autoplay:false,path:'./assets/helper/green-helper.json?v=2',rendererSettings:{preserveAspectRatio:'xMidYMid meet'}});
    animation.addEventListener('DOMLoaded',()=>{ready=true;fallback.hidden=true;visual.classList.add('is-ready');apply();});
    animation.addEventListener('data_failed',()=>{canvas.remove();fallback.hidden=false;});
   }catch{fallback.hidden=false;}

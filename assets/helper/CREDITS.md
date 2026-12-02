@@ -2,7 +2,7 @@
 
 Selected asset supplied by Florin: https://assets-v2.lottiefiles.com/a/3234622e-1171-11ee-a9a6-cfce507b952b/xHrN2QJ96W.lottie
 
-Exported through Florin's Lottie Creator account as `IT Lab Green Helper.json`, 30 November 2026. Saved Creator file ID: 4b8de35b-7277-4e6e-8263-b7224f81b4ba. 500×500, 30 fps, 120 frames, four seconds. Existing animation retained; no AI generation or paid plan used.
+Exported through Florin's Lottie Creator account as `IT Lab Green Helper.json`, 30 November 2026. Saved Creator file ID: 4b8de35b-7277-4e6e-8263-b7224f81b4ba. 500×500, 30 fps, 120 frames, four seconds. IT Lab’s published derivative removes the separate Hello speech-bubble layer and keeps the robot animation. No AI generation or paid plan was used.
 
 Artwork credit: Mikhail Voloshin, “Robot says hello”. Public source: https://lottiefiles.com/free-animation/robot-says-hello-iUyDAnJFQ3 . The selected green variant and the public source use different asset IDs and timing. The author attribution is based on the matching robot design, named layers and shared vector paths, not an assertion that the two files are byte-identical.
 
