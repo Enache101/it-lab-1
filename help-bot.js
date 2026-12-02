@@ -28,7 +28,20 @@
  const quick=document.createElement('div');quick.className='itlab-bot-quick';quick.setAttribute('aria-label','Example questions');
  const form=document.createElement('form'),label=document.createElement('label'),input=document.createElement('input'),send=document.createElement('button');label.htmlFor='itlabBotQuestion';label.textContent='Your question';input.id='itlabBotQuestion';input.type='text';input.maxLength=300;input.autocomplete='off';input.placeholder='For example: Where is the library?';input.required=true;send.type='submit';send.textContent='Ask →';form.append(label,input,send);
  const info=document.createElement('details');info.className='itlab-bot-info';const infoTitle=document.createElement('summary');infoTitle.textContent='ⓘ Help & animation settings';info.append(infoTitle,intro);
- dialog.append(header,info,log,quick,form);document.body.append(button,dialog);
+ const body=document.createElement('div');body.className='itlab-bot-body';
+ body.append(info,log,quick);dialog.append(header,body,form);document.body.append(button,dialog);
+ const viewport=window.visualViewport;
+ function fitVisibleViewport(){
+  if(!viewport||viewport.scale!==1){
+   delete dialog.dataset.visualViewport;
+   dialog.style.removeProperty('--itlab-visible-height');
+   dialog.style.removeProperty('--itlab-visible-centre');
+   return;
+  }
+  dialog.dataset.visualViewport='';
+  dialog.style.setProperty('--itlab-visible-height',viewport.height+'px');
+  dialog.style.setProperty('--itlab-visible-centre',(viewport.offsetTop+viewport.height/2)+'px');
+ }
  function navigate(section){dialog.close();if(typeof show==='function'&&document.getElementById(section))show(section);else location.href='./?helpPage='+encodeURIComponent(section);}
  function linkOrButton(a){let node;if(a.section){node=document.createElement('button');node.type='button';node.onclick=()=>navigate(a.section);}else{node=document.createElement('a');node.href=a.url;if(/^https:/.test(a.url)){node.target='_blank';node.rel='noopener noreferrer';}}node.textContent=a.label;return node;}
  function append(text,fromBot){const article=document.createElement('article');article.className=fromBot?'itlab-bot-reply':'itlab-bot-question';const p=document.createElement('p');p.textContent=text;article.append(p);log.append(article);while(log.children.length>20)log.firstElementChild.remove();return article;}
@@ -40,12 +53,12 @@
   if(!reply)reply=found.length?{title:'🔎 Related app pages',text:'These app pages may help. I have not generated a new answer or searched the internet.',actions:found.map(e=>({label:e.title,run:e.run}))}:{title:'I do not have a confirmed answer yet',text:'Try a module code, library, uploads, downloads, flashcards or holidays. For a college question, check the official portal or ask Student Support. I cannot answer every question yet.',actions:[{label:'Search the app',url:'./'},external('Ask LSST Student Support ↗',SUPPORT)]};
   const article=append(reply.title,true);const p=document.createElement('p');p.textContent=reply.text;article.append(p);if(reply.source){const small=document.createElement('p');small.className='itlab-bot-source';small.textContent=reply.source;article.append(small);}
   for(const a of reply.actions||[]){if(a.run){const b=document.createElement('button');b.type='button';b.textContent=a.label;b.onclick=()=>{dialog.close();a.run();};article.append(b);}else article.append(linkOrButton(a));}
-  log.scrollTop=log.scrollHeight;
+  body.scrollTop+=article.getBoundingClientRect().top-body.getBoundingClientRect().top;
  }
  for(const [title,q] of [['Library','Where is the library?'],['Assignment help','Upload my assignment']]){const b=document.createElement('button');b.type='button';b.textContent=title;b.onclick=()=>respond(q);quick.append(b);}
- function open(){if(dialog.open)return;dialog.showModal();button.setAttribute('aria-expanded','true');if(!log.children.length){const hour=new Date().getHours();const greeting=hour<12?'Good morning':hour<18?'Good afternoon':'Good evening';append(greeting+'! How can I help you? Choose a shortcut below or type your question.',true);}if(matchMedia('(pointer:coarse)').matches)close.focus();else input.focus();}
+ function open(){if(dialog.open)return;fitVisibleViewport();dialog.showModal();viewport?.addEventListener('resize',fitVisibleViewport);viewport?.addEventListener('scroll',fitVisibleViewport);info.open=false;body.scrollTop=0;button.setAttribute('aria-expanded','true');if(!log.children.length){const hour=new Date().getHours();const greeting=hour<12?'Good morning':hour<18?'Good afternoon':'Good evening';append(greeting+'! How can I help you?',true);}if(matchMedia('(pointer:coarse)').matches)close.focus();else input.focus();}
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dialog.open){e.preventDefault();e.stopPropagation();dialog.close();}},true);
- button.onclick=open;close.onclick=()=>dialog.close();dialog.addEventListener('close',()=>{log.replaceChildren();input.value='';button.setAttribute('aria-expanded','false');button.focus();});
+ button.onclick=open;close.onclick=()=>dialog.close();dialog.addEventListener('close',()=>{viewport?.removeEventListener('resize',fitVisibleViewport);viewport?.removeEventListener('scroll',fitVisibleViewport);log.replaceChildren();input.value='';button.setAttribute('aria-expanded','false');button.focus();});
  form.onsubmit=e=>{e.preventDefault();const q=input.value.trim();if(q){respond(q);input.value='';input.focus();}};
  const requestedPage=new URLSearchParams(location.search).get('helpPage');
  const allowedPages=['home','library','modules','review','assignments','booking','flashcards','help','film','parkride','bm522','quiz','settings','timetable'];
