@@ -1,6 +1,6 @@
 /* Layout follows available space, including zoom and landscape. */
 html{scroll-padding-top:1rem}
-html.itlab-app{font-size:var(--itlab-text-size,100%)}
+html.itlab-app{font-size:var(--itlab-text-size,100%);-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body,main,section,article,.grid>*{min-width:0}
 main img,main video,main canvas{max-width:100%;height:auto}
 main iframe,main audio{max-width:100%}

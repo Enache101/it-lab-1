@@ -68,7 +68,7 @@ html body .itlab-brand:focus-visible{outline:3px solid #ffc04d;outline-offset:5p
 /* Compact homepage header. Keep the QR's white scanning border clear. */
 body > .itlab-topbar {
   display: grid;
-  grid-template-columns: auto minmax(0, 7.5rem) minmax(0, 1fr) auto;
+  grid-template-columns: auto minmax(0, 5.75rem) minmax(0, 1fr) auto;
   gap: .45rem .85rem;
   padding: .55rem max(.75rem, calc((100vw - 1050px) / 2));
   border-bottom: 1px solid #83b9aa;
@@ -139,7 +139,7 @@ html body .itlab-qr-share .itlab-qr-download:focus-visible {
 }
 .itlab-menu-icon {
   position: absolute;
-  inset-inline-end: .55rem;
+  inset-inline-end: .7rem;
   top: 50%;
   transform: translateY(-50%);
   color: #123d36;
@@ -151,7 +151,7 @@ html body .itlab-qr-share .itlab-qr-download:focus-visible {
   -webkit-appearance: none;
   appearance: none;
   width: 100%;
-  padding: .3rem 1.8rem .3rem .55rem;
+  padding: .3rem 1.6rem .3rem .45rem;
   min-height: 40px;
   color: #123d36;
   border: 1px solid #d9fff2;
@@ -217,11 +217,12 @@ html body .itlab-qr-share .itlab-qr-download:focus-visible {
   72%, 82%, 92% { background-position: 0 0; scale: -1 1; }
   77%, 87%, 100% { background-position: 33.3333% 0; scale: -1 1; }
 }
-@media (max-width: 700px) {
+@media (max-width: 700px), (max-width: 980px) and (pointer: coarse) {
   body > .itlab-topbar {
-    --picker-width: min(100%, 7.5rem);
+    --picker-width: min(100%, 5.75rem);
     grid-template-columns: minmax(0, 1fr) auto;
   }
+  .itlab-header-brand { grid-area: 1 / 1; }
   .itlab-qr-share { grid-area: 1 / 2; max-width: 8.5rem; }
   .itlab-topbar .itlab-section-picker {
     grid-area: 2 / 1 / 3 / -1;
