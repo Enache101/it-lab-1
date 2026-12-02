@@ -3,8 +3,8 @@
 | Priority | Feature | Status | Evidence or remaining work |
 | --- | --- | --- | --- |
 | 1 | Green QR with original logo | Completed | Top-left header QR, replacing the homepage copy. Software decoding verified at five Chromium viewport sizes. |
-| 2 | Animated homepage and rotating banner | Completed | Slides now move horizontally. Chromium checks covered real-time auto-rotation, both directions, reduced motion and offline reload, from 320 to 1920 pixels wide. |
-| 3 | Site-wide responsive layout | Pending | Audit all primary views and shared controls on phone, tablet, laptop and projector layouts. |
+| 2 | Animated homepage and rotating banner | Completed | Horizontal slides rotate every two seconds. Swipe or use Previous and Next for manual control. Details from the earlier homepage plan are tracked below. |
+| 3 | Site-wide responsive layout | Completed | Checked 109 Chromium screen and viewport combinations, including phone landscape and large text. Fixed narrow-screen audio overflow and enabled projector text scaling. ParkRide diagrams keep their own scroll areas. Real-device Safari and Android Chrome testing remains a release QA item. |
 | 4 | Responsive green assistant | Pending | Review the existing viewport adaptations and test the assistant across screen sizes. |
 | 5 | Remove the assistant's white message icon | Pending | Identify and remove the extra welcome icon while retaining the launcher. |
 | 6 | British and American male and female voices | Pending | Verify availability, naturalness and licence terms before integrating free voices. |
@@ -16,3 +16,12 @@
 | 12 | Testing and publishing | In progress | Ongoing for each release. The QR and homepage banner have each passed their feature tests. |
 
 There are no confirmed blockers at this stage. Use **Blocked** when a specific dependency prevents work. Before each feature, inspect the existing implementation and preserve its Git baseline. Keep changes scoped to one feature, test before publishing and verify the deployed version. Use free, legally permitted resources. Purchases, repository deletion and ownership changes require explicit approval. Keep student information and copyrighted university materials protected.
+
+## Requirements recovered from earlier IT Lab discussions
+
+- **Homepage and installation.** Reconcile the featured banner with the four requested shortcuts for the learning library, quizzes, educational films and assignment checker. Keep Add to Home Screen instructions and test installation on supported devices.
+- **Assistant and ParkRide voices.** Keep the interactive assistant voice controls and the film soundtrack as separate deliverables. The captioned 32-chapter film, searchable companion and short four-voice sample are published. Trial free, appropriately licensed voices in a short three- or four-character conversation, review it with Florin, then synchronise captions and chapter timings if the full soundtrack is replaced.
+- **Assignments.** Track assignment briefs and codes, deadlines, teacher names, previous and upcoming work, and separate checker workflows for reports, essays or portfolios, and presentations. Include structure, formatting, word count, references, in-text citations, contents and AI declarations where required. Verify module and timetable details against the latest class information before publishing.
+- **Accounts and workspace.** Plan verified student and teacher roles, owner-only administration, class invitations and private student files and quiz results. Add explicit sharing, cloud autosave, version history, offline sync and Microsoft 365 integration only when access controls and storage are ready. Keep the protected class register gated.
+- **Groups and booking.** Track access codes for groups of up to four, private collaboration and rehearsals, and teacher booking for 15-minute slots with conflict prevention and Excel export. Use consent and access controls for meeting records.
+- **Rights and hosting.** Preserve source provenance and licences. Keep teacher materials private where rights are unresolved. Track terms acceptance and privacy controls. The custom domain and possible Cloudflare Pages migration remain pending. Verify any new deployment before changing the QR destination or DNS.

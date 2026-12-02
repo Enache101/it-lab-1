@@ -1,8 +1,9 @@
 /* Layout follows available space, including zoom and landscape. */
 html{scroll-padding-top:1rem}
+html.itlab-app{font-size:var(--itlab-text-size,100%)}
 body,main,section,article,.grid>*{min-width:0}
 main img,main video,main canvas{max-width:100%;height:auto}
-main iframe{max-width:100%}
+main iframe,main audio{max-width:100%}
 main h1,main h2,main h3,main p,main a,main label{overflow-wrap:anywhere}
 body>header{max-width:100%;box-sizing:border-box}
 body>header>*{min-width:0}
@@ -18,6 +19,7 @@ body>header select{max-width:100%}
 }
 @media(min-width:1600px){
  html{font-size:112.5%}
+ html.itlab-app{font-size:calc(var(--itlab-text-size,100%) * 1.125)}
  body>main{max-width:1280px}
 }
 /* Short landscape windows keep controls visible and scroll messages. */
