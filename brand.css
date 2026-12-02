@@ -205,3 +205,25 @@ body > .itlab-topbar {
     border-color: CanvasText;
   }
 }
+
+.itlab-update-notice:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .55rem .9rem;
+  margin-block: 0 .75rem;
+  padding: .55rem .75rem;
+  border: 1px solid #80b9a9;
+  border-radius: 16px;
+  color: #143d36;
+  background: #e0f3eb;
+  background-image: linear-gradient(160deg, #fffffff0, #d4efe8bd 55%, #c1e7d6db);
+  box-shadow: inset 0 1px #fff, 0 4px 12px #163b2922;
+}
+.itlab-update-notice p { margin: 0; }
+.itlab-update-notice strong { display: block; }
+.itlab-update-notice button { min-height: 44px; }
+@media (forced-colors: active) {
+  .itlab-update-notice:not([hidden]) { background: Canvas; color: CanvasText; }
+}

@@ -90,16 +90,36 @@ loopStudent.onchange = () => {
 studentMotion.addEventListener('change', updateStudentLoop);
 updateStudentLoop();
 
-$('refreshApp').onclick = () => {
- const status = $('refreshAppStatus');
+function reloadApp(status) {
  if (!navigator.onLine) {
-  status.textContent = 'Connect to the internet, then check for updates again.';
+  status.textContent = 'Connect to the internet, then try again.';
   status.hidden = false;
   return;
  }
  location.reload();
-};
+}
+$('refreshApp').onclick = () => reloadApp($('refreshAppStatus'));
+$('updateAppNow').onclick = () => reloadApp($('appUpdateMessage'));
+
+function watchForAppUpdates(registration) {
+ const worker = navigator.serviceWorker;
+ worker.addEventListener('controllerchange', () => {
+  worker.controller?.postMessage('itlab-release');
+ });
+ worker.addEventListener('message', ({source,data}) => {
+  if (source === worker.controller && data?.type === 'itlab-release' &&
+      typeof data.release === 'string' && data.release !== document.documentElement.dataset.release) {
+   $('appUpdateNotice').hidden = false;
+  }
+ });
+ function check() {
+  if (navigator.onLine && !document.hidden) registration.update().catch(() => {});
+ }
+ document.addEventListener('visibilitychange', check);
+ addEventListener('online', check);
+ setInterval(check, 5 * 60 * 1000);
+}
 function connection(){$('connection').textContent=navigator.onLine?'Online':'Offline';}addEventListener('online',connection);addEventListener('offline',connection);connection();summary();
 Promise.all(['questions','flashcards','assignments'].map(n=>fetch('./'+n+'.json').then(r=>{if(!r.ok)throw Error(n);return r.json();}))).then(([q,c,a])=>{questions=[...entry,...q];cards=[...c,...questions.map(q=>({id:'question-'+q.id,question:q.question,answer:q.options[q.answer]+' '+q.why}))];assignments=a;deck=shuffle(cards);renderCard();renderAssignments();}).catch(()=>{$('offlineState').textContent='Learning files could not load. Reconnect and reload to complete the first download.';$('startQuiz').disabled=true;});
-if('serviceWorker'in navigator){navigator.serviceWorker.register('./sw.js').then(async reg=>{const worker=reg.installing||reg.waiting;if(worker)await new Promise((resolve,reject)=>{worker.addEventListener('statechange',()=>{if(worker.state==='activated')resolve();if(worker.state==='redundant')reject();});});await navigator.serviceWorker.ready;$('offlineState').textContent='Ready for offline use.';}).catch(()=>{$('offlineState').textContent='Offline installation is unavailable. Keep using the website online.';});}else $('offlineState').textContent='This browser does not support offline installation.';
+if('serviceWorker'in navigator){navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(async reg=>{watchForAppUpdates(reg);const worker=reg.installing||reg.waiting;if(worker)await new Promise((resolve,reject)=>{worker.addEventListener('statechange',()=>{if(worker.state==='activated')resolve();if(worker.state==='redundant')reject();});});await navigator.serviceWorker.ready;$('offlineState').textContent='Ready for offline use.';}).catch(()=>{$('offlineState').textContent='Offline installation is unavailable. Keep using the website online.';});}else $('offlineState').textContent='This browser does not support offline installation.';
 
