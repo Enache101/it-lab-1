@@ -124,16 +124,25 @@ html body .itlab-qr-share .itlab-qr-download:active {
 }
 .itlab-topbar .itlab-section-picker {
   grid-area: 1 / 2;
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: center;
-  gap: .55rem;
+  position: relative;
   width: 100%;
-  margin: 0;
   font-size: .875rem;
 }
+.itlab-menu-icon {
+  position: absolute;
+  inset-inline-end: .75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #123d36;
+  font: 700 1.1rem/1 system-ui, sans-serif;
+  pointer-events: none;
+}
 .itlab-topbar #menu {
+  display: block;
+  -webkit-appearance: none;
+  appearance: none;
   width: 100%;
+  padding-inline-end: 2.25rem;
   min-height: 44px;
   color: #123d36;
   border: 1px solid #d9fff2;
@@ -219,7 +228,7 @@ html body .itlab-qr-share .itlab-qr-download:active {
 }
 @media (forced-colors: active) {
   body > .itlab-topbar { background: Canvas; color: CanvasText; }
-  .itlab-topbar #connection { color: CanvasText; }
+  .itlab-topbar #connection, .itlab-menu-icon { color: CanvasText; }
   .itlab-topbar #menu, .itlab-topbar #menu option {
     background: Canvas !important;
     color: CanvasText;
