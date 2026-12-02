@@ -37,3 +37,39 @@ html body .itlab-brand:focus-visible{outline:3px solid #ffc04d;outline-offset:5p
     grid-area: 1 / 1;
   }
 }
+
+.home-banner {
+  margin-block: 1rem;
+  padding: clamp(.75rem, 3vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-inline-start: .3rem solid var(--accent);
+  border-radius: .75rem;
+}
+.home-banner h2,
+.home-banner h3 {
+  margin-top: 0;
+}
+.home-banner-controls:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-bottom: .75rem;
+}
+.home-banner-slide:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.home-banner-slide p {
+  margin-top: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .home-welcome,
+  .home-banner-slide:not([hidden]) {
+    animation: itlab-home-reveal 240ms ease-out;
+  }
+}
+@keyframes itlab-home-reveal {
+  from { opacity: .65; transform: translateY(.3rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
