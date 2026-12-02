@@ -1,15 +1,48 @@
 <!doctype html>
-<html lang="en-GB" class="itlab-app"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#073e3d"><title>IT lab 1 · Learn and practise</title><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="IT lab 1"><script src="./install.js?v=20261130-28" defer></script><link rel="manifest" href="./manifest.webmanifest?v=20261130-26"><link rel="stylesheet" href="./style.css?v=20261130-22"><link rel="stylesheet" href="./parkride.css?v=20261130-22"><link rel="stylesheet" href="./pdf-viewer.css"><script src="./pdf-viewer.js?v=20261130-23" defer></script><link rel="stylesheet" href="./downloads.css?v=20261130-28"><script src="./downloads.js?v=20261202-topbar" defer></script><link rel="stylesheet" href="./glass.css?v=20261130-25"><link rel="stylesheet" href="./brand.css?v=20261202-motion"><link rel="icon" type="image/png" sizes="64x64" href="./icons/itlab-favicon-64.png"><link rel="apple-touch-icon" sizes="180x180" href="./icons/itlab-apple-180.png"><link rel="stylesheet" href="./layout.css?v=20261130-29"><link rel="stylesheet" href="./search.css?v=20261130-30"><script src="./search.js?v=20261130-35" defer></script><script src="./document-import.js?v=20261130-33" defer></script><link rel="stylesheet" href="./reviewer.css?v=20261130-34"><script src="./review-logic.js?v=20261130-33" defer></script><script src="./reviewer.js?v=20261130-34" defer></script><script src="./ai-pilot.js?v=20261130-34" defer></script><link rel="stylesheet" href="./help-bot.css?v=20261202-compact"><script src="./help-bot.js?v=20261202-robot" defer></script><link rel="stylesheet" href="./responsive.css?v=20261202-panel"><script src="./home-banner.js?v=3" defer></script></head>
+<html lang="en-GB" class="itlab-app"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#073e3d"><title>IT lab 1 · Learn and practise</title><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="IT lab 1"><script src="./install.js?v=20261130-28" defer></script><link rel="manifest" href="./manifest.webmanifest?v=20261130-26"><link rel="stylesheet" href="./style.css?v=20261130-22"><link rel="stylesheet" href="./parkride.css?v=20261130-22"><link rel="stylesheet" href="./pdf-viewer.css"><script src="./pdf-viewer.js?v=20261130-23" defer></script><link rel="stylesheet" href="./downloads.css?v=20261130-28"><script src="./downloads.js?v=20261202-topbar" defer></script><link rel="stylesheet" href="./glass.css?v=20261130-25"><link rel="stylesheet" href="./brand.css?v=20261202-student"><link rel="icon" type="image/png" sizes="64x64" href="./icons/itlab-favicon-64.png"><link rel="apple-touch-icon" sizes="180x180" href="./icons/itlab-apple-180.png"><link rel="stylesheet" href="./layout.css?v=20261130-29"><link rel="stylesheet" href="./search.css?v=20261130-30"><script src="./search.js?v=20261130-35" defer></script><script src="./document-import.js?v=20261130-33" defer></script><link rel="stylesheet" href="./reviewer.css?v=20261130-34"><script src="./review-logic.js?v=20261130-33" defer></script><script src="./reviewer.js?v=20261130-34" defer></script><script src="./ai-pilot.js?v=20261130-34" defer></script><link rel="stylesheet" href="./help-bot.css?v=20261202-compact"><script src="./help-bot.js?v=20261202-robot" defer></script><link rel="stylesheet" href="./responsive.css?v=20261202-panel"><script src="./home-banner.js?v=3" defer></script></head>
 <body><header class="itlab-topbar"><div class="itlab-header-brand">
 <a class="itlab-header-qr" data-plain-download href="./IT_lab_1_QR.png?v=2" download="IT_lab_1_QR.png" aria-label="Download the IT Lab 1 QR code"><img src="./IT_lab_1_QR.png?v=2" width="112" height="112" alt="Scan to open IT Lab 1"></a>
 <a class="itlab-brand" href="./?lesson=home" aria-label="IT Lab 1 home"><span>IT LAB <b>1</b><small>See it. Understand it.</small></span></a>
 </div><span id="connection" role="status"></span><label class="itlab-section-picker">Go to <select id="menu" aria-label="Choose a section"><option value="home">🏠 Welcome</option><option value="library">📚 Learning library</option><option value="modules">🎓 Modules and courses</option><option value="review">📝 Assignment checker</option><option value="assignments">📋 View assignments</option><option value="booking">📅 Book a presentation</option><option value="flashcards">🃏 Learn with flashcards</option><option value="help">❓ Help</option><option value="film">🎬 Watch the narrated film</option><option value="parkride">🚲 PRINCE2 visual lesson</option><option value="bm522">📊 Project management revision</option><option value="quiz">🎯 Practise questions and games</option><option value="settings">⚙️ Settings</option><option value="timetable">🗓️ Timetable</option></select></label>
 <div class="itlab-student-scene" aria-hidden="true">
-  <span class="itlab-student-character">
-    <span class="itlab-student-arrival">🚶🏽</span>
-    <span class="itlab-student-wave">🧑🏽<span>👋🏽</span></span>
-    <span class="itlab-student-study">🧑🏽<span>📖</span></span>
-  </span>
+  <svg class="itlab-student-character" viewBox="0 0 64 64" focusable="false">
+    <g class="itlab-student-seat" fill="none" stroke="#b0d4c3" stroke-width="2.5" stroke-linecap="round">
+      <path d="M19 47h21M22 47l-2 12m17-12 2 12"/>
+    </g>
+    <g class="itlab-student-body">
+      <g class="itlab-student-leg itlab-student-leg-back">
+        <path d="M27 37v10" stroke="#7182ab" stroke-width="6" stroke-linecap="round"/>
+        <g class="itlab-student-shin">
+          <path d="M27 47v10" stroke="#7182ab" stroke-width="6" stroke-linecap="round"/>
+          <path d="M27 57h4" stroke="#e6eef9" stroke-width="4" stroke-linecap="round"/>
+        </g>
+      </g>
+      <g class="itlab-student-leg itlab-student-leg-front">
+        <path d="M34 37v10" stroke="#8f9fce" stroke-width="6" stroke-linecap="round"/>
+        <g class="itlab-student-shin">
+          <path d="M34 47v10" stroke="#8f9fce" stroke-width="6" stroke-linecap="round"/>
+          <path d="M34 57h4" stroke="#fff6df" stroke-width="4" stroke-linecap="round"/>
+        </g>
+      </g>
+      <path d="M23 24q7-6 15 0l1 14H22z" fill="#fbc267"/>
+      <path d="M24 25q-5 3-6 9" fill="none" stroke="#e9a957" stroke-width="4" stroke-linecap="round"/>
+      <g class="itlab-student-head">
+        <circle cx="30" cy="15" r="8" fill="#d49668"/>
+        <path d="M22 15q-1-9 7-10 8-1 10 7-5 1-9-3-2 5-8 6" fill="#242436"/>
+        <circle cx="28" cy="16" r=".85" fill="#242436"/>
+        <circle cx="34" cy="16" r=".85" fill="#242436"/>
+        <path d="M29 19q2 1.7 4 0" stroke="#522e2a" fill="none" stroke-linecap="round"/>
+      </g>
+      <g class="itlab-student-arm" stroke-linecap="round" fill="none">
+        <path d="M37 26l4 6" stroke="#fbc267" stroke-width="5"/>
+        <path d="M41 32l3 4" stroke="#d49668" stroke-width="4"/>
+      </g>
+      <g class="itlab-student-book" stroke="#fff7da" stroke-width="1.3" stroke-linejoin="round" fill="#55bdac">
+        <path d="M35 32q6-2 10 3 4-4 10-2l-3 9q-4-1-7 1-4-4-10-3z"/>
+        <path d="M45 35v8"/>
+      </g>
+    </g>
+  </svg>
 </div></header>
 <main><form id="appSearchForm" class="app-search" role="search" aria-label="Search all of IT Lab 1"><label for="appSearch">🔎 Find a page, module or resource</label><div class="app-search-row"><input id="appSearch" type="search" maxlength="80" autocomplete="off" placeholder="Try library, BM533, flashcards or risk" aria-controls="appSearchResults"><button id="appSearchClear" type="button" hidden>Clear</button></div><p id="appSearchStatus" role="status" aria-live="polite"></p><ul id="appSearchResults" aria-label="App search results" hidden></ul></form><div class="toolbar"><button id="back" hidden>← Back</button><button id="close" aria-label="Close section and return to welcome">× Welcome</button><button id="read" type="button" aria-label="Play: read this section aloud" aria-pressed="false">▶ Read aloud</button></div>
 <section id="home"><div class="home-welcome">
