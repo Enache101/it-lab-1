@@ -267,19 +267,16 @@ html body .itlab-topbar #updateAppNow {
   white-space: normal;
 }
 html body .itlab-topbar #updateAppNow[data-state="ready"] {
-  background-color: #ffda87;
-  border-color: #ffe2a2;
+  background-color: #ad2536;
+  border-color: #f08b95;
+  color: #fff;
 }
 html body .itlab-topbar #updateAppNow[data-state="current"],
 html body .itlab-topbar #updateAppNow[data-state="updated"] {
-  background-color: #b8e8a7;
+  background-color: #9bdc86;
   border-color: #d6f2b9;
-}
-html body .itlab-topbar #updateAppNow[data-state="current"] {
-  min-width: 36px;
-  color: #145223;
-  font-size: 1.3rem;
-  font-weight: 900;
+  color: #163d20;
+  font-weight: 800;
 }
 html body .itlab-topbar #updateAppNow[data-state="checking"],
 html body .itlab-topbar #updateAppNow[data-state="updating"] {
@@ -288,8 +285,9 @@ html body .itlab-topbar #updateAppNow[data-state="updating"] {
 }
 html body .itlab-topbar #updateAppNow[data-state="offline"],
 html body .itlab-topbar #updateAppNow[data-state="error"] {
-  background-color: #f3c7b9;
-  border-color: #ffe1d5;
+  background-color: #ffad47;
+  border-color: #ffda9c;
+  color: #382004;
 }
 html body .itlab-topbar #updateAppNow:active {
   box-shadow: inset 0 2px 5px #00262666;

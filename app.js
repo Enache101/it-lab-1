@@ -105,10 +105,10 @@ const pendingReleaseKey = 'itlab-pending-release';
 const updateLabels = {
  idle: 'Update the app',
  checking: 'Checking…',
- ready: '⚠ Please update',
+ ready: 'Please update',
  updating: 'Updating…',
- updated: 'Updated',
- current: '✔',
+ updated: 'Update ✓',
+ current: 'Update ✓',
  offline: 'No service',
  error: 'Try again'
 };
@@ -118,7 +118,8 @@ let checkingForUpdate = false;
 function showUpdateStatus(state, message, status = updateAppMessage) {
  updateAppButton.dataset.state = state;
  updateAppButton.textContent = updateLabels[state];
- if (state === 'current') updateAppButton.setAttribute('aria-label', 'App is up to date. Check again');
+ if (state === 'updated') updateAppButton.setAttribute('aria-label', 'App updated. Check for updates');
+ else if (state === 'current') updateAppButton.setAttribute('aria-label', 'App is up to date. Check again');
  else updateAppButton.removeAttribute('aria-label');
  status.textContent = message;
  status.hidden = false;
@@ -131,7 +132,7 @@ try {
   if (pendingRelease === currentRelease) showUpdateStatus('updated', 'IT Lab has been updated.');
   else {
    availableRelease = pendingRelease;
-   showUpdateStatus('ready', 'The update did not load. Please update again.');
+   showUpdateStatus('error', 'The update did not load. Please try again.');
   }
  }
 } catch {}
