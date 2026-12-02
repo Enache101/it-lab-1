@@ -256,6 +256,12 @@ html body .itlab-topbar #updateAppNow[data-state="updated"] {
   background-color: #b8e8a7;
   border-color: #d6f2b9;
 }
+html body .itlab-topbar #updateAppNow[data-state="current"] {
+  min-width: 36px;
+  color: #145223;
+  font-size: 1.3rem;
+  font-weight: 900;
+}
 html body .itlab-topbar #updateAppNow[data-state="checking"],
 html body .itlab-topbar #updateAppNow[data-state="updating"] {
   background-color: #c0e3f7;

@@ -97,10 +97,10 @@ const pendingReleaseKey = 'itlab-pending-release';
 const updateLabels = {
  idle: 'Update the app',
  checking: 'Checking…',
- ready: 'Please update',
+ ready: '⚠ Please update',
  updating: 'Updating…',
  updated: 'Updated',
- current: 'Up to date',
+ current: '✔',
  offline: 'No service',
  error: 'Try again'
 };
@@ -110,6 +110,8 @@ let checkingForUpdate = false;
 function showUpdateStatus(state, message, status = updateAppMessage) {
  updateAppButton.dataset.state = state;
  updateAppButton.textContent = updateLabels[state];
+ if (state === 'current') updateAppButton.setAttribute('aria-label', 'App is up to date. Check again');
+ else updateAppButton.removeAttribute('aria-label');
  status.textContent = message;
  status.hidden = false;
 }
@@ -186,7 +188,7 @@ function watchForAppUpdates(registration) {
  addEventListener('online', check);
  setInterval(check, 5 * 60 * 1000);
 }
-function connection(){$('connection').textContent=navigator.onLine?'Online':'Offline';}addEventListener('online',connection);addEventListener('offline',connection);connection();summary();
+function connection(){const status=$('connection');status.hidden=navigator.onLine;status.textContent=navigator.onLine?'':'Offline';}addEventListener('online',connection);addEventListener('offline',connection);connection();summary();
 Promise.all(['questions','flashcards','assignments'].map(n=>fetch('./'+n+'.json').then(r=>{if(!r.ok)throw Error(n);return r.json();}))).then(([q,c,a])=>{questions=[...entry,...q];cards=[...c,...questions.map(q=>({id:'question-'+q.id,question:q.question,answer:q.options[q.answer]+' '+q.why}))];assignments=a;deck=shuffle(cards);renderCard();renderAssignments();}).catch(()=>{$('offlineState').textContent='Learning files could not load. Reconnect and reload to complete the first download.';$('startQuiz').disabled=true;});
 if('serviceWorker'in navigator){navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(async reg=>{watchForAppUpdates(reg);const worker=reg.installing||reg.waiting;if(worker)await new Promise((resolve,reject)=>{worker.addEventListener('statechange',()=>{if(worker.state==='activated')resolve();if(worker.state==='redundant')reject();});});await navigator.serviceWorker.ready;$('offlineState').textContent='Ready for offline use.';}).catch(()=>{$('offlineState').textContent='Offline installation is unavailable. Keep using the website online.';});}else $('offlineState').textContent='This browser does not support offline installation.';
 
