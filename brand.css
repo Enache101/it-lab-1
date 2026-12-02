@@ -81,7 +81,7 @@ html body .itlab-brand:focus-visible{outline:3px solid #ffc04d;outline-offset:5p
 /* Compact homepage header. Keep the QR's white scanning border clear. */
 body > .itlab-topbar {
   display: grid;
-  grid-template-columns: auto minmax(0, 15rem) minmax(0, 1fr) auto;
+  grid-template-columns: auto minmax(0, 13rem) minmax(0, 1fr) auto;
   gap: .45rem .85rem;
   padding: .55rem max(.75rem, calc((100vw - 1050px) / 2));
   border-bottom: 1px solid #83b9aa;
@@ -188,7 +188,7 @@ body > .itlab-topbar {
 }
 @media (max-width: 700px) {
   body > .itlab-topbar {
-    --picker-width: min(100%, clamp(12rem, 68%, 15rem));
+    --picker-width: min(100%, clamp(10.5rem, 58%, 13rem));
     grid-template-columns: minmax(0, 1fr) auto;
   }
   .itlab-topbar #connection { grid-area: 1 / 2; }
@@ -214,24 +214,36 @@ body > .itlab-topbar {
   }
 }
 
-.itlab-update-notice:not([hidden]) {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: .55rem .9rem;
-  margin-block: 0 .75rem;
-  padding: .55rem .75rem;
-  border: 1px solid #80b9a9;
-  border-radius: 16px;
-  color: #143d36;
-  background: #e0f3eb;
-  background-image: linear-gradient(160deg, #fffffff0, #d4efe8bd 55%, #c1e7d6db);
-  box-shadow: inset 0 1px #fff, 0 4px 12px #163b2922;
+.itlab-header-title {
+  display: grid;
+  justify-items: start;
+  min-width: 0;
 }
-.itlab-update-notice p { margin: 0; }
-.itlab-update-notice strong { display: block; }
-.itlab-update-notice button { min-height: 44px; }
+html body .itlab-topbar #updateAppNow {
+  justify-self: start;
+  min-height: 44px;
+  max-width: 100%;
+  margin: 0;
+  padding: .15rem .55rem;
+  border: 1px solid #a3d5c4;
+  border-radius: 12px;
+  color: #133c35;
+  background: linear-gradient(165deg, #f6fff9, #bfe6d8);
+  box-shadow: inset 0 1px #fff, 0 2px 6px #0026264a;
+  font-size: .75rem;
+  line-height: 1.15;
+  white-space: normal;
+}
+html body .itlab-topbar #updateAppNow[data-ready] {
+  background: linear-gradient(165deg, #fff7d0, #ffca63);
+  border-color: #ffe2a2;
+}
 @media (forced-colors: active) {
-  .itlab-update-notice:not([hidden]) { background: Canvas; color: CanvasText; }
+  html body .itlab-topbar #updateAppNow,
+  html body .itlab-topbar #updateAppNow[data-ready] {
+    color: ButtonText;
+    background: ButtonFace;
+    border-color: ButtonText;
+    box-shadow: none;
+  }
 }

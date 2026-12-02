@@ -99,7 +99,16 @@ function reloadApp(status) {
  location.reload();
 }
 $('refreshApp').onclick = () => reloadApp($('refreshAppStatus'));
-$('updateAppNow').onclick = () => reloadApp($('appUpdateMessage'));
+const updateAppButton = $('updateAppNow');
+const updateAppMessage = $('appUpdateMessage');
+function labelUpdateButton() {
+ updateAppButton.textContent = updateAppButton.hasAttribute('data-ready') ? 'Update now' : 'Update the app';
+}
+updateAppButton.onclick = () => {
+ if (!navigator.onLine) updateAppButton.textContent = 'Reconnect to update';
+ reloadApp(updateAppMessage);
+};
+addEventListener('online', labelUpdateButton);
 
 function watchForAppUpdates(registration) {
  const worker = navigator.serviceWorker;
@@ -109,7 +118,9 @@ function watchForAppUpdates(registration) {
  worker.addEventListener('message', ({source,data}) => {
   if (source === worker.controller && data?.type === 'itlab-release' &&
       typeof data.release === 'string' && data.release !== document.documentElement.dataset.release) {
-   $('appUpdateNotice').hidden = false;
+   updateAppButton.setAttribute('data-ready','');
+   updateAppMessage.textContent = 'A new version of IT Lab is ready.';
+   labelUpdateButton();
   }
  });
  function check() {
