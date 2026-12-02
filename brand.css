@@ -141,77 +141,38 @@ body > .itlab-topbar {
   position: relative;
   width: min(100%, 10rem);
   min-width: 0;
-  height: 52px;
+  height: 57px;
   justify-self: center;
   overflow: clip;
   pointer-events: none;
 }
 .itlab-student-character {
   position: absolute;
-  inset-block-start: 0;
+  top: 0;
   left: 50%;
-  width: min(52px, 100%);
-  height: 52px;
+  width: min(57px, 100%);
+  aspect-ratio: 1;
   transform: translateX(-50%);
+  background: url("./assets/header/student-poses.webp") 66.6667% 100% / 400% 200% no-repeat;
 }
-.itlab-student-character g { transform-box: view-box; }
-.itlab-student-body { transform: translateY(8px); }
-.itlab-student-head { transform-origin: 30px 20px; transform: rotate(12deg); }
-.itlab-student-arm { transform-origin: 37px 26px; transform: rotate(-15deg); }
-.itlab-student-leg { transform: rotate(-82deg); }
-.itlab-student-leg-back { transform-origin: 27px 37px; }
-.itlab-student-leg-front { transform-origin: 34px 37px; }
-.itlab-student-shin { transform: rotate(82deg); }
-.itlab-student-leg-back .itlab-student-shin { transform-origin: 27px 47px; }
-.itlab-student-leg-front .itlab-student-shin { transform-origin: 34px 47px; }
 @media (prefers-reduced-motion: no-preference) {
-  .itlab-student-character { animation: itlab-student-enter 4.8s ease-out; }
-  .itlab-student-body { animation: itlab-student-sit 4.8s ease-in-out; }
-  .itlab-student-leg-front { animation: itlab-student-step 4.8s ease-in-out; }
-  .itlab-student-leg-back { animation: itlab-student-back-step 4.8s ease-in-out; }
-  .itlab-student-shin { animation: itlab-student-knee 4.8s ease-in-out; }
-  .itlab-student-arm { animation: itlab-student-wave 4.8s ease-in-out; }
-  .itlab-student-head { animation: itlab-student-read 4.8s ease-in-out; }
-  .itlab-student-seat, .itlab-student-book { animation: itlab-student-prop 4.8s ease-out; }
+  .itlab-student-character {
+    animation: itlab-student-enter 4.8s ease-out, itlab-student-poses 4.8s steps(1);
+  }
 }
 @keyframes itlab-student-enter {
   0% { left: 100%; transform: translateX(0); }
   34%, 100% { left: 50%; transform: translateX(-50%); }
 }
-@keyframes itlab-student-sit {
-  0%, 12%, 24%, 34%, 65% { transform: translateY(0); }
-  6%, 18%, 30% { transform: translateY(-2px); }
-  82%, 100% { transform: translateY(8px); }
-}
-@keyframes itlab-student-step {
-  0%, 12%, 24% { transform: rotate(24deg); }
-  6%, 18%, 30% { transform: rotate(-24deg); }
-  34%, 65% { transform: rotate(0); }
-  82%, 100% { transform: rotate(-82deg); }
-}
-@keyframes itlab-student-back-step {
-  0%, 12%, 24% { transform: rotate(-24deg); }
-  6%, 18%, 30% { transform: rotate(24deg); }
-  34%, 65% { transform: rotate(0); }
-  82%, 100% { transform: rotate(-82deg); }
-}
-@keyframes itlab-student-knee {
-  0%, 65% { transform: rotate(0); }
-  82%, 100% { transform: rotate(82deg); }
-}
-@keyframes itlab-student-wave {
-  0%, 34% { transform: rotate(0); }
-  41%, 52%, 62% { transform: rotate(-136deg); }
-  46%, 57%, 66% { transform: rotate(-111deg); }
-  82%, 100% { transform: rotate(-15deg); }
-}
-@keyframes itlab-student-read {
-  0%, 72% { transform: rotate(0); }
-  88%, 100% { transform: rotate(12deg); }
-}
-@keyframes itlab-student-prop {
-  0%, 65% { opacity: 0; }
-  82%, 100% { opacity: 1; }
+@keyframes itlab-student-poses {
+  0%, 12%, 24% { background-position: 0 0; }
+  6%, 18%, 30% { background-position: 33.3333% 0; }
+  35%, 47%, 59% { background-position: 66.6667% 0; }
+  41%, 53% { background-position: 100% 0; }
+  66% { background-position: 0 100%; }
+  73% { background-position: 33.3333% 100%; }
+  80%, 100% { background-position: 66.6667% 100%; }
+  90% { background-position: 100% 100%; }
 }
 @media (max-width: 700px) {
   body > .itlab-topbar {
