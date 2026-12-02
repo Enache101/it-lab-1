@@ -10,7 +10,7 @@ html body .download-actions button{font:inherit;font-size:.78rem;padding:.35rem 
 .download-legend{padding:1rem;border:1px solid #64748b;border-radius:12px;font-size:.9rem;line-height:1.6}
 .action-help{display:inline-flex;align-items:center;gap:.25rem;vertical-align:middle;max-width:100%}
 .action-help>a,.action-help>button:not(.action-info){min-width:0;max-width:100%}
-html body button.action-info{display:inline-flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;min-width:44px;height:44px;min-height:44px;padding:0;margin:.2rem 0;border:1px solid #6f8c93;border-radius:50%;background:#edf6f6;color:#124b4c;font:700 1.25rem/1 system-ui,sans-serif;cursor:pointer}
+html body button.action-info{display:inline-flex;align-items:center;justify-content:center;flex:0 0 36px;width:36px;min-width:36px;height:36px;min-height:36px;padding:0;margin:.2rem 0;border:1px solid #6f8c93;border-radius:50%;background:#edf6f6;color:#124b4c;font:700 1.05rem/1 system-ui,sans-serif;cursor:pointer}
 html body button.action-info:focus-visible{outline:3px solid #e6a900;outline-offset:3px}
 html body .action-help-dialog{box-sizing:border-box;width:min(560px,calc(100% - 2rem));max-height:85dvh;overflow:auto;padding:1.5rem;border:2px solid #64858c;border-radius:20px;background:#f8fcfc;color:#193b3c;box-shadow:0 20px 70px #0005;font:1rem/1.65 system-ui,sans-serif}
 .action-help-dialog::backdrop{background:#061b23b8}

@@ -90,25 +90,82 @@ loopStudent.onchange = () => {
 studentMotion.addEventListener('change', updateStudentLoop);
 updateStudentLoop();
 
-function reloadApp(status) {
- if (!navigator.onLine) {
-  status.textContent = 'Connect to the internet, then try again.';
-  status.hidden = false;
-  return;
- }
- location.reload();
-}
-$('refreshApp').onclick = () => reloadApp($('refreshAppStatus'));
 const updateAppButton = $('updateAppNow');
 const updateAppMessage = $('appUpdateMessage');
-function labelUpdateButton() {
- updateAppButton.textContent = updateAppButton.hasAttribute('data-ready') ? 'Update now' : 'Update the app';
-}
-updateAppButton.onclick = () => {
- if (!navigator.onLine) updateAppButton.textContent = 'Reconnect to update';
- reloadApp(updateAppMessage);
+const currentRelease = document.documentElement.dataset.release;
+const pendingReleaseKey = 'itlab-pending-release';
+const updateLabels = {
+ idle: 'Update the app',
+ checking: 'Checking…',
+ ready: 'Please update',
+ updating: 'Updating…',
+ updated: 'Updated',
+ current: 'Up to date',
+ offline: 'No service',
+ error: 'Try again'
 };
-addEventListener('online', labelUpdateButton);
+let availableRelease;
+let checkingForUpdate = false;
+
+function showUpdateStatus(state, message, status = updateAppMessage) {
+ updateAppButton.dataset.state = state;
+ updateAppButton.textContent = updateLabels[state];
+ status.textContent = message;
+ status.hidden = false;
+}
+
+try {
+ const pendingRelease = sessionStorage.getItem(pendingReleaseKey);
+ if (pendingRelease) {
+  sessionStorage.removeItem(pendingReleaseKey);
+  if (pendingRelease === currentRelease) showUpdateStatus('updated', 'IT Lab has been updated.');
+  else {
+   availableRelease = pendingRelease;
+   showUpdateStatus('ready', 'The update did not load. Please update again.');
+  }
+ }
+} catch {}
+
+async function checkForAppUpdate(status) {
+ if (checkingForUpdate) return;
+ if (!navigator.onLine) {
+  showUpdateStatus('offline', 'No internet connection. Reconnect to check for updates.', status);
+  return;
+ }
+ checkingForUpdate = true;
+ showUpdateStatus('checking', 'Checking for a new version of IT Lab.', status);
+ let reloading = false;
+ try {
+  const url = new URL('./index.html', location.href);
+  url.searchParams.set('check-update', '');
+  const response = await fetch(url, {cache:'no-store', signal:AbortSignal.timeout(8000)});
+  if (!response.ok) throw Error('Update check failed');
+  const release = new DOMParser().parseFromString(await response.text(), 'text/html').documentElement.dataset.release;
+  if (!release) throw Error('Release information missing');
+  if (release === currentRelease) {
+   availableRelease = undefined;
+   showUpdateStatus('current', 'Your app is up to date.', status);
+   return;
+  }
+  availableRelease = release;
+  try { sessionStorage.setItem(pendingReleaseKey, release); } catch {}
+  showUpdateStatus('updating', 'Loading the new version of IT Lab.', status);
+  location.reload();
+  reloading = true;
+ } catch {
+  showUpdateStatus(navigator.onLine ? 'error' : 'offline', 'Could not check for updates. Please try again when online.', status);
+ } finally {
+  if (!reloading) checkingForUpdate = false;
+ }
+}
+
+$('refreshApp').onclick = () => checkForAppUpdate($('refreshAppStatus'));
+updateAppButton.onclick = () => checkForAppUpdate(updateAppMessage);
+addEventListener('online', () => {
+ if (updateAppButton.dataset.state === 'offline') {
+  showUpdateStatus(availableRelease ? 'ready' : 'idle', availableRelease ? 'A new version of IT Lab is ready.' : '');
+ }
+});
 
 function watchForAppUpdates(registration) {
  const worker = navigator.serviceWorker;
@@ -118,9 +175,8 @@ function watchForAppUpdates(registration) {
  worker.addEventListener('message', ({source,data}) => {
   if (source === worker.controller && data?.type === 'itlab-release' &&
       typeof data.release === 'string' && data.release !== document.documentElement.dataset.release) {
-   updateAppButton.setAttribute('data-ready','');
-   updateAppMessage.textContent = 'A new version of IT Lab is ready.';
-   labelUpdateButton();
+   availableRelease = data.release;
+   if (!checkingForUpdate) showUpdateStatus('ready', 'A new version of IT Lab is ready. Please update.');
   }
  });
  function check() {

@@ -221,26 +221,45 @@ body > .itlab-topbar {
 }
 html body .itlab-topbar #updateAppNow {
   justify-self: start;
-  min-height: 44px;
+  min-height: 36px;
   max-width: 100%;
   margin: 0;
-  padding: .15rem .55rem;
+  padding: .12rem .45rem;
   border: 1px solid #a3d5c4;
-  border-radius: 12px;
+  border-radius: 10px;
   color: #133c35;
-  background: linear-gradient(165deg, #f6fff9, #bfe6d8);
+  background-color: #d9f3e9;
   box-shadow: inset 0 1px #fff, 0 2px 6px #0026264a;
-  font-size: .75rem;
+  font-size: .72rem;
   line-height: 1.15;
   white-space: normal;
 }
-html body .itlab-topbar #updateAppNow[data-ready] {
-  background: linear-gradient(165deg, #fff7d0, #ffca63);
+html body .itlab-topbar #updateAppNow[data-state="ready"] {
+  background-color: #ffda87;
   border-color: #ffe2a2;
 }
+html body .itlab-topbar #updateAppNow[data-state="current"],
+html body .itlab-topbar #updateAppNow[data-state="updated"] {
+  background-color: #b8e8a7;
+  border-color: #d6f2b9;
+}
+html body .itlab-topbar #updateAppNow[data-state="checking"],
+html body .itlab-topbar #updateAppNow[data-state="updating"] {
+  background-color: #c0e3f7;
+  border-color: #d8ecff;
+}
+html body .itlab-topbar #updateAppNow[data-state="offline"],
+html body .itlab-topbar #updateAppNow[data-state="error"] {
+  background-color: #f3c7b9;
+  border-color: #ffe1d5;
+}
+html body .itlab-topbar #updateAppNow:active {
+  box-shadow: inset 0 2px 5px #00262666;
+  filter: brightness(.86);
+}
 @media (forced-colors: active) {
-  html body .itlab-topbar #updateAppNow,
-  html body .itlab-topbar #updateAppNow[data-ready] {
+  html body .itlab-topbar #updateAppNow[data-state],
+  html body .itlab-topbar #updateAppNow {
     color: ButtonText;
     background: ButtonFace;
     border-color: ButtonText;
