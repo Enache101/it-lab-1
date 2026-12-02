@@ -81,7 +81,7 @@ html body .itlab-brand:focus-visible{outline:3px solid #ffc04d;outline-offset:5p
 /* Compact homepage header. Keep the QR's white scanning border clear. */
 body > .itlab-topbar {
   display: grid;
-  grid-template-columns: auto minmax(0, 16rem) minmax(0, 1fr);
+  grid-template-columns: auto minmax(0, 15rem) minmax(0, 1fr) auto;
   gap: .45rem .85rem;
   padding: .55rem max(.75rem, calc((100vw - 1050px) / 2));
   border-bottom: 1px solid #83b9aa;
@@ -104,7 +104,7 @@ body > .itlab-topbar {
   border-radius: 6px;
 }
 .itlab-topbar #connection {
-  grid-area: 1 / 3;
+  grid-area: 1 / 4;
   justify-self: end;
   font-size: .8rem;
   color: #e2f4f1;
@@ -122,18 +122,84 @@ body > .itlab-topbar {
 .itlab-topbar #menu {
   width: 100%;
   min-height: 44px;
+  color: #123d36;
+  border: 1px solid #d9fff2;
+  background-color: #e3f4ef;
+  background-image: linear-gradient(170deg, #fffdf7e8, #c3ebddae 68%, #edfff6c7) !important;
+  box-shadow: inset 0 1px #fff, 0 3px 9px #0026264d;
+}
+.itlab-topbar #menu option {
+  background: #f1faf7;
+  color: #123d36;
+}
+.itlab-topbar #menu:focus-visible {
+  outline: 3px solid #ffc04d;
+  outline-offset: 3px;
+}
+.itlab-student-scene {
+  grid-area: 1 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: .2rem;
+  width: min(100%, 9rem);
+  min-width: 0;
+  height: 44px;
+  justify-self: center;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  font-size: 1.35rem;
+  line-height: 1;
+}
+.itlab-student-study {
+  position: relative;
+  padding: .1rem .4rem .32rem 0;
+}
+.itlab-student-book {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  font-size: .8em;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .itlab-student-walk { animation: itlab-student-walk 2.3s ease-in-out 2; }
+  .itlab-student-book { animation: itlab-student-read 2.1s ease-in-out 2; }
+}
+@keyframes itlab-student-walk {
+  0%, 100% { transform: translateX(0); }
+  30% { transform: translate(-.24rem, -.15rem) rotate(-7deg); }
+  60% { transform: translate(-.48rem, 0) rotate(4deg); }
+}
+@keyframes itlab-student-read {
+  0%, 100% { transform: rotate(0); }
+  45% { transform: translateY(-.15rem) rotate(-13deg); }
 }
 @media (max-width: 600px) {
-  body > .itlab-topbar { grid-template-columns: minmax(0, 1fr) auto; }
+  body > .itlab-topbar {
+    --picker-width: min(100%, clamp(12rem, 68%, 15rem));
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
   .itlab-topbar #connection { grid-area: 1 / 2; }
   .itlab-topbar .itlab-section-picker {
     grid-area: 2 / 1 / 3 / -1;
-    width: min(100%, clamp(12rem, 68%, 15rem));
+    width: var(--picker-width);
     justify-self: start;
+  }
+  .itlab-student-scene {
+    grid-area: 2 / 1 / 3 / -1;
+    justify-self: end;
+    width: min(9rem, max(0px, calc(100% - var(--picker-width) - .35rem)));
+    font-size: 1.2rem;
   }
   .itlab-topbar .itlab-brand { flex-shrink: 1; }
 }
 @media (forced-colors: active) {
   body > .itlab-topbar { background: Canvas; color: CanvasText; }
   .itlab-topbar #connection { color: CanvasText; }
+  .itlab-topbar #menu, .itlab-topbar #menu option {
+    background: Canvas !important;
+    color: CanvasText;
+    border-color: CanvasText;
+  }
 }
