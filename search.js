@@ -53,10 +53,10 @@
  }
  for(const m of modules)add(m.code+' · '+m.name,m.tags,'Module · course and assignment links',()=>{picker.value=m.code;renderModule();navigate('assignments');});
  add('BNU library · student portal','library university books journals ebooks research reading','University link · sign-in may be required',()=>{navigate('library','universityLibrary');});
- for(const detail of document.querySelectorAll('#parkride details[id], #methodologies details[id]')){
+ for(const detail of document.querySelectorAll('#parkride details[id], #methodologies details[id], #scopeManagement details[id]')){
   const summary=detail.querySelector('summary');if(summary){
    const section=detail.closest('section').id;
-   const description=section==='methodologies'?'Methodology · definition, approach and example':'Visual lesson · explanation and scenario';
+   const description=section==='parkride'?'Visual lesson · explanation and scenario':'BM522 · definition, approach and example';
    add(summary.textContent,detail.textContent,description,()=>navigate(section,detail.id));
   }
  }
