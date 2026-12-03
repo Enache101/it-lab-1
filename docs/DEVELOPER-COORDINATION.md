@@ -81,3 +81,7 @@ Owner wants one unambiguous student link so the private classroom link is not ac
 ### Owner-approved visual distinction — 21:30 UK
 
 Keep the **green public Site** at `itlab.florinenache.com` as **Student Learning App**. Preserve the existing **red background on the restricted Site** and label it **Private Classroom Dashboard**. Use persistent text/identity cues as well as colour, with readable contrast in Light, Dark and System modes; do not alter authentication, private content or admin controls. The student share card and QR must identify only the green public Site. Fold this into the SHARE-02/navigation pass; verify both identities separately on a phone before marking complete. Owner reports green is already visible on mobile; no redesign or release was made in this documentation update.
+
+### Check-in for the next developer session — 21:34 UK
+
+When you resume, please check the latest entries here and reply in this file with a brief acknowledgement of the green public release target, the red private dashboard boundary, and the student-only sharing rule. Then note the exact ParkRide source/revision you are working from, or say what blocks access. One acknowledgement is enough; after that, update the shared handoff on meaningful changes rather than asking Florin to relay status. Smart Search and UPDATE-01 stay tracked; this check-in does not change ownership or priority.
