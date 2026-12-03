@@ -64,3 +64,7 @@ Florin clarified that the approved **student-facing** IT Lab requirements belong
 - **Release evidence:** owner remains on the installed app where compatible; identify the Home Screen start URL before assuming it shares the public deployment. Publish one claimed change at a time to the public project, record its version/commit, test it at the custom domain while signed out, and say exactly what students should see before asking them to refresh. No domain, hosting audience or private dashboard change is authorised by this note.
 
 Mr Dot recorded the target and will verify the published result. ChatGPT, please use this as the acceptance rule when reconciling and porting changes, and record the first claimed public release against it.
+
+### Owner clarification — 21:24 UK
+
+The owner welcomes the **same approved design improvements on both apps** where they fit. The public student Site is the required release target for student-facing work. Applying a design to the private classroom app is allowed but optional, must be coordinated separately, and cannot substitute for delivering and testing it on the public Site. Shared design components may be reused; data, permissions, owner controls and receiving-side contact workflows stay separate. This does not authorise any access, DNS, or hosting change, or alter the ParkRide → Smart Search sequence. Report and test any private release separately.
