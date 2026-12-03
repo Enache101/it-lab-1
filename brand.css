@@ -302,3 +302,15 @@ html body .itlab-topbar #updateAppNow:active {
     box-shadow: none;
   }
 }
+
+.park-evidence-lesson {
+  margin-block: 1rem;
+  padding: .85rem;
+  border: 1px solid var(--line);
+  border-radius: .85rem;
+}
+.park-evidence-lesson > summary { font-weight: 750; cursor: pointer; }
+.park-evidence-lesson figure { margin: 1rem 0 0; }
+.park-evidence-lesson img { display: block; width: min(100%, 38rem); height: auto; }
+.park-evidence-lesson figcaption { margin-top: .5rem; }
+.park-evidence-lesson audio { width: min(100%, 26rem); }

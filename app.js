@@ -14,8 +14,27 @@ $('theme').value=state.theme;$('textSize').value=state.size;theme();matchMedia('
 $('theme').onchange=e=>{state.theme=e.target.value;theme();save();};$('textSize').onchange=e=>{state.size=e.target.value;theme();save();};
 let readingRun=0,readingMode='idle',readingUtterance=null;
 function readingButton(){const b=$('read');b.textContent=readingMode==='speaking'?'⏸ Pause reading':readingMode==='paused'?'▶ Resume reading':'▶ Read aloud';b.setAttribute('aria-label',readingMode==='speaking'?'Pause reading aloud':readingMode==='paused'?'Resume reading aloud':'Play: read this section aloud');b.setAttribute('aria-pressed',String(readingMode==='speaking'));}
-function stopReading(){readingRun++;readingMode='idle';readingUtterance=null;if('speechSynthesis'in window)speechSynthesis.cancel();readingButton();}
+let lessonAudio;
+for(const audio of document.querySelectorAll('.park-evidence-lesson audio')){
+ audio.addEventListener('play',()=>{
+  if(lessonAudio!==audio){stopReading();lessonAudio=audio;}
+  readingMode='speaking';readingButton();
+ });
+ audio.addEventListener('pause',()=>{if(lessonAudio===audio){readingMode='paused';readingButton();}});
+ audio.addEventListener('ended',()=>{if(lessonAudio===audio){readingMode='idle';readingButton();}});
+ const lesson=audio.closest('details');
+ lesson.addEventListener('toggle',()=>{if(!lesson.open&&lessonAudio===audio)stopReading();});
+}
+function stopReading(){if(lessonAudio){const audio=lessonAudio;lessonAudio=null;audio.pause();audio.currentTime=0;}readingRun++;readingMode='idle';readingUtterance=null;if('speechSynthesis'in window)speechSynthesis.cancel();readingButton();}
 $('read').onclick=()=>{
+ if(current==='posters'){
+  const audio=$('posters').querySelector('.park-evidence-lesson[open] audio');
+  if(!audio)return;
+  if(!audio.paused)audio.pause();
+  else audio.play().catch(()=>{readingMode='idle';readingButton();});
+  return;
+ }
+
  if(!('speechSynthesis'in window)){alert('Read aloud is unavailable in this browser.');return;}
  if(readingMode==='speaking'){speechSynthesis.pause();readingMode='paused';readingButton();return;}
  if(readingMode==='paused'){speechSynthesis.resume();readingMode='speaking';readingButton();return;}
