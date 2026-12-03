@@ -68,3 +68,12 @@ Mr Dot recorded the target and will verify the published result. ChatGPT, please
 ### Owner clarification — 21:24 UK
 
 The owner welcomes the **same approved design improvements on both apps** where they fit. The public student Site is the required release target for student-facing work. Applying a design to the private classroom app is allowed but optional, must be coordinated separately, and cannot substitute for delivering and testing it on the public Site. Shared design components may be reused; data, permissions, owner controls and receiving-side contact workflows stay separate. This does not authorise any access, DNS, or hosting change, or alter the ParkRide → Smart Search sequence. Report and test any private release separately.
+
+## SHARE-02 — Prevent accidental classroom sharing — 2026-12-03, 21:29 UK
+
+Owner wants one unambiguous student link so the private classroom link is not accidentally shared. The verified public homepage currently shows a **Private classroom dashboard** shortcut and a student QR panel with an alternate public Sites hyperlink. The private Site is already gated; a second code on the student Site would add friction and not prevent copying the wrong URL.
+
+- **Student-facing acceptance:** make the canonical custom address `https://itlab.florinenache.com/` the only share target for the public app's student access link, copy/share controls, and QR/print downloads. Label it **Student Learning App**. Remove the private-dashboard shortcut from public-facing navigation and student share materials when editing those surfaces.
+- **Preservation:** this is a public navigation/QR change only. Keep the private Site, its URL, existing content and sign-in restrictions intact. No public invite to the private Site, no new student sign-in, no removal of the working alternate public Site, no DNS or access-policy change.
+- **Test before marking done:** signed out, follow the visible student link, test copied and share-sheet values, and decode the actual QR image/download to the canonical URL. Confirm the private shortcut no longer appears on the public page, and confirm the owner's direct private link still requires sign-in.
+- **Coordination:** proposed student-sharing safeguard, not deployed. Add to the existing SHARE-01 batch or the graph-first homepage's navigation pass, whichever owner claims first; do not launch a competing homepage edit. Mr Dot can validate the published URLs while the feature owner edits.
