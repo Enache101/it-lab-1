@@ -362,3 +362,36 @@ html body .itlab-topbar #updateAppNow:active {
  min-width: 0;
 }
 .section-end-nav select { width: 100%; }
+
+.flashcard-picture {
+ width: min(100%, 24rem);
+ aspect-ratio: 1;
+ margin-block: .75rem;
+ border-radius: .8rem;
+ background-size: 300% 300%;
+ background-repeat: no-repeat;
+ background-color: var(--panel);
+}
+
+.flashcard-dialogue {
+ position: relative;
+ width: min(100%, 24rem);
+ padding: .65rem .85rem;
+ border: 1px solid var(--line);
+ border-radius: .8rem;
+ background: var(--panel);
+ color: var(--fg);
+}
+.flashcard-dialogue strong { display: block; }
+.flashcard-dialogue::before {
+ content: "";
+ position: absolute;
+ top: -.36rem;
+ left: 1.25rem;
+ width: .65rem;
+ height: .65rem;
+ background: inherit;
+ border-top: 1px solid var(--line);
+ border-left: 1px solid var(--line);
+ transform: rotate(45deg);
+}
