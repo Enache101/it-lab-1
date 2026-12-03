@@ -279,7 +279,7 @@ function insertFlashcardPicture(card) {
  clue.className = 'flashcard-picture';
  clue.setAttribute('role','img');
  clue.setAttribute('aria-label',picture.description);
- clue.style.backgroundImage = `url("./assets/flashcards/sheet-${picture.sheet}.webp")`;
+ clue.dataset.flashcardSheet = picture.sheet;
  clue.style.backgroundPosition = `${(picture.tile % 3) * 50}% ${Math.floor(picture.tile / 3) * 50}%`;
  const [speaker, line] = flashcardDialogue[picture.sheet - 1][picture.tile].split('|');
  const bubble = document.createElement('p');
@@ -447,7 +447,7 @@ function showPoster(index) {
  const link = posterLinks[index];
  const title = link.closest('.park-evidence-lesson').querySelector('summary').textContent;
  const image = $('posterImage');
- image.alt = link.closest('figure').querySelector('img').alt;
+ image.alt = link.dataset.posterAlt;
  image.src = link.href;
  $('posterViewerTitle').textContent = title;
  $('posterPosition').textContent = `Poster ${index + 1} of ${posterLinks.length}`;
