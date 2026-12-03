@@ -13,13 +13,19 @@
  ];
  const picker=document.getElementById('moduleChoice');
  const moduleContent=document.getElementById('moduleContent');
- let assessments=[],matches=[];
+ let matches=[];
  const normal=s=>String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\b(bm|mg)\s*[- ]?\s*(\d{3})\b/g,'$1$2').replace(/[^a-z0-9]+/g,' ').trim();
  const entries=[];
  const add=(title,words,description,run)=>entries.push({title,words:normal(title+' '+words+' '+description),description,run});
  function navigate(section,target){
   results.hidden=true;status.textContent='';show(section);
   if(target){const node=document.getElementById(target);if(node){node.open=true;node.scrollIntoView({block:'start'});const focus=node.querySelector('summary')||node;focus.tabIndex=-1;focus.focus({preventScroll:true});}}
+ }
+ function showAssignments(query){
+  const filter=document.getElementById('assignmentSearch');
+  filter.value=query;
+  filter.dispatchEvent(new Event('input',{bubbles:true}));
+  filter.focus();
  }
  function anchor(text,url){const a=document.createElement('a');a.textContent=text;a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
  function renderModule(){
@@ -33,19 +39,19 @@
    for(const [label,section] of [['Open BM522 revision','bm522'],['Open the visual lesson','parkride'],['Open film resources','film']]){const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=()=>navigate(section);p.append(b);}
    moduleContent.append(p);
   }else{const p=document.createElement('p');p.textContent='Use the course link for this module’s lecture material. This app currently provides its most extensive revision material for BM522.';moduleContent.append(p);}
-  const heading=document.createElement('h3');heading.textContent='Assignment briefs';moduleContent.append(heading);
-  const list=document.createElement('ul');
-  for(const a of assessments.filter(x=>x.code===m.code)){const item=document.createElement('li');item.append(anchor(a.code+' '+a.assessmentCode+' · '+a.name+' ↗',a.url));list.append(item);}
-  if(list.children.length)moduleContent.append(list);
-  else{const p=document.createElement('p');p.textContent='Use the LSST course page for its current assessment information.';moduleContent.append(p);}
+  const filterButton=document.createElement('button');
+  filterButton.type='button';
+  filterButton.textContent='View '+m.code+' assignments';
+  filterButton.onclick=()=>showAssignments(m.code);
+  moduleContent.append(filterButton);
  }
  for(const m of modules){const option=document.createElement('option');option.value=m.code;option.textContent=m.code+' · '+m.name;picker.append(option);}
  picker.addEventListener('change',renderModule);renderModule();
- const sectionWords={home:'welcome start home',review:'upload import assignment document Word DOCX PDF text file check draft',library:'library libraries libary resources books journals ebooks reading learn',modules:'course courses module code subject',assignments:'homework brief deadline coursework',flashcards:'flash cards memory revise',help:'help instructions support',film:'film video movie transcripts captions companion',parkride:'visual lesson prince2 posters powerpoint pptx',bm522:'BM522 project management mock exam tests revision',quiz:'quiz quizzes practice test questions games',settings:'settings install iphone android home screen backup theme text size',timetable:'timetable teacher lecturer room class schedule'};
+ const sectionWords={home:'welcome start home',review:'upload import assignment document Word DOCX PDF text file check draft',library:'library libraries libary resources books journals ebooks reading learn',assignments:'course courses module code subject homework brief deadline coursework',flashcards:'flash cards memory revise',help:'help instructions support',film:'film video movie transcripts captions companion',parkride:'visual lesson prince2 posters powerpoint pptx',bm522:'BM522 project management mock exam tests revision',quiz:'quiz quizzes practice test questions games',settings:'settings install iphone android home screen backup theme text size',timetable:'timetable teacher lecturer room class schedule'};
  for(const option of document.querySelectorAll('#menu option')){
   add(option.textContent,sectionWords[option.value]||'', 'Page in IT Lab 1',()=>navigate(option.value));
  }
- for(const m of modules)add(m.code+' · '+m.name,m.tags,'Module · course and assignment links',()=>{picker.value=m.code;renderModule();navigate('modules');});
+ for(const m of modules)add(m.code+' · '+m.name,m.tags,'Module · course and assignment links',()=>{picker.value=m.code;renderModule();navigate('assignments');});
  add('BNU library · student portal','library university books journals ebooks research reading','University link · sign-in may be required',()=>{navigate('library','universityLibrary');});
  for(const detail of document.querySelectorAll('#parkride details[id]')){
   const summary=detail.querySelector('summary');if(summary)add(summary.textContent,detail.textContent,'Visual lesson · explanation and scenario',()=>navigate('parkride',detail.id));
@@ -74,8 +80,8 @@
  form.addEventListener('submit',event=>{event.preventDefault();if(matches[0])matches[0].run();});
  clear.onclick=()=>{input.value='';render();input.focus();};
  fetch('./assignments.json').then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
-  if(!Array.isArray(data))return;assessments=data;
-  for(const a of data)add(a.code+' '+a.assessmentCode+' · '+a.name,'homework assignment brief '+a.code,'Assignment · show in the app',()=>{navigate('assignments');const filter=document.getElementById('assignmentSearch');filter.value=a.code+' '+a.assessmentCode;filter.dispatchEvent(new Event('input',{bubbles:true}));});
+  if(!Array.isArray(data))return;
+  for(const a of data)add(a.code+' '+a.assessmentCode+' · '+a.name,'homework assignment brief '+a.code,'Assignment · show in the app',()=>{navigate('assignments');showAssignments(a.code+' '+a.assessmentCode);});
   renderModule();if(input.value)render();
  }).catch(()=>{});
  window.ITLabSearch={find(text){const words=normal(text).split(' ').filter(Boolean);return words.length?entries.filter(e=>words.every(w=>e.words.includes(w))).slice(0,8).map(e=>({title:e.title,run:e.run})):[];}};
