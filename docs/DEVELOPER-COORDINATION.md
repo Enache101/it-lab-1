@@ -38,3 +38,7 @@ Claimed ParkRide knowledge graph design and mobile inline expansion, then graph-
 ## Backlog check — WhatsApp contact approval — 2026-12-03
 
 Florin asked for a status check. The previously approved feature is **queued, with no active claim or live deployment verified**. Keep it in the approved backlog after the current ParkRide and Smart Search work; this entry does not claim implementation or change the priority order. The requirement is a **Request to Contact** form with a restricted owner approval queue, standard acknowledgement and spam protection. Florin may reply on WhatsApp after approval. Do not publish a direct WhatsApp link or his personal number. A separate business number remains optional and is not required for the request form. No source or production settings were changed for this check.
+
+## Requirements audit handoff — 2026-12-03
+
+Use [Requirements reconciliation](REQUIREMENTS-RECONCILIATION.md) before implementing or reporting a feature. It records 23 requirement groups and tells apart canonical Sites verification, appearances on the separate GitHub Pages build, partial features, and queued or deferred work. The developer should use the exact Site baseline above; do not ask the owner to refresh until the requested change is tested on the canonical student address. Existing task ownership and priority remain unchanged. No app or DNS changes were made in this audit.
