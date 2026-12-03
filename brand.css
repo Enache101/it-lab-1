@@ -340,3 +340,25 @@ html body .itlab-topbar #updateAppNow:active {
 .poster-viewer-controls button[aria-disabled="true"] { opacity: .6; }
 .poster-viewer-image { display: grid; min-height: 0; min-width: 0; }
 .poster-viewer-image img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+
+.section-end-nav:not([hidden]) {
+ display: flex;
+ flex-wrap: wrap;
+ align-items: end;
+ gap: .65rem;
+ margin-block: 1.25rem .5rem;
+ padding: .85rem;
+ border: 1px solid var(--line, #a4bdb7);
+ border-radius: .85rem;
+}
+.section-end-nav button, .section-end-nav .button, .section-end-nav select {
+ min-height: 44px;
+ max-width: 100%;
+}
+.section-end-nav > label {
+ display: grid;
+ gap: .25rem;
+ flex: 1 1 14rem;
+ min-width: 0;
+}
+.section-end-nav select { width: 100%; }
