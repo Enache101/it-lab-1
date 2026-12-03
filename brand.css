@@ -314,3 +314,29 @@ html body .itlab-topbar #updateAppNow:active {
 .park-evidence-lesson img { display: block; width: min(100%, 38rem); height: auto; }
 .park-evidence-lesson figcaption { margin-top: .5rem; }
 .park-evidence-lesson audio { width: min(100%, 26rem); }
+
+#posterViewer {
+  box-sizing: border-box;
+  width: min(100%, 64rem);
+  height: 100vh;
+  height: 100dvh;
+  max-width: 100%;
+  max-height: 100%;
+  padding: .6rem;
+  border: 0;
+  background: var(--panel);
+  color: var(--fg);
+}
+#posterViewer[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: .4rem;
+}
+#posterViewer::backdrop { background: #0c2325df; }
+.poster-viewer-header h2, .poster-viewer-header p { margin: 0; }
+.poster-viewer-header h2 { font-size: 1rem; overflow-wrap: anywhere; }
+.poster-viewer-controls { display: flex; flex-wrap: wrap; gap: .25rem; }
+.poster-viewer-controls button { min-height: 40px; padding: .25rem .5rem; }
+.poster-viewer-controls button[aria-disabled="true"] { opacity: .6; }
+.poster-viewer-image { display: grid; min-height: 0; min-width: 0; }
+.poster-viewer-image img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: contain; }

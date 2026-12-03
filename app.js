@@ -220,3 +220,32 @@ function connection(){const status=$('connection');status.hidden=navigator.onLin
 Promise.all(['questions','flashcards','assignments'].map(n=>fetch('./'+n+'.json').then(r=>{if(!r.ok)throw Error(n);return r.json();}))).then(([q,c,a])=>{questions=[...entry,...q];cards=[...c,...questions.map(q=>({id:'question-'+q.id,question:q.question,answer:q.options[q.answer]+' '+q.why}))];assignments=a;deck=shuffle(cards);renderCard();renderAssignments();}).catch(()=>{$('offlineState').textContent='Learning files could not load. Reconnect and reload to complete the first download.';$('startQuiz').disabled=true;});
 if('serviceWorker'in navigator){navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(async reg=>{watchForAppUpdates(reg);const worker=reg.installing||reg.waiting;if(worker)await new Promise((resolve,reject)=>{worker.addEventListener('statechange',()=>{if(worker.state==='activated')resolve();if(worker.state==='redundant')reject();});});await navigator.serviceWorker.ready;$('offlineState').textContent='Ready for offline use.';}).catch(()=>{$('offlineState').textContent='Offline installation is unavailable. Keep using the website online.';});}else $('offlineState').textContent='This browser does not support offline installation.';
 
+
+const posterViewer = $('posterViewer');
+const posterLinks = [...document.querySelectorAll('[data-poster-view]')];
+let posterIndex = 0;
+let posterOpener;
+function showPoster(index) {
+ posterIndex = index;
+ const link = posterLinks[index];
+ const title = link.closest('.park-evidence-lesson').querySelector('summary').textContent;
+ const image = $('posterImage');
+ image.alt = link.closest('figure').querySelector('img').alt;
+ image.src = link.href;
+ $('posterViewerTitle').textContent = title;
+ $('posterPosition').textContent = `Poster ${index + 1} of ${posterLinks.length}`;
+ // Keep focus on the navigation controls when the first or last poster is reached.
+ $('posterPrevious').setAttribute('aria-disabled', String(index === 0));
+ $('posterNext').setAttribute('aria-disabled', String(index === posterLinks.length - 1));
+}
+posterLinks.forEach((link,index)=>link.addEventListener('click',event=>{
+ if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+ event.preventDefault();
+ posterOpener = link;
+ showPoster(index);
+ posterViewer.showModal();
+}));
+$('posterBack').onclick = () => posterViewer.close();
+$('posterPrevious').onclick = () => { if (posterIndex > 0) showPoster(posterIndex - 1); };
+$('posterNext').onclick = () => { if (posterIndex + 1 < posterLinks.length) showPoster(posterIndex + 1); };
+posterViewer.addEventListener('close', () => posterOpener?.focus());
