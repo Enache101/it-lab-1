@@ -1,0 +1,11 @@
+@import url("./learning-photo-6.css");
+@import url("./learning-photo-7.css");
+
+.parkride-scene-photo {
+  width: 100%;
+  max-width: 32rem;
+  aspect-ratio: 1;
+  background-size: 400% 400%;
+  background-repeat: no-repeat;
+  border-radius: .75rem;
+}
