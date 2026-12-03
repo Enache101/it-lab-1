@@ -18,7 +18,8 @@ Derived from IT Lab 1 planning. Requirements are not evidence of implementation.
 One feature at a time; reuse existing code; free-first; no purchases without approval; no destructive changes without approval. Avoid duplicate agents editing the same deployment. Use meaningful milestone reports, not repetitive checks. Distinguish proposed, implemented, tested and deployed. Never claim completion without evidence. Keep secrets, personal contact numbers and student records out of repositories. Maintain dated commits, change log and checklist. For each new app adapt this blueprint to its requirements, not blindly copy private data or branding.
 
 ## IT Lab 1 specific backlog (2026-12-03)
-- [ ] Resolve ChatGPT login at canonical https://itlab.florinenache.com; consolidate deployments and redirect legacy URLs where possible.
+- [x] Restore signed-out public access at https://itlab.florinenache.com (verified 2026-12-03; see [Development DNA](DEVELOPMENT-DNA.md#2026-12-03--public-student-domain-cutover-and-next-handoff)).
+- [ ] Check legacy URLs and redirect where possible. Keep the classroom dashboard separate and restricted.
 - [ ] Separate public student learning from protected future admin.
 - [ ] Complete branded QR, green-to-red access link, enlargement, download/share and installation options.
 - [ ] Top-menu theme selector, contrast fixes, accessible arrows, responsive layouts.
