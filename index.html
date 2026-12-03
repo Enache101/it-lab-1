@@ -1,5 +1,58 @@
 <!doctype html>
-<html lang="en-GB" class="itlab-app" data-release="itlab-public-20261203-methodologies"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#073e3d"><title>IT lab 1 · Learn and practise</title><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="IT lab 1"><script src="./install.js?v=20261130-28" defer></script><link rel="manifest" href="./manifest.webmanifest?v=20261130-26"><link rel="stylesheet" href="./style.css?v=20261130-22"><link rel="stylesheet" href="./parkride.css?v=20261130-22"><link rel="stylesheet" href="./pdf-viewer.css"><script src="./pdf-viewer.js?v=20261130-23" defer></script><link rel="stylesheet" href="./downloads.css?v=20261202-status"><script src="./downloads.js?v=20261202-topbar" defer></script><link rel="stylesheet" href="./glass.css?v=20261130-25"><link rel="stylesheet" href="./brand.css?v=20261203-flashcard-pictures"><link rel="icon" type="image/png" sizes="64x64" href="./icons/itlab-favicon-64.png"><link rel="apple-touch-icon" sizes="180x180" href="./icons/itlab-apple-180.png"><link rel="stylesheet" href="./layout.css?v=20261130-29"><link rel="stylesheet" href="./search.css?v=20261130-30"><script src="./search.js?v=20261203-methodologies" defer></script><script src="./document-import.js?v=20261130-33" defer></script><link rel="stylesheet" href="./reviewer.css?v=20261130-34"><script src="./review-logic.js?v=20261130-33" defer></script><script src="./reviewer.js?v=20261130-34" defer></script><script src="./ai-pilot.js?v=20261130-34" defer></script><link rel="stylesheet" href="./help-bot.css?v=20261202-compact"><script src="./help-bot.js?v=20261203-modules-assignments" defer></script><link rel="stylesheet" href="./responsive.css?v=20261202-portrait"><script src="./home-banner.js?v=3" defer></script></head>
+<html lang="en-GB" class="itlab-app" data-release="itlab-public-20261203-methodology-visuals"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#073e3d"><title>IT lab 1 · Learn and practise</title><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="IT lab 1"><script src="./install.js?v=20261130-28" defer></script><link rel="manifest" href="./manifest.webmanifest?v=20261130-26"><link rel="stylesheet" href="./style.css?v=20261130-22"><link rel="stylesheet" href="./parkride.css?v=20261130-22"><link rel="stylesheet" href="./pdf-viewer.css"><script src="./pdf-viewer.js?v=20261130-23" defer></script><link rel="stylesheet" href="./downloads.css?v=20261202-status"><script src="./downloads.js?v=20261202-topbar" defer></script><link rel="stylesheet" href="./glass.css?v=20261130-25"><link rel="stylesheet" href="./brand.css?v=20261203-flashcard-pictures"><link rel="icon" type="image/png" sizes="64x64" href="./icons/itlab-favicon-64.png"><link rel="apple-touch-icon" sizes="180x180" href="./icons/itlab-apple-180.png"><link rel="stylesheet" href="./layout.css?v=20261130-29"><link rel="stylesheet" href="./search.css?v=20261130-30"><script src="./search.js?v=20261203-methodologies" defer></script><script src="./document-import.js?v=20261130-33" defer></script><link rel="stylesheet" href="./reviewer.css?v=20261130-34"><script src="./review-logic.js?v=20261130-33" defer></script><script src="./reviewer.js?v=20261130-34" defer></script><script src="./ai-pilot.js?v=20261130-34" defer></script><link rel="stylesheet" href="./help-bot.css?v=20261202-compact"><script src="./help-bot.js?v=20261203-modules-assignments" defer></script><link rel="stylesheet" href="./responsive.css?v=20261202-portrait"><script src="./home-banner.js?v=3" defer></script>
+<style>
+.method-visual {
+  margin: 1rem 0;
+  padding: .9rem;
+  border: 1px solid var(--line);
+  border-radius: .8rem;
+  background: var(--panel);
+  color: var(--fg);
+}
+.method-visual figcaption { margin-bottom: .65rem; font-weight: 700; }
+.method-visual ol {
+  display: grid;
+  grid-template-columns: repeat(var(--method-steps), minmax(0, 1fr));
+  gap: 1.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.method-visual li {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 3.5rem;
+  padding: .45rem;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  background: var(--bg);
+  text-align: center;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.method-visual li + li::before {
+  content: "";
+  position: absolute;
+  left: -1rem;
+  width: .45rem;
+  height: .45rem;
+  border-top: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+.method-visual p { margin: .65rem 0 0; }
+@media (max-width: 640px) {
+  .method-visual ol { grid-template-columns: 1fr; gap: 1.1rem; }
+  .method-visual li { min-height: 2.5rem; }
+  .method-visual li + li::before {
+    left: auto;
+    top: -.82rem;
+    transform: rotate(135deg);
+  }
+}
+</style>
+</head>
 <body><header class="itlab-topbar"><div class="itlab-header-brand">
 
 <div class="itlab-header-title">
@@ -133,9 +186,19 @@
   </div>
   <p>ParkRide could use Waterfall for the docking station build and Agile for the rider app. The two teams would still agree how to test the app with the physical station before launch.</p>
   <h2>Explore each topic</h2>
-  <p>Open a topic to see how it works, its advantages and disadvantages, and an example.</p>
+  <p>Open a topic to see its ParkRide diagram, how the approach works, and its advantages and disadvantages.</p>
   <details class="park-topic" id="method-waterfall">
     <summary>Waterfall · Sequential delivery approach</summary>
+    <figure class="method-visual">
+      <figcaption>Docking station build</figcaption>
+      <ol role="list" style="--method-steps:5">
+        <li>Agree requirements</li>
+        <li>Design</li>
+        <li>Build</li>
+        <li>Test</li>
+        <li>Hand over</li>
+      </ol>
+    </figure>
     <dl>
       <dt><strong>Definition</strong></dt><dd>Work moves through planned phases in a set order.</dd>
       <dt><strong>Approach</strong></dt><dd>Agree requirements, design the solution, build it, test it and hand it over. Review each phase before dependent work begins.</dd>
@@ -146,6 +209,16 @@
   </details>
   <details class="park-topic" id="method-agile">
     <summary>Agile · Adaptive delivery approach</summary>
+    <figure class="method-visual">
+      <figcaption>Rider app feedback cycle</figcaption>
+      <ol role="list" style="--method-steps:4">
+        <li>Choose a priority</li>
+        <li>Release a usable feature</li>
+        <li>Hear from riders</li>
+        <li>Adjust priorities</li>
+      </ol>
+      <p>Repeat with the next priority.</p>
+    </figure>
     <dl>
       <dt><strong>Definition</strong></dt><dd>A set of values and principles for delivering useful changes in small steps and adapting to feedback.</dd>
       <dt><strong>Approach</strong></dt><dd>Prioritise the most valuable work, deliver a usable part, review it with users and adjust what to work on next.</dd>
@@ -156,6 +229,16 @@
   </details>
   <details class="park-topic" id="method-scrum">
     <summary>Scrum · Agile framework</summary>
+    <figure class="method-visual">
+      <figcaption>A Sprint for bike availability</figcaption>
+      <ol role="list" style="--method-steps:4">
+        <li>Plan the Sprint Goal</li>
+        <li>Build a usable Increment</li>
+        <li>Review with stakeholders</li>
+        <li>Reflect and improve</li>
+      </ol>
+      <p>Carry the learning into the next Sprint.</p>
+    </figure>
     <dl>
       <dt><strong>Definition</strong></dt><dd>A framework in which a Scrum Team works towards a goal and creates usable results in Sprints of one month or less.</dd>
       <dt><strong>Approach</strong></dt><dd>The Product Owner orders the backlog. The team sets a Sprint Goal, builds and checks a usable Increment, reviews the result with stakeholders and improves its way of working.</dd>
@@ -166,6 +249,15 @@
   </details>
   <details class="park-topic" id="method-prince2">
     <summary>PRINCE2 · Project management method</summary>
+    <figure class="method-visual">
+      <figcaption>Decision at a stage boundary</figcaption>
+      <ol role="list" style="--method-steps:3">
+        <li>Report stage results</li>
+        <li>Review the Business Case and next plan</li>
+        <li>Board decides whether to authorise the next stage</li>
+      </ol>
+      <p>Review again at the next stage boundary if work continues.</p>
+    </figure>
     <dl>
       <dt><strong>Definition</strong></dt><dd>A structured method for directing and managing a project through defined roles, stages and decisions.</dd>
       <dt><strong>Approach</strong></dt><dd>Review the Business Case throughout the project. Authorise work stage by stage, agree tolerances and escalate forecasts that exceed them. Tailor the controls to the project.</dd>
@@ -176,6 +268,16 @@
   </details>
   <details class="park-topic" id="method-kanban">
     <summary>Kanban · Flow management method</summary>
+    <figure class="method-visual">
+      <figcaption>Flow of an app fix</figcaption>
+      <ol role="list" style="--method-steps:4">
+        <li>Ready</li>
+        <li>In progress</li>
+        <li>Testing</li>
+        <li>Done</li>
+      </ol>
+      <p>When testing reaches its work limit, help finish a fix before pulling another into testing.</p>
+    </figure>
     <dl>
       <dt><strong>Definition</strong></dt><dd>A method for making work visible and improving how it moves through a process.</dd>
       <dt><strong>Approach</strong></dt><dd>Show workflow stages on a board, limit work in progress and start new work when capacity is available. Review delays and improve the flow.</dd>
@@ -186,6 +288,16 @@
   </details>
   <details class="park-topic" id="method-lean">
     <summary>Lean · Process improvement approach</summary>
+    <figure class="method-visual">
+      <figcaption>Bike return process improvement</figcaption>
+      <ol role="list" style="--method-steps:4">
+        <li>Identify what riders value</li>
+        <li>Map the return steps</li>
+        <li>Remove the duplicate form</li>
+        <li>Check waiting times and safety</li>
+      </ol>
+      <p>Keep improving based on what you learn.</p>
+    </figure>
     <dl>
       <dt><strong>Definition</strong></dt><dd>An approach that improves customer value by reducing waste and improving the way work flows.</dd>
       <dt><strong>Approach</strong></dt><dd>Define what customers value, map the steps, identify avoidable waiting or rework and test an improvement.</dd>
@@ -196,6 +308,16 @@
   </details>
   <details class="park-topic" id="method-sixsigma">
     <summary>Six Sigma · Quality improvement approach</summary>
+    <figure class="method-visual">
+      <figcaption>DMAIC for bike dock lock failures</figcaption>
+      <ol role="list" style="--method-steps:5">
+        <li>Define the problem</li>
+        <li>Measure failures</li>
+        <li>Analyse causes</li>
+        <li>Improve the lock process</li>
+        <li>Control by monitoring failures</li>
+      </ol>
+    </figure>
     <dl>
       <dt><strong>Definition</strong></dt><dd>An evidence-based approach for reducing defects and unwanted variation in a process.</dd>
       <dt><strong>Approach</strong></dt><dd>For an existing process, use DMAIC: Define the problem, Measure performance, Analyse causes, Improve the process and Control it so gains last.</dd>
@@ -206,6 +328,15 @@
   </details>
   <details class="park-topic" id="method-pmbok">
     <summary>PMBOK® Guide · Project management guide</summary>
+    <figure class="method-visual">
+      <figcaption>Tailoring guidance for the ParkRide rollout</figcaption>
+      <ol role="list" style="--method-steps:3">
+        <li>Identify project needs</li>
+        <li>Select relevant guidance</li>
+        <li>Tailor practices to the project</li>
+      </ol>
+      <p>Review how well the chosen practices work during the project.</p>
+    </figure>
     <dl>
       <dt><strong>Definition</strong></dt><dd>A reference from the Project Management Institute that collects guidance for managing projects.</dd>
       <dt><strong>Approach</strong></dt><dd>Choose and tailor relevant practices for planning, risk, stakeholders and reporting. Select a delivery approach that fits the work.</dd>
