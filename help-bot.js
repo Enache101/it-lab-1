@@ -69,7 +69,7 @@
  button.onclick=open;close.onclick=()=>dialog.close();dialog.addEventListener('close',()=>{viewport?.removeEventListener('resize',fitVisibleViewport);viewport?.removeEventListener('scroll',fitVisibleViewport);log.replaceChildren();input.value='';button.setAttribute('aria-expanded','false');button.focus();});
  form.onsubmit=e=>{e.preventDefault();const q=input.value.trim();if(q){respond(q);input.value='';input.focus();}};
  const requestedPage=new URLSearchParams(location.search).get('helpPage');
- const allowedPages=['home','library','modules','review','assignments','booking','flashcards','help','film','parkride','bm522','quiz','settings','timetable'];
+ const allowedPages=['home','library','modules','review','assignments','flashcards','help','film','parkride','bm522','quiz','settings','timetable'];
  if(requestedPage&&allowedPages.includes(requestedPage)&&typeof show==='function')show(requestedPage);
  const credit=document.createElement('p');credit.className='itlab-helper-credit';
  const artist=document.createElement('a');artist.href='https://lottiefiles.com/free-animation/robot-says-hello-iUyDAnJFQ3';artist.target='_blank';artist.rel='noopener noreferrer';artist.textContent='Robot artwork: Mikhail Voloshin';
