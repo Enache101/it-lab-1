@@ -30,3 +30,21 @@ For every meaningful feature, defect, failed attempt, decision or deployment, ap
 - Rollback:
 - Reusable lesson:
 - Status:
+
+## 2026-12-03 — Public student domain cutover and next handoff
+
+- **Symptom:** `itlab.florinenache.com` returned a ChatGPT sign-in page for signed-out visitors. The separate public learning deployment opened without an account.
+- **Confirmed cause:** the custom hostname was attached to the restricted classroom dashboard in ChatGPT Sites, not the public learning deployment. Making the dashboard public was rejected as unsafe because admin functions and student records must remain private.
+- **Changes:** backed up the Site bindings and DNS settings. Verified the separate classroom URL still required sign-in. Removed only the old hostname binding and attached the hostname to the existing public learning Site. Florin replaced the two Site-provided TXT verification values in Hostinger. The `itlab` CNAME remained unchanged. The classroom Site's audience and the other DNS records were not changed. No app code was deployed from this GitHub branch for the cutover.
+- **Observed transition:** the first check returned HTTP 404 while Sites was applying the new binding. Waited for the host to finish; no further DNS changes were needed.
+- **Verified result:** Sites reported the new domain and SSL active. Signed-out Chrome opened [the public BM522 Learning Map](https://itlab.florinenache.com/#bm522Map) and expanded **Methodologies and Approaches** to show Agile, Waterfall and Kanban. The owner was notified. The separate classroom dashboard remains restricted. Physical-phone, installed Home Screen, QR-scan and other legacy-address checks are not part of this verification.
+- **Rollback:** keep both Sites and their audience settings intact. If a rollback is needed, first coordinate with Florin, reattach the hostname to its former restricted Site only if authorised, and check the newly issued DNS instructions before restoring service. Verification values can change on reattachment. Do not publish the classroom dashboard or commit its records.
+- **Reusable lesson:** confirm which deployment actually serves the hostname, preserve private admin access, capture a rollback baseline, and prove public behaviour in a signed-out browser. A Git commit or an active HTTPS certificate alone does not prove the correct site is live.
+- **Status:** canonical public access **verified**. This dated entry supersedes the initial open public-login row above, not the wider consolidation, QR or device-testing backlog.
+
+### Shared handoff — one change at a time
+
+1. **ParkRide mind map — next, implementation not verified.** The live map currently uses BM522 Project Management / the IT Lab booking-system example. Reuse the existing published map and the ParkRide material already developed; do not build a second map or duplicate lesson assets. First reconcile the source for the public Sites release with the GitHub code. Then make ParkRide the centre, preserve existing menu and return navigation, and test the branch links on narrow and desktop layouts before publishing. See [ParkRide requirements](PARKRIDE-MIND-MAP.md).
+2. **Smart Search — after ParkRide, implementation not verified.** Reproduce with `methodology` and `types of methodology` on the canonical public site. Index public content only and verify that a result opens the correct lesson or map branch. See [Smart Search requirements](SMART-SEARCH.md).
+3. **Coordinate before editing.** Use this branch as the shared requirements and evidence log. At this check it diverged from `main` (9 ahead, 73 behind before this entry); no open PR was returned. Do not merge it wholesale or deploy it as-is. Before starting an implementation, record the task, target checkout/deployment, working branch or PR, and what you expect to touch. Coordinate if someone already owns those changes. Record commit, live URL, tests, and limits separately.
+4. **Reference:** Florin reports that [Diagram Design](resources/DIAGRAM-DESIGN.md) has been starred for later. It was not adopted or tested as part of this work.
