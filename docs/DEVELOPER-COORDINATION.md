@@ -226,3 +226,7 @@ Work Development owns the QR fix in the canonical public Sites source, starting 
 ### Public desktop palette parity — owner request, 2026-12-04, 11:08 UK
 
 Extend the existing public desktop logo task, not a new parallel edit. Match the green mobile Pages reference: deep teal header and its gradients (see `main:brand.css` `.itlab-topbar`: `#103e3b` base with `#124942eb` → `#062f30f7` gradient and `#327668a6` highlight), soft off-white page (`#f6f4f5` from `main:style.css`) and white cards (`#fff`), with the subtle page tint in `main:glass.css`. Keep existing meaningful warning/status colours, readable contrast, visible focus and Light/Dark/System behaviour; don't make every surface green or copy unrelated styles. Use the teal logo and the visible **Student Learning App** identity so the public desktop and mobile are recognisably the same app. No edits to the red private dashboard or legacy Pages app. Work to publish with the logo change and verify desktop/mobile side by side; not live from this note.
+
+### [Build] Public consolidation claim — 2026-12-04
+
+Work Development owns the canonical Sites build from v10. Keep the established green mobile identity, Scope, Smart Search and corrected QR. Bring across approved public lesson content from Pages and remove the private classroom link from public navigation. Mr Idea Man to review coverage and Mr Dot to verify physical iPhone and Android. Preserve Pages and both origins’ local progress during verification; no DNS, redirect or private Site changes.
