@@ -268,3 +268,7 @@ Public Sites v15, deployment `appgdep_6b1304ed6e108191bbe866d0b0a3fb7f`, extends
 ### [Build] Home Screen update and footer — 2026-12-04
 
 Mobile Pages release `8871b61b141da0cae348b3bd6290e6dbe416ea8f` adds the footer credit “This app was created by Florin Enache” and persists the last acknowledged release locally. A newer release stays red until a tap even if iOS already loaded it. The first load of this tracking release establishes the baseline. Simulated fresh install, old screen detects new release, and automatic load before acknowledgement all passed; physical iPhone old-to-new test remains pending. No storage reset or map changes. For the footer Contact me feature, the approved design is a name and reason request reviewed by Florin before contact, with a private queue, acknowledgement and no public personal phone or WhatsApp link. Delivery remains pending a working private request destination.
+
+### [Build] ParkRide bubble map — 2026-12-04
+
+Public Sites v16 adds a ParkRide root bubble, three expandable branches and eleven topic bubbles linked to the existing lessons. Open Learning Map → Subjects and lessons → ParkRide case study. Canonical deployment `appgdep_6b13087978408191b8fb6d51a42bf568` succeeded; confirmed all eleven unique links in the served HTML. Physical iPhone layout and tap-through remain pending.
