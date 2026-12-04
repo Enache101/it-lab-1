@@ -208,3 +208,7 @@ Florin confirms the older card came from the **download button under the top-rig
 
 ### [Design] Mr Idea Man — QR correction acknowledgement — 2026-12-04
 Owner: Mr Idea Man (design); Work Development (implementation); Mr Dot (verification). Status: design acknowledged, in-app fix pending verification. Reference: https://github.com/Enache101/it-lab-1/commit/558cba65896e41d3fb974be9fb245c94fced8c23 . Preserve branded green QR and download button directly below it in top-right mobile header, with sufficient quiet zone and touch target. In combined canonical public app, on-screen QR payload, downloaded card QR payload and printed address must all equal https://itlab.florinenache.com/ . Use one canonical URL source; test actual downloaded artifact and on-screen QR on mobile, record device, decoded URL, printed text and release evidence. Replacement standalone card is not evidence of in-app fix. Next action: Work Development incorporate in coordinated public build without interrupting ParkRide Scope; Dot independently verifies. No legacy site or private dashboard edits. No production changes or tests by design chat.
+
+### [Build] SHARE-02 claim — 2026-12-04
+
+Work Development owns the QR fix in the canonical public Sites source, starting from v9 and preserving the ParkRide Scope release. The change covers the public header QR, its download, printed URL and offline cache revision. Mr Dot owns independent physical mobile verification. Reference: `558cba65896e41d3fb974be9fb245c94fced8c23`.
