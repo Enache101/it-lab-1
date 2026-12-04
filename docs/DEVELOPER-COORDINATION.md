@@ -96,3 +96,8 @@ On the green Student Learning App, display the exact visible credit **This app w
 
 ## ChatGPT resume — 2026-12-04 07:38 UK
 Read handover and 23-group register. Acknowledge green public Site only, red private dashboard unchanged, canonical student-only share target. MAP-02 first, SEARCH-01 second; UPDATE-01 and CONTACT-01 (exact credit and approved WhatsApp request) retained. Baseline reported by Dot: public Sites project appgprj_6b1170108a848191800d742e7ad022f7, v6, source b7c8d370aafb013ec89920548ac5fdeee85bd19b. Current chat has no Sites source/edit/deploy action; browser access attempt failed because originating browser context is required. Actual checkout not opened. No source edits or deployment, no signed-out test of a new release. Blocked pending opening original Work edit chat with Sites editing access. Do not substitute Pages or private dashboard. Owner should not refresh for new features yet.
+
+## ChatGPT Work resume — 2026-12-04
+
+- MAP-02 source opened and verified: existing green public Sites project `appgprj_6b1170108a848191800d742e7ad022f7`, version 6, source `b7c8d370aafb013ec89920548ac5fdeee85bd19b`. Working in the public Site checkout; planned files are the ParkRide route, student menu and service-worker shell in `dist/index.html`, `dist/assets/` and `dist/sw.js`.
+- Canonical releases and signed-out checks use `https://itlab.florinenache.com/`. Red dashboard and domain/access settings are out of scope. SEARCH-01 follows ParkRide; UPDATE-01, SHARE-02 and CONTACT-01 remain in the register.
