@@ -256,3 +256,7 @@ Florin clarified that mobile feature requests target the green public student ap
 | Cutover | Preserve both public addresses and saved browser progress until device checks and the backup plan are verified. |
 
 Pages update and cache release: `bcd3cf4f0124b60558b24d012332277e90dad875`. Verified live HTML and cache release. Simulated equal/new release responses verified current → ready without reload → reload on tap. Physical phone behaviour remains pending. No private deployment change.
+
+### [Build] ParkRide authority map — 2026-12-04
+
+Published public Sites v14 at https://itlab.florinenache.com/#bm522Map. The existing Home Screen menu shortcut opens this canonical page. The chart sits above the topic map and distinguishes the Board (Executive, Senior User and Senior Supplier), Priya's delegated day-to-day management and the parallel installation and app delivery teams. Verified live markup and release; physical phone layout still pending. Deployment: `appgdep_6b130293dab881919d4ba49f2cef20d2`.
