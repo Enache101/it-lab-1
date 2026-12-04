@@ -25,9 +25,19 @@ $('sectionEndHome').onclick = () => {
  show('home');
  mainMenu.focus({preventScroll:true});
 };
-endNext.onclick = () => show(endNext.dataset.section);
-endChoice.onchange = () => { if(endChoice.value)show(endChoice.value); };
-$('menu').onchange=e=>show(e.target.value);$('back').onclick=()=>show(trail.pop()||'home',false);$('close').onclick=()=>show('home');document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>show(b.dataset.go));
+endNext.onclick = () => {
+ if(endNext.dataset.section==='learningMap') location.assign('https://itlab.florinenache.com/#bm522Map');
+ else show(endNext.dataset.section);
+};
+endChoice.onchange = () => { if(endChoice.value==='learningMap') location.assign('https://itlab.florinenache.com/#bm522Map'); else if(endChoice.value)show(endChoice.value); };
+$('menu').onchange=e=>{
+ if(e.target.value==='learningMap') {
+  e.target.value=current;
+  location.assign('https://itlab.florinenache.com/#bm522Map');
+  return;
+ }
+ show(e.target.value);
+};$('back').onclick=()=>show(trail.pop()||'home',false);$('close').onclick=()=>show('home');document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>show(b.dataset.go));
 function theme(){const dark=state.theme==='dark'||state.theme==='system'&&matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=dark?'dark':'light';document.documentElement.style.setProperty('--itlab-text-size',state.size+'%');}
 $('theme').value=state.theme;$('textSize').value=state.size;theme();matchMedia('(prefers-color-scheme: dark)').addEventListener('change',theme);
 $('theme').onchange=e=>{state.theme=e.target.value;theme();save();};$('textSize').onchange=e=>{state.size=e.target.value;theme();save();};
@@ -341,7 +351,7 @@ const pendingReleaseKey = 'itlab-pending-release';
 const updateLabels = {
  idle: 'Update the app',
  checking: 'Checking…',
- ready: 'Please update',
+ ready: 'Update available',
  updating: 'Updating…',
  updated: 'Update ✓',
  current: 'Update ✓',
@@ -373,7 +383,7 @@ try {
  }
 } catch {}
 
-async function checkForAppUpdate(status) {
+async function checkForAppUpdate(status = updateAppMessage, apply = false) {
  if (checkingForUpdate) return;
  if (!navigator.onLine) {
   showUpdateStatus('offline', 'No internet connection. Reconnect to check for updates.', status);
@@ -395,6 +405,10 @@ async function checkForAppUpdate(status) {
    return;
   }
   availableRelease = release;
+  if (!apply) {
+   showUpdateStatus('ready', 'A new version of IT Lab is ready. Tap Update available to install it.', status);
+   return;
+  }
   try { sessionStorage.setItem(pendingReleaseKey, release); } catch {}
   showUpdateStatus('updating', 'Loading the new version of IT Lab.', status);
   location.reload();
@@ -406,8 +420,18 @@ async function checkForAppUpdate(status) {
  }
 }
 
-$('refreshApp').onclick = () => checkForAppUpdate($('refreshAppStatus'));
-updateAppButton.onclick = () => checkForAppUpdate(updateAppMessage);
+function updateOrCheck(status) {
+ return checkForAppUpdate(status, Boolean(availableRelease));
+}
+$('refreshApp').onclick = () => updateOrCheck($('refreshAppStatus'));
+updateAppButton.onclick = () => updateOrCheck(updateAppMessage);
+function checkVisibleRelease() {
+ if (navigator.onLine && !document.hidden && !availableRelease) checkForAppUpdate();
+}
+document.addEventListener('visibilitychange', checkVisibleRelease);
+addEventListener('online', checkVisibleRelease);
+setInterval(checkVisibleRelease, 5 * 60 * 1000);
+checkVisibleRelease();
 addEventListener('online', () => {
  if (updateAppButton.dataset.state === 'offline') {
   showUpdateStatus(availableRelease ? 'ready' : 'idle', availableRelease ? 'A new version of IT Lab is ready.' : '');
