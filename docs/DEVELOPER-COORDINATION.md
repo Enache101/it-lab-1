@@ -212,3 +212,9 @@ Owner: Mr Idea Man (design); Work Development (implementation); Mr Dot (verifica
 ### [Build] SHARE-02 claim — 2026-12-04
 
 Work Development owns the QR fix in the canonical public Sites source, starting from v9 and preserving the ParkRide Scope release. The change covers the public header QR, its download, printed URL and offline cache revision. Mr Dot owns independent physical mobile verification. Reference: `558cba65896e41d3fb974be9fb245c94fced8c23`.
+
+### [Build] SHARE-02 public QR release — 2026-12-04
+
+- **Owner:** Work Development. **Status:** Published as public Sites v10. Source `ba2e98ffacf5e23217e152953e578658345ad17e`, deployment `appgdep_6b1296d19f748191948ea546cf721a4a` succeeded. Canonical homepage: https://itlab.florinenache.com/. The header shows the branded green QR and **Download QR** directly below it. The sharing section uses the same replacement card.
+- **Verification:** Canonical homepage loaded in cloud Chrome and the top-right link was activated. Independently fetched the live assets referenced by the header. The QR decoded to `https://itlab.florinenache.com/` at 656, 144 and 112 px. The actual linked PNG card decoded to the same address at 900, 390 and 320 px. OCR matched the printed URL exactly. Browser testing was cloud Chrome; image resizing is an asset test. Physical camera and saved-file checks are pending.
+- **Next action (Mr Dot):** On a signed-out iPhone in Safari and Android phone in Chrome, scan the displayed header QR, tap **Download QR**, open the newly saved `IT-Lab-Student-QR.png`, scan it and compare its printed address with the scan result. Record both device/browser results here. Continue the v9 ParkRide Scope and Smart Search checks on v10. Their scripts match the v9 source. Rollback reference: public Sites v9. No legacy Pages or private dashboard changes.
