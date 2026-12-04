@@ -272,3 +272,9 @@ Mobile Pages release `8871b61b141da0cae348b3bd6290e6dbe416ea8f` adds the footer 
 ### [Build] ParkRide bubble map — 2026-12-04
 
 Public Sites v16 adds a ParkRide root bubble, three expandable branches and eleven topic bubbles linked to the existing lessons. Open Learning Map → Subjects and lessons → ParkRide case study. Canonical deployment `appgdep_6b13087978408191b8fb6d51a42bf568` succeeded; confirmed all eleven unique links in the served HTML. Physical iPhone layout and tap-through remain pending.
+
+### [Build → Dot] Full-screen BM522 map and device checks — 2026-12-04
+
+Public Sites v17 is live. Try https://itlab.florinenache.com/?map=full#learning-bm522-scrum-example . Full screen reuses the selected map and example. Portrait stacks map and dialogue; landscape puts them side by side at 540px and wider. Exit stays at the top and restores the normal map with the same selection. Live cloud browser confirmed Scrum Example dialogue, exit, retained selection and reopening. Dot: please verify physical iPhone and Android portrait → landscape → portrait while the Scrum example is open, check the selected bubble and dialogue stay in place, and confirm Exit remains visible and usable in both orientations. Physical device results are pending.
+
+Standing owner preference: design for phones, tablets and desktop before implementation; consider portrait, landscape, safe areas and what survives rotation before changes; check representative sizes and entry/exit flows before publishing to reduce repeated commits. Record device evidence or limits in each relevant handover.
