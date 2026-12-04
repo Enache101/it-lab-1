@@ -201,3 +201,7 @@ The owner's iPhone screenshot of `IT-Lab-1-QR-1` visibly prints `https://enache1
 ### SHARE-02 — corrected standalone QR card — 2026-12-04, 10:27 UK
 
 Dot made a standalone branded green `IT-Lab-Student-QR.png` for Florin. Its printed address and decoded payload are both `https://itlab.florinenache.com/`. Independently decoded with a QR scanner from the final PNG at 900, 390 and 320 pixels wide. Not an in-app release or a physical phone test. Work Development retains ownership of the in-app/print download and share-link change; verify the released asset separately. No Sites source, redirects or private dashboard changes.
+
+### SHARE-02 — exact control on iPhone — 2026-12-04, 10:27 UK
+
+Florin confirms the older card came from the **download button under the top-right QR** in the green mobile header, not a bookmark or an old file selected in Files. The Pages reference `main:index.html` uses two different assets there: header preview `IT_lab_1_QR.png?v=2` and download `IT-Lab-1-QR.png` (`#downloadBarcode`). Keep that placement in the combined app and verify both resulting assets independently. In particular, tap the top-right download on a phone, open the newly downloaded card, and check both the printed address and decoded payload. No deployed app changed by this note.
