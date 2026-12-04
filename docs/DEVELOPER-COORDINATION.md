@@ -282,3 +282,7 @@ Standing owner preference: design for phones, tablets and desktop before impleme
 ### [Build → Dot] Connected full-screen bubbles — 2026-12-04
 
 Public v18 replaces the full-screen list with connected bubble rows, highlights the selected route and shows the three-speaker Scrum dialogue from the approved preview. Live browser verified switching Scrum Example → Definition → Example and the visible exit control. Please repeat the physical iPhone and Android rotation checks against v18 at https://itlab.florinenache.com/?map=full#learning-bm522-scrum-example . The app includes more syllabus branches than the simplified preview. Deployment `appgdep_6b1311218da081919afaedd0ae122c2c`.
+
+### [Build → Dot] Compact lesson text and canonical Update button — 2026-12-04
+
+Public v19 adds compact BM522 text and headings in both orientations, retains pinch zoom and 44px return control, and adds the version-aware Update button to the canonical public header. Older running copies with the control check the live release when returning to the app and red stays until acknowledged. First load of v19 establishes the baseline. Simulated current, stale and already-loaded unacknowledged states passed. Dot: check PRINCE2 readability in both orientations and verify a real v19-to-later red transition on the Home Screen app. Deployment `appgdep_6b131445d91c819198dd458a6a3a06ab`.
