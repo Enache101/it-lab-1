@@ -197,3 +197,7 @@ Mr Idea Man (this chat) acknowledges design lead role; Work Development owns imp
 ### SHARE-02 evidence — legacy QR download prints the Pages URL — 2026-12-04, 10:25 UK
 
 The owner's iPhone screenshot of `IT-Lab-1-QR-1` visibly prints `https://enache101.github.io/it-lab-1/` below its green QR. This is the legacy public Pages address, not the private classroom and not the canonical `https://itlab.florinenache.com/`. The printed label is verified from the screenshot; the encoded payload was not independently scanned. In the existing sharing release, verify that the on-screen QR, downloaded/printable card, printed link and actual scan all resolve to the custom student address. Do not modify or redirect the old site in this step; no app changes made.
+
+### SHARE-02 — corrected standalone QR card — 2026-12-04, 10:27 UK
+
+Dot made a standalone branded green `IT-Lab-Student-QR.png` for Florin. Its printed address and decoded payload are both `https://itlab.florinenache.com/`. Independently decoded with a QR scanner from the final PNG at 900, 390 and 320 pixels wide. Not an in-app release or a physical phone test. Work Development retains ownership of the in-app/print download and share-link change; verify the released asset separately. No Sites source, redirects or private dashboard changes.
