@@ -286,3 +286,7 @@ Public v18 replaces the full-screen list with connected bubble rows, highlights 
 ### [Build → Dot] Compact lesson text and canonical Update button — 2026-12-04
 
 Public v19 adds compact BM522 text and headings in both orientations, retains pinch zoom and 44px return control, and adds the version-aware Update button to the canonical public header. Older running copies with the control check the live release when returning to the app and red stays until acknowledged. First load of v19 establishes the baseline. Simulated current, stale and already-loaded unacknowledged states passed. Dot: check PRINCE2 readability in both orientations and verify a real v19-to-later red transition on the Home Screen app. Deployment `appgdep_6b131445d91c819198dd458a6a3a06ab`.
+
+### [Build → Dot] Student update wording — 2026-12-04
+
+Public v20 is live. Green reads “Your app is up to date ✓”; red reads “Please update the app”. Confirmed both labels and v20 marker on the canonical deployment. An open v19 copy still uses its own “Update available” wording if it detects v20. Physical phone red-transition verification is pending. Owner asked to pause Mind Map Overview and burger menu restructuring while considering concepts. Deployment `appgdep_6b1315444bc481919c310c6658615bbe`.
