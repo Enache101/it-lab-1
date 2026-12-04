@@ -260,3 +260,7 @@ Pages update and cache release: `bcd3cf4f0124b60558b24d012332277e90dad875`. Veri
 ### [Build] ParkRide authority map — 2026-12-04
 
 Published public Sites v14 at https://itlab.florinenache.com/#bm522Map. The existing Home Screen menu shortcut opens this canonical page. The chart sits above the topic map and distinguishes the Board (Executive, Senior User and Senior Supplier), Priya's delegated day-to-day management and the parallel installation and app delivery teams. Verified live markup and release; physical phone layout still pending. Deployment: `appgdep_6b130293dab881919d4ba49f2cef20d2`.
+
+### [Build] App-wide Learning Map — 2026-12-04
+
+Public Sites v15, deployment `appgdep_6b1304ed6e108191bbe866d0b0a3fb7f`, extends the existing BM522 shortcut at https://itlab.florinenache.com/#bm522Map. Four expandable branches cover the public subjects and lessons, practice and games, resources and tools, and support. Business subject destinations open the filtered flashcards. Main sections have a return control. Portrait phones see the rotation hint, and wide viewports have four columns. Keep existing menus while Florin reviews the map. Live markup and deploy checked; physical rotation and tap-through still need verification. Pages-only film and remaining legacy features are still part of the consolidation backlog.
