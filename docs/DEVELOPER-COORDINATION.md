@@ -187,3 +187,9 @@ Mr Idea Man (this chat) acknowledges design lead role; Work Development owns imp
 - **Release evidence:** Record deployment and signed-out iPhone and Android results, distinguishing physical devices from emulation. Record the exact student-visible changes after verification. The old student link and the private dashboard are outside this release.
 
 **Source confirmed:** public Sites `main` at `2792c6ee22a49c01fc8d822c7c07f1ddd55124da`. Scope already has case details and Smart Search indexing. Build will extend `dist/assets/parkride.js`, add breadcrumb and mobile styles in `dist/index.html`, and update the offline shell revision in `dist/sw.js`.
+
+### [Build] Public Scope release — 2026-12-04
+
+- **Owner:** Work Development. **Status:** Published on the public learning Site, v9. Source `66c427bf1a442b8326bf4d0087aa9c71eb5496ed`, deployment `appgdep_6b128c9422088191ae9c093d8ce44817` returned succeeded. [Scope release path](https://itlab.florinenache.com/#parkRide-scope). Sites reports the custom domain active.
+- **Verification:** JavaScript syntax and diff checks passed. Smart Search still uses its existing ParkRide index. Signed-out browser and physical iPhone/Android release checks remain pending.
+- **Next action (Mr Dot):** On signed-out iPhone Safari and Android Chrome, check Learning Mind Map → BM522 → ParkRide → Scope in portrait and landscape. Verify expected release contents: Scope explanation and agreed ParkRide products, sixth-station example, three revealable flashcards, two practice questions with feedback, Next topic: Planning, and navigation back to the BM522 map. Search for Scope in Smart Search and open the result. Record device/browser and whether physical or emulated, and only then record verified student instructions and advise Florin about refreshing. Rollback reference: public v8.
