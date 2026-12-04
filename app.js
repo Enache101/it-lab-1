@@ -348,6 +348,16 @@ const updateAppButton = $('updateAppNow');
 const updateAppMessage = $('appUpdateMessage');
 const currentRelease = document.documentElement.dataset.release;
 const pendingReleaseKey = 'itlab-pending-release';
+const acknowledgedReleaseKey = 'itlab-acknowledged-release';
+let acknowledgedRelease = currentRelease;
+try {
+ acknowledgedRelease = localStorage.getItem(acknowledgedReleaseKey) || currentRelease;
+ if (!localStorage.getItem(acknowledgedReleaseKey)) localStorage.setItem(acknowledgedReleaseKey, currentRelease);
+} catch {}
+function acknowledgeRelease() {
+ acknowledgedRelease = currentRelease;
+ try { localStorage.setItem(acknowledgedReleaseKey, currentRelease); } catch {}
+}
 const updateLabels = {
  idle: 'Update the app',
  checking: 'Checking…',
@@ -375,7 +385,10 @@ try {
  const pendingRelease = sessionStorage.getItem(pendingReleaseKey);
  if (pendingRelease) {
   sessionStorage.removeItem(pendingReleaseKey);
-  if (pendingRelease === currentRelease) showUpdateStatus('updated', 'IT Lab has been updated.');
+  if (pendingRelease === currentRelease) {
+   acknowledgeRelease();
+   showUpdateStatus('updated', 'IT Lab has been updated.');
+  }
   else {
    availableRelease = pendingRelease;
    showUpdateStatus('error', 'The update did not load. Please try again.');
@@ -394,14 +407,19 @@ async function checkForAppUpdate(status = updateAppMessage, apply = false) {
  let reloading = false;
  try {
   const url = new URL('./index.html', location.href);
-  url.searchParams.set('check-update', '');
+  url.searchParams.set('check-update', String(Date.now()));
   const response = await fetch(url, {cache:'no-store', signal:AbortSignal.timeout(8000)});
   if (!response.ok) throw Error('Update check failed');
   const release = new DOMParser().parseFromString(await response.text(), 'text/html').documentElement.dataset.release;
   if (!release) throw Error('Release information missing');
   if (release === currentRelease) {
    availableRelease = undefined;
-   showUpdateStatus('current', 'Your app is up to date.', status);
+   if (acknowledgedRelease !== currentRelease && !apply) {
+    showUpdateStatus('ready', 'A new version loaded. Tap Update available to confirm it.', status);
+   } else {
+    if (apply) acknowledgeRelease();
+    showUpdateStatus('current', 'Your app is up to date.', status);
+   }
    return;
   }
   availableRelease = release;
@@ -421,7 +439,7 @@ async function checkForAppUpdate(status = updateAppMessage, apply = false) {
 }
 
 function updateOrCheck(status) {
- return checkForAppUpdate(status, Boolean(availableRelease));
+ return checkForAppUpdate(status, Boolean(availableRelease) || acknowledgedRelease !== currentRelease);
 }
 $('refreshApp').onclick = () => updateOrCheck($('refreshAppStatus'));
 updateAppButton.onclick = () => updateOrCheck(updateAppMessage);
