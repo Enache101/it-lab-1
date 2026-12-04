@@ -395,3 +395,12 @@ html body .itlab-topbar #updateAppNow:active {
  border-left: 1px solid var(--line);
  transform: rotate(45deg);
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  html body .itlab-topbar #updateAppNow[data-state="ready"] {
+    animation: itlab-update-pulse 1.6s ease-in-out 3;
+  }
+}
+@keyframes itlab-update-pulse {
+  50% { box-shadow: 0 0 0 .23rem #f08b95; }
+}
