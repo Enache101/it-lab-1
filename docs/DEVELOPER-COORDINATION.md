@@ -298,7 +298,7 @@ Use this section and the newer release notes as the starting point for each chan
 | Item | Current state and acceptance criteria |
 | --- | --- |
 | Contact me → WhatsApp | **Blocked on private intake.** Student provides name and reason through a private request, Florin approves before any WhatsApp contact, and his personal number stays private. Existing notifications backend does not provide a live WhatsApp connection. Verify submission, owner receipt, and approval before publishing the button. Automated assignment notifications are a separate pending integration. |
-| Creator credit | Pages has the exact wording. Add to canonical footer and verify both orientations. |
+| Creator credit | Exact wording is live on Pages and canonical v22. Served footer verified. Physical layout check pending. |
 | Update button | Canonical v20+ has green “Your app is up to date ✓” and pulsing red “Please update the app”. Verify an actual old-to-new transition on a physical Home Screen install. |
 | Learning Map and burger menu | v21 compacts the map on touch phones and small screens. Leave restructuring paused pending Florin's review. Proposed branches: Learn, Practise, Find resources. Keep current menu destinations until the navigation redesign is approved and checked. |
 | ParkRide lessons | Canonical map, Scope practice, searchable lessons and cast are live. Verify full screen, dialogue, visible exit, zoom, and portrait → landscape → portrait state on iPhone and Android. Full narrated film and complete illustrated dialogue flashcard deck still need bringing across from Pages. |
@@ -306,3 +306,5 @@ Use this section and the newer release notes as the starting point for each chan
 | Mobile layout | Review banner rotation and swipe, compact header and menu, bottom navigation, and layout on small phones, tablets and projectors. Check both orientations before publishing. |
 | Assistant and voices | Responsive assistant, removal of white message icon, and British/American voices need parity checks. Wider Groq answers, per-student allocation and remaining-usage meter are pending separate implementation. |
 | Cutover | Verify devices and rehearse legacy progress backup before changing what students use. |
+
+Canonical v22 footer credit deployment: `appgdep_6b1316481f5c819191d5a64efdb2a643`.
