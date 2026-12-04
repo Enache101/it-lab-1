@@ -101,3 +101,6 @@ Read handover and 23-group register. Acknowledge green public Site only, red pri
 
 - MAP-02 source opened and verified: existing green public Sites project `appgprj_6b1170108a848191800d742e7ad022f7`, version 6, source `b7c8d370aafb013ec89920548ac5fdeee85bd19b`. Working in the public Site checkout; planned files are the ParkRide route, student menu and service-worker shell in `dist/index.html`, `dist/assets/` and `dist/sw.js`.
 - Canonical releases and signed-out checks use `https://itlab.florinenache.com/`. Red dashboard and domain/access settings are out of scope. SEARCH-01 follows ParkRide; UPDATE-01, SHARE-02 and CONTACT-01 remain in the register.
+
+- ParkRide first release deployed as Sites v7, source `08d2394ac59a96735f3ef5cddcf846ea53d2d68f`, deployment `appgdep_6b126ef7116481918288a41e8275cdbd`. Tested at the canonical custom address in Chrome without signing in: root route, keyboard expansion of People and team formation, and cross-link to Monitoring and exceptions. Physical devices, optional landscape graph and graph-first homepage remain open.
+- SEARCH-01 claimed next on public Sites v7; planned files `dist/index.html`, `dist/assets/parkride.js`, `dist/assets/smart-search.js` and `dist/sw.js`. Index only public learning content and route results to their source.
