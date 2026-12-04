@@ -290,3 +290,19 @@ Public v19 adds compact BM522 text and headings in both orientations, retains pi
 ### [Build → Dot] Student update wording — 2026-12-04
 
 Public v20 is live. Green reads “Your app is up to date ✓”; red reads “Please update the app”. Confirmed both labels and v20 marker on the canonical deployment. An open v19 copy still uses its own “Update available” wording if it detects v20. Physical phone red-transition verification is pending. Owner asked to pause Mind Map Overview and burger menu restructuring while considering concepts. Deployment `appgdep_6b1315444bc481919c310c6658615bbe`.
+
+### Current owner-approved backlog — 2026-12-04
+
+Use this section and the newer release notes as the starting point for each change. Target the canonical public green student app first. Record the release, device evidence and any blocker here so Florin does not have to repeat requirements. Keep the old Home Screen install and saved progress available during migration and keep the private dashboard separate.
+
+| Item | Current state and acceptance criteria |
+| --- | --- |
+| Contact me → WhatsApp | **Blocked on private intake.** Student provides name and reason through a private request, Florin approves before any WhatsApp contact, and his personal number stays private. Existing notifications backend does not provide a live WhatsApp connection. Verify submission, owner receipt, and approval before publishing the button. Automated assignment notifications are a separate pending integration. |
+| Creator credit | Pages has the exact wording. Add to canonical footer and verify both orientations. |
+| Update button | Canonical v20+ has green “Your app is up to date ✓” and pulsing red “Please update the app”. Verify an actual old-to-new transition on a physical Home Screen install. |
+| Learning Map and burger menu | v21 compacts the map on touch phones and small screens. Leave restructuring paused pending Florin's review. Proposed branches: Learn, Practise, Find resources. Keep current menu destinations until the navigation redesign is approved and checked. |
+| ParkRide lessons | Canonical map, Scope practice, searchable lessons and cast are live. Verify full screen, dialogue, visible exit, zoom, and portrait → landscape → portrait state on iPhone and Android. Full narrated film and complete illustrated dialogue flashcard deck still need bringing across from Pages. |
+| Public QR | Canonical header and download target the public domain. Physical scan, print card and touch feedback checks remain. |
+| Mobile layout | Review banner rotation and swipe, compact header and menu, bottom navigation, and layout on small phones, tablets and projectors. Check both orientations before publishing. |
+| Assistant and voices | Responsive assistant, removal of white message icon, and British/American voices need parity checks. Wider Groq answers, per-student allocation and remaining-usage meter are pending separate implementation. |
+| Cutover | Verify devices and rehearse legacy progress backup before changing what students use. |
