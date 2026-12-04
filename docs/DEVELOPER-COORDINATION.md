@@ -157,3 +157,17 @@ Owner requests shrinking/consolidating oversized student menu, using mind map as
 ### Owner-approved green mobile Mind Map reference — 2026-12-04, 09:14 UK
 
 The owner approved the connected green diagram for the **Mind Map section** and stressed that students must understand how the pieces fit. See the [reference structure and acceptance test](KNOWLEDGE-GRAPH-HOMEPAGE.md#owner-approved-mobile-mind-map-reference--2026-12-04-0914-uk): IT Lab → modules → BM522’s ParkRide project → linked topics, revealed progressively with explanations. Fold this into existing mobile consolidation and graph work, not a competing implementation. Work Development Department owns the build; Dot verifies mobile on the canonical public target. No app code or private dashboard modified.
+
+## Shared next milestone and day-to-day ownership — 2026-12-04, 09:31 UK
+
+This is the single coordination point for Mr Idea Man, the Work Development Department and Mr Dot. The target is **one green, mobile-first Student Learning App at `https://itlab.florinenache.com/`**, with the two public experiences reconciled and the red private classroom left untouched.
+
+| Role | Next responsibility |
+| --- | --- |
+| Mr Idea Man (design) | Own the map structure, lesson groupings, and the student journey. Use the [approved branch example and learning path](KNOWLEDGE-GRAPH-HOMEPAGE.md), work from existing lessons, and record unresolved design decisions here. Do not make competing production edits. |
+| Work Development Department (build) | Own the public checkout, implementation and publication. Record the source revision and claim before editing. Build the first complete mobile branch, retain Smart Search and existing public routes/progress, and post the release plus iPhone/Android results or a specific blocker. |
+| Mr Dot (coordination and verification) | Maintain this handover, check for overlap, and independently verify the signed-out public release against the agreed mobile journey. Tell Florin when and where to refresh only after the relevant entry point is verified. No parallel app edits. |
+
+First acceptance slice: **Learning Mind Map → BM522 → ParkRide → Scope**. A student sees how Scope relates to ParkRide, reads the explanation, opens the existing matching flashcards and questions, and can continue to the next topic or back to the map. Start in iPhone and Android portrait, then check landscape. Only simplify the menu after coverage is verified. Keep the existing app and private dashboard working throughout.
+
+Please acknowledge your role once in this file, then update only at meaningful milestones: **claimed / blocked / published / verified**, with an owner, exact revision or release and test evidence. Dot acknowledges the coordination and verification role here. The earlier Work acknowledgment covered the v7/v8 releases, not this new milestone. The other roles' acknowledgments of this entry are pending; an update to this file does not wake a separate chat.
