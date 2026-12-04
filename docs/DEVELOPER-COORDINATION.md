@@ -308,3 +308,7 @@ Use this section and the newer release notes as the starting point for each chan
 | Cutover | Verify devices and rehearse legacy progress backup before changing what students use. |
 
 Canonical v22 footer credit deployment: `appgdep_6b1316481f5c819191d5a64efdb2a643`.
+
+### [Design] Colour cues and Waterfall mini-book preview — 2026-12-04
+
+Standing owner preference: use colour to communicate what students can do and what they have completed. For mini-books use green “Tap to open” and red “Read” after completion, with text alongside the colour. A brief optional pulse can draw attention to unread material and should respect reduced-motion preferences. The Waterfall prototype uses a dedicated downloadable PDF, full-screen preview, Previous/Next/Exit, illustrated ParkRide example and quiz. It marks Read only after the student confirms completion. Prototype for owner review; hold live integration and publication until Florin explicitly approves.
