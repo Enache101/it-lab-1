@@ -241,3 +241,18 @@ Work Development owns the canonical Sites build from v10. Keep the established g
 ### [Build] Realistic ParkRide artwork — 2026-12-04
 
 Public Sites v13 is live at https://itlab.florinenache.com/ (source `55a0eb825106ec3d4c99b8c528db9aacf97f7cfb`, deployment `appgdep_6b12ee371a088191ae6862ca2be3c22b`). The Overview uses the same realistic business-case scene already used in the private dashboard. Every top-level ParkRide Mind Map topic and the sixth-station example now show a relevant original film still with a caption. Existing illustrated methodology, Scope Management and cast lessons are retained. Syntax and diff checks passed; public homepage and asset verification performed. Physical phone review remains pending. No legacy Pages or private dashboard changes.
+
+### [Build] Public mobile requirements and update alert — 2026-12-04
+
+Florin clarified that mobile feature requests target the green public student app. Use the canonical public Site for consolidation. Keep the existing Pages install working during migration and keep the classroom separate.
+
+| Mobile requirement | Verified status or next step |
+| --- | --- |
+| BM522 Learning Map and ParkRide Scope | Canonical public Site has both maps, Scope, Smart Search and realistic examples. Pages menu now has a BM522 Learning Map shortcut to the canonical map. |
+| Games and bottom section navigation | Games is near the top of the Pages menu. Pages has Back to main menu and next-section navigation at the bottom of learning sections. Audit equivalent bottom controls section by section on the canonical Site. |
+| Update control | Pages now detects releases on opening/returning, shows a red Update available state, pulses briefly unless reduced motion is enabled, and reloads after a tap. Green means current, orange means check failed or offline. Test old-to-new on actual iPhone and Android. Bring visible update-control parity to the canonical Site. |
+| Visual learning | Canonical has realistic ParkRide scenes, cast, scope and methodology guides. Pages has the narrated film and illustrated dialogue flashcards. Bring those to canonical and keep the established characters. |
+| Mobile interface | Review menu reachability and portrait/landscape, small header and QR download, banner swipe and rotation, assistant size and voice controls. Verify usage limits separately from layout before claiming assistant parity. |
+| Cutover | Preserve both public addresses and saved browser progress until device checks and the backup plan are verified. |
+
+Pages update and cache release: `bcd3cf4f0124b60558b24d012332277e90dad875`. Verified live HTML and cache release. Simulated equal/new release responses verified current → ready without reload → reload on tap. Physical phone behaviour remains pending. No private deployment change.
