@@ -269,8 +269,31 @@ html:not([data-theme=dark]) nav button[aria-selected=true]{background:#164b36;co
 .parkride-illustration{margin:.75rem 0 1rem}
 .parkride-illustration .parkride-scene-photo{max-width:23rem}
 .parkride-illustration figcaption{margin-block-start:.35rem}
+</style><style>
+.site-footer .creator-credit{font-size:1.12rem;font-weight:750;margin-block:.55rem}
+.site-footer .browser-cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;box-sizing:border-box;padding:.5rem .85rem;border:2px solid #84d9ac;border-radius:.7rem;background:#124735;color:#fff;font-size:1.08rem;font-weight:800;line-height:1.25;text-decoration:underline;text-underline-offset:.16em}
+.site-footer .browser-cta:focus-visible{outline:3px solid #2177d1;outline-offset:3px}
+.site-footer .browser-cta:hover{background:#0b3527}
+
+#mobileSection,#readingMenu,.app-header .jump,.app-header .jump nav,.app-header .jump nav a{
+ background:linear-gradient(155deg,#ffffff33,#ffffff08 48%,#002b2580),#174e42;
+ color:#fff;border:1px solid #a8d9c68c;border-radius:.75rem;
+ box-shadow:inset 0 1px 0 #ffffff70,0 3px 12px #002b2538;
+}
+@supports (backdrop-filter:blur(12px)){#mobileSection,#readingMenu,.app-header .jump,.app-header .jump nav{backdrop-filter:blur(12px) saturate(145%)}}
+#mobileSection option{background:#174e42;color:#fff}
+
+.itlab-header{padding-block:.4rem;gap:.4rem;align-items:center}
+.itlab-header .header-qr{gap:0}
+.itlab-header .header-qr img{width:clamp(76px,17vw,96px)}
+.itlab-header .header-qr a{font-size:.8rem;padding-inline:.35rem}
+.itlab-header .student-brand{gap:.4rem}
+.itlab-header .student-brand img{inline-size:clamp(30px,7vw,42px)}
+.itlab-header .student-brand h1{font-size:clamp(1.15rem,4vw,1.6rem);margin:0}
+.itlab-header .student-brand small{font-size:.8rem;line-height:1.2}
+.itlab-header .student-update{margin-block-start:.2rem;padding:.25rem .5rem;font-size:.8rem;line-height:1.2;min-height:44px}
 </style>
-<header class="itlab-header"><div class="student-brand"><img src="./assets/student-logo.png" width="54" height="54" alt=""><div><h1>IT Lab 1</h1><small>Student Learning App</small><div><button class="student-update" id="studentUpdate" type="button" data-release="38">Check for update</button></div></div></div>
+<header class="itlab-header"><div class="student-brand"><img src="./assets/student-logo.png" width="54" height="54" alt=""><div><h1>IT Lab 1</h1><small>Student Learning App</small><div><button class="student-update" id="studentUpdate" type="button" data-release="39">Check for update</button></div></div></div>
 <div class="header-qr"><img src="./assets/student-qr-v10.png" width="656" height="656" alt="Scan to open the IT Lab Student Learning App">
 <a href="./assets/IT-Lab-Student-QR-v10.png" download="IT-Lab-Student-QR.png">Download QR</a></div></header>
 <nav role="tablist"><button data-tab="bm522Map">🧠 Learning Map</button><button data-tab="parkRideMap">🚲 ParkRide Mind Map</button><button data-tab="smartSearch">🔎 Smart Search</button><button data-tab="overview" aria-selected="true"><span class="button-icon" aria-hidden="true">🏠</span><span>Overview</span></button><button data-tab="blueprint"><span class="button-icon" aria-hidden="true">🗺️</span><span>Assignment blueprint</span></button><button data-tab="review"><span class="button-icon" aria-hidden="true">🔍</span><span>Digital reviewer</span></button><button data-tab="quiz"><span class="button-icon" aria-hidden="true">🧠</span><span>Practice quiz</span></button><button data-tab="games">Learning games</button><button data-tab="flashcards">Visual flashcards</button><button data-tab="readingLibrary">Reading library</button></nav><label class="mobile-navigation" for="mobileSection">☰ Dashboard menu<select id="mobileSection" aria-label="Dashboard menu"><option value="bm522Map">🧠 Learning Map</option><option value="parkRideMap">🚲 ParkRide Mind Map</option><option value="smartSearch">🔎 Smart Search</option><option value="offlineApp">📱 App & offline</option><option value="blueprint">🗺️Assignment blueprint</option><option value="review">🔍Digital reviewer</option><option value="games">🎮 Games</option><option value="help">❓ Help</option><option value="overview" selected>🏠Overview</option><option value="quiz">🧠Practice quiz</option><option value="readingLibrary">📚 Reading library</option><option value="settings">⚙️ Settings</option><option value="flashcards">🃏 Visual flashcards</option></select><div class="section-actions"><button id="sectionBack" aria-label="Back to previous section" hidden>✕ Back</button> <button id="sectionHome" aria-label="Go to welcome page" hidden>🏠 Home</button></div></label><details class="reading-tools" data-reader-ui><summary>🔊 Reading tools</summary><div class="actions"><button type="button" id="readingPage">🔊 Read this page</button><button type="button" id="readingMenu">☰ Read menu</button><button type="button" id="readingSelection">🔎 Read selected text</button><button type="button" id="readingPause" disabled>⏸️ Pause</button><button type="button" id="readingResume" disabled>▶️ Resume</button><button type="button" id="readingStop" disabled>⏹️ Stop</button><button type="button" data-jump="settings">⚙️ Voice & text settings</button></div><p id="readingStatus" role="status">Choose what you would like to hear.</p></details><div class="connection-strip"><span id="connectionStatus" role="status" hidden></span></div><main><noscript><div class="card">This dashboard needs JavaScript. Open the live website in Safari or Chrome instead of an attachment preview.</div></noscript>
@@ -706,30 +729,7 @@ html:not([data-theme=dark]) nav button[aria-selected=true]{background:#164b36;co
 const $=id=>document.getElementById(id);function show(id){if(id==='groups')id='fixedGroups';document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!==id);document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===id)));if(id==='blueprint'&&!$('mapframe').srcdoc)loadBlueprint();}
 document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>show(b.dataset.tab));document.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>show(b.dataset.jump));const samples={theory:'AMBER · Apply the theory to the case\n\nWhat needs attention\nThe paragraph defines a theory but does not explain its effect in the case.\n\nHow to improve it\nExplain which decision the theory helps interpret, who is affected and what changes in performance. Support that link with relevant evidence.\n\nExample\nA risk-averse owner may prefer a certain sale payment to uncertain future returns. Evaluate that gain in certainty alongside the control and future earnings given up.',ref:'RED · Missing reference details\n\nExample entry\nSmith 2024 marketing\n\nHow to improve it\nFind the original publication and record the full author, year, title and publication details. Choose the correct source type in Reference help. Keep unknown fields unfilled until verified.\n\nPattern for a book\nSurname, A. (Year) Title. Edition where relevant. Publisher details required by your university guide.',recommend:'AMBER · Explain why this option follows\n\nWhat needs attention\nThe proposed action is not linked to the preceding evidence.\n\nHow to improve it\nIdentify the finding it addresses, compare a realistic alternative and explain how success will be measured.\n\nExample\nIf affordability is limiting demand, test a lower-cost format in selected locations and compare additional sales and profit before expanding.'};$('demo').onclick=()=>$('feedback').textContent=samples[$('issue').value];
 const blueprintGuides={report:['Report blueprint','Follow the report brief: cover page, executive summary where required, contents, introduction, evidence-based analysis, conclusions, justified recommendations and references.'],essay:['Essay blueprint','Answer the essay question through a clear argument, critical paragraphs, evidence and a conclusion. Use report-style sections only if the brief asks for them.'],portfolio:['Business portfolio blueprint','Organise the required evidence, project outputs and reflection by the portfolio criteria. Explain your contribution and link evidence to learning outcomes. Do not invent client feedback.'],presentation:['Presentation blueprint','Plan slides, speaker roles, timing, visual evidence, citations, references and questions. Check the presentation rubric and group requirements.']};
-function loadBlueprint(){const kind=$('blueprintKind').value,guide=blueprintGuides[kind];$('blueprintHeading').textContent=guide[0];$('blueprintGuide').textContent=guide[1];let source=JSON.parse($('blueprintData').textContent);source=source.replaceAll('florin-assignment-blueprint-v1','florin-assignment-blueprint-'+kind+'-v1');source=source.replace('<style>
-.site-footer .creator-credit{font-size:1.12rem;font-weight:750;margin-block:.55rem}
-.site-footer .browser-cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;box-sizing:border-box;padding:.5rem .85rem;border:2px solid #84d9ac;border-radius:.7rem;background:#124735;color:#fff;font-size:1.08rem;font-weight:800;line-height:1.25;text-decoration:underline;text-underline-offset:.16em}
-.site-footer .browser-cta:focus-visible{outline:3px solid #2177d1;outline-offset:3px}
-.site-footer .browser-cta:hover{background:#0b3527}
-
-#mobileSection,#readingMenu,.app-header .jump,.app-header .jump nav,.app-header .jump nav a{
- background:linear-gradient(155deg,#ffffff33,#ffffff08 48%,#002b2580),#174e42;
- color:#fff;border:1px solid #a8d9c68c;border-radius:.75rem;
- box-shadow:inset 0 1px 0 #ffffff70,0 3px 12px #002b2538;
-}
-@supports (backdrop-filter:blur(12px)){#mobileSection,#readingMenu,.app-header .jump,.app-header .jump nav{backdrop-filter:blur(12px) saturate(145%)}}
-#mobileSection option{background:#174e42;color:#fff}
-
-.itlab-header{padding-block:.4rem;gap:.4rem;align-items:center}
-.itlab-header .header-qr{gap:0}
-.itlab-header .header-qr img{width:clamp(76px,17vw,96px)}
-.itlab-header .header-qr a{font-size:.8rem;padding-inline:.35rem}
-.itlab-header .student-brand{gap:.4rem}
-.itlab-header .student-brand img{inline-size:clamp(30px,7vw,42px)}
-.itlab-header .student-brand h1{font-size:clamp(1.15rem,4vw,1.6rem);margin:0}
-.itlab-header .student-brand small{font-size:.8rem;line-height:1.2}
-.itlab-header .student-update{margin-block-start:.2rem;padding:.25rem .5rem;font-size:.8rem;line-height:1.2;min-height:44px}
-</style><body>','<body><p style="padding:12px;background:#fff;color:#333">'+guide[0]+': '+guide[1]+'</p>');$('mapframe').title=guide[0];$('mapframe').srcdoc=source;}
+function loadBlueprint(){const kind=$('blueprintKind').value,guide=blueprintGuides[kind];$('blueprintHeading').textContent=guide[0];$('blueprintGuide').textContent=guide[1];let source=JSON.parse($('blueprintData').textContent);source=source.replaceAll('florin-assignment-blueprint-v1','florin-assignment-blueprint-'+kind+'-v1');source=source.replace('<body>','<body><p style="padding:12px;background:#fff;color:#333">'+guide[0]+': '+guide[1]+'</p>');$('mapframe').title=guide[0];$('mapframe').srcdoc=source;}
 $('blueprintKind').onchange=loadBlueprint;
 const quizAnswers=[['quiz1','b','Use the current brief, marking rubric and teacher guidance.'],['quiz2','a','Apply the theory to a case decision and explain its effects, supported by evidence.'],['quiz3','b','Link a specific recommendation to findings and explain how success will be measured.'],['quiz4','a','Formatting cannot establish that a source exists. Check the original publication.']];
 $('quizForm').onsubmit=e=>{e.preventDefault();const form=new FormData($('quizForm'));const answered=quizAnswers.filter(([name])=>form.get(name));if(answered.length!==quizAnswers.length)return;const correct=quizAnswers.filter(([name,answer])=>form.get(name)===answer).length;const area=$('quizResult');area.replaceChildren();area.className='quiz-result '+(correct===4?'status-green':correct>=2?'status-amber':'status-red');const title=document.createElement('strong');title.textContent=correct+' of 4 practice answers correct. This is not an assignment grade.';area.append(title);const list=document.createElement('ol');quizAnswers.forEach(([name,answer,explanation])=>{const li=document.createElement('li');li.textContent=(form.get(name)===answer?'Correct. ':'Review. ')+explanation;list.append(li);});area.append(list);};
