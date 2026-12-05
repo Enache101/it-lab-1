@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "IT lab 1",
+  "short_name": "IT lab 1",
+  "description": "IT Lab 1 Student Learning App",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#073e3d",
+  "lang": "en-GB",
+  "icons": [
+    {
+      "src": "./icons/itlab-green-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/itlab-green-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
