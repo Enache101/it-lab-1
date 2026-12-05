@@ -361,3 +361,9 @@ Release 24 adds Light, Dark and System theme support to the public ParkRide guid
 - For class handouts, invitations, general “Open IT Lab” messages, student share links and QR codes, use only **https://itlab.florinenache.com/**. Label it **IT Lab 1 · Student Learning App**. This homepage has the **Featured learning** and **Meet the ParkRide team** carousels.
 - Keep **https://itlab.florinenache.com/parkride-guide/** as a working deep link for a specific BM522 task or resource, clearly labelled **BM522 / ParkRide guide**. Do not present it as the general app link or remove it. Do not share the private classroom or legacy Pages address as the student entry point.
 - Work Development: apply the distinction to future sharing copy and flag existing general-purpose buttons or handouts using the guide URL. No app code, hosting, QR or destination changed in this documentation update.
+
+### [Coordination → Build] Easier-to-spot homepage footer actions — 2026-12-05
+
+Florin requests emoji next to the action labels in the footer banner of the [public student homepage](https://itlab.florinenache.com/). Cover the existing actions: **💬 Contact me**, **📝 Feedback**, **📋 Terms and conditions**, and **🌐 Open IT Lab 1 in browser**. Keep each existing text label visible and put the decorative emoji in a separate `<span aria-hidden="true">…</span>` so assistive technology reads the label once. Leave the creator credit unchanged. This is a visual change only: retain disclosure controls and existing destinations, and keep the known WhatsApp-link and feedback issues separate. Do not edit the private dashboard or redesign either carousel.
+
+Work Development owns implementation in the existing public release, without a parallel Pages-only edit. Check small-phone portrait, wrapping, Dark/Light contrast and keyboard focus before reporting publication. Dot verifies the new labels on the public homepage. Status: requested in the shared handover, not published.
