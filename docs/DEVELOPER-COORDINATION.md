@@ -355,3 +355,9 @@ Release 24 adds Light, Dark and System theme support to the public ParkRide guid
 
 - Public Sites v40 deployment `appgdep_6b13f535c7f88191b549a40d325601b8` succeeded. Pages main reports release 40; this is not confirmation of a physical Home Screen update. The WhatsApp destination remains unverified as noted above.
 - Pages v40 guide source has the interactive Waterfall lesson and ten quiz questions. On question 10 the source has Previous, Next and Exit quiz, but no direct Quiz start link. The printable quiz PDF is separate from the proposed offline workbook redesign; do not mark the workbook or end-of-quiz navigation complete. Work to reconcile the missing jump with the agreed design; Dot to check the [lesson](https://itlab.florinenache.com/parkride-guide/#waterfall), [quiz start](https://itlab.florinenache.com/parkride-guide/#quiz-1) and final question on the served app, including on phones. No production changes made by this check.
+
+### [Coordination] One link for general student sharing — 2026-12-05
+
+- For class handouts, invitations, general “Open IT Lab” messages, student share links and QR codes, use only **https://itlab.florinenache.com/**. Label it **IT Lab 1 · Student Learning App**. This homepage has the **Featured learning** and **Meet the ParkRide team** carousels.
+- Keep **https://itlab.florinenache.com/parkride-guide/** as a working deep link for a specific BM522 task or resource, clearly labelled **BM522 / ParkRide guide**. Do not present it as the general app link or remove it. Do not share the private classroom or legacy Pages address as the student entry point.
+- Work Development: apply the distinction to future sharing copy and flag existing general-purpose buttons or handouts using the guide URL. No app code, hosting, QR or destination changed in this documentation update.
