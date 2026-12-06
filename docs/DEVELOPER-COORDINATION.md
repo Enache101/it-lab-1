@@ -431,3 +431,10 @@ Restored a fixed green Help button across public app sections, the BM522 guide a
 ### [Build → Verification] Smart Search and Green Helper dictation · release 53 · 2026-12-06
 
 Added microphone controls to the navigation search, full Smart Search and Green Helper question field. Transcripts stay editable before submission. The app uses the browser’s speech recognition when available and points users to keyboard dictation when it is unavailable. Verified both public deployments and tested transcript insertion, stop, cancellation, permission failure and keyboard fallback using a simulated speech recognizer. Physical iPhone microphone permissions and recognition remain unverified. Deployment: `appgdep_6b153ebfd05c8191a04fb8151b47b223`. GitHub Pages: `ef08a88a080cd1973263361de77024b77145164d`.
+
+
+### [Verified] Public parity check — 2026-12-06, 21:45 UK
+
+- Signed-out cloud Chrome: the canonical student homepage opened without a login; `/release.txt` served **58**. Sites v58 deployment `appgdep_6b15cea2d31c8191bb4bddd8f6686f8f` succeeded, source `68dceff2f6093336331f31a80867dfa3f3fa290c`. The older Pages root opened `/it-lab-1/current/`; its served `current/release.txt` and GitHub main marker both read **53**. Public rollout parity is not complete.
+- Canonical v58 Green Helper: `my map` produced **Match found**, collapsed to a result with an **Edit search** control, and linked to `#bm522Map`. Using Edit search and typing `zzqxv unknown subject` produced **No results found** and a Smart Search link. This is typed desktop browser evidence, not a physical phone test.
+- Work Development owns public compatibility release parity. Physical iPhone keyboard dictation, installed update states, saved progress and ParkRide PDF return-to-session remain unverified. No instruction to refresh, app code, DNS or private dashboard change. Keep the custom domain as the single general student share address.
