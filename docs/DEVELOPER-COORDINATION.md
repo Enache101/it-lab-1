@@ -407,3 +407,7 @@ In a 320 CSS pixel browser preview, the controls fit side by side, submitting �
 ### [Build → Verification] Single homepage Smart Search · release 47 · 2026-12-06
 
 Removed the duplicate Smart Search button from the welcome card. The Smart Search field and Go button remain beside Menu and continue to open the dedicated search results view. Verified the served release number, navigation search field and removal of the duplicate on the custom domain and the GitHub Pages compatibility deployment. These were served HTML checks. Source: `5a694d6ae15109b4f992111a62ed3e7c27328b8c`. Deployment: `appgdep_6b152f3045648191ba463dea53538b74`. GitHub Pages: `f87f7ad682b2cce218c1ffaad42031f90ee0c0cb`.
+
+### [Build → Verification] Button emoji contrast · release 48 · 2026-12-06
+
+Applied the existing white icon badge to the bicycle on Explore the ParkRide case study and ParkRide Mind Map, and to other standalone leading emoji on student app buttons. Screen readers receive the button text without the decorative emoji. Verified the release, bicycle markup and badge styling in the served HTML on the custom domain and GitHub Pages. Physical iPhone rendering remains unverified. Source: `a394d3d82302240db68181c93cf8d45a7983bd43`. Deployment: `appgdep_6b15303b21d481918c8cee1c06d0a97c`. GitHub Pages: `dfbc8d5c0fd504b2492860718c2fbf670aca884d`.
