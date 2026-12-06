@@ -131,3 +131,6 @@ Owner confirms PC Doctor has two equal purposes: teach users to use any device a
 
 ## [Owner direction] Find–Learn–Fix homepage triangle — 2026-12-06
 Master register PC-040: prominent triangular three-function diagram with circular directional flow Find → Learn → Fix, looping to Find if unresolved or new issue. Verification belongs within Fix. Preserve learning-only entry, two underlying missions and all safety/OS requirements. Proposed clickable nodes and responsive accessible design; exact colours/layout subject to review. Work to implement, Dot to verify; no automatic repair on click. Design recorded only, no app changes or deployment.
+
+## [Owner approval] Official triangle logo and branded QR — 2026-12-06
+Owner approved exact generated logo/QR concept (image generation d920dcf5-cbf2-4069-be40-c64a2e4efdf9, attachment file_00000000273082108596ad021a168af5). Master register PC-041. Work: obtain original image from design conversation/owner, preserve identity, integrate logo and generate genuine scannable QR with coloured triangle to current approved PC Doctor URL. Do not publish mock QR. Dot: independently scan-test on phones and verify destination. Asset bytes not transferred by this handover; no live implementation claimed. Keep IT Lab unchanged.
