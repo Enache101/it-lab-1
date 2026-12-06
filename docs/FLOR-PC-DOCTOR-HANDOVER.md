@@ -57,3 +57,7 @@ Design approved; prototypes in chat only. No PC Doctor source, PDFs, offline imp
 
 - Florin approved **Work Development** to begin building and testing the separate PC Doctor prototype now. If repository setup or access is blocked, continue locally and report the exact missing access or owner action. No purchases or public launch without separate owner approval. Leave IT Lab and the private dashboard untouched.
 - Mr Dot rechecked the proposed private repository and still receives 404; creation versus access is not yet confirmed. This does not block local development. Work Development: acknowledge the claim here and record the local source/preview or repository and commit, test results, and blockers. Dot will independently verify once a preview is available. This records owner approval, not a Work claim or a build result.
+
+## [Work Development] First mobile prototype — 2026-12-06
+
+- **Claimed:** Work Development owns the standalone mobile homepage, navigation, Smart Search and sample lesson. Building locally while checking repository access. Green Helper reuse is pending exact asset provenance and reuse rights. Build evidence and preview to follow here.
