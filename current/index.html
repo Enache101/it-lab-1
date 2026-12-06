@@ -298,11 +298,27 @@ html:not([data-theme=dark]) nav button[aria-selected=true]{background:#164b36;co
 .itlab-header .student-brand h1{font-size:clamp(1.15rem,4vw,1.6rem);margin:0}
 .itlab-header .student-brand small{font-size:.8rem;line-height:1.2}
 .itlab-header .student-update{margin-block-start:.2rem;padding:.25rem .5rem;font-size:.8rem;line-height:1.2;min-height:44px}
+</style><style>
+.mobile-navigation .navigation-search-row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.5rem;align-items:stretch}
+.mobile-navigation .compact-menu{position:relative;display:grid;place-items:center;white-space:nowrap;padding-inline:.65rem;min-height:44px;border-radius:.75rem;border:1px solid #a8d9c6;background:linear-gradient(155deg,#27695a,#124735);color:#fff;font-size:.9rem;box-shadow:inset 0 1px 0 #ffffff54}
+.mobile-navigation .compact-menu select{position:absolute;inset:0;width:100%;height:100%;min-height:44px;margin:0;opacity:0;cursor:pointer}
+.mobile-navigation .compact-menu:focus-within,.quick-search:focus-within{outline:2px solid #268573;outline-offset:2px}
+.quick-search{display:flex;gap:.25rem;min-width:0;align-items:stretch;padding:2px;border:1px solid var(--border);border-radius:.75rem;background:var(--surface);margin:0}
+.quick-search input{min-width:0;width:100%;padding:.25rem .35rem .25rem .55rem;margin:0;border:0;border-radius:.5rem;background:var(--surface);color:var(--text);font-size:1rem}
+.quick-search input::placeholder{color:var(--muted);opacity:1}
+.quick-search button{flex:0 0 auto;min-width:44px;min-height:44px;margin:0;padding:.25rem .45rem;border:0;border-radius:.55rem;background:#124735;color:#fff;font-size:.875rem}
 </style>
-<header class="itlab-header"><div class="student-brand"><img src="./assets/student-logo.png" width="54" height="54" alt=""><div><h1>IT Lab 1</h1><small>Student Learning App</small><div><button class="student-update" id="studentUpdate" type="button" data-release="45">Check for update</button></div></div></div>
+<header class="itlab-header"><div class="student-brand"><img src="./assets/student-logo.png" width="54" height="54" alt=""><div><h1>IT Lab 1</h1><small>Student Learning App</small><div><button class="student-update" id="studentUpdate" type="button" data-release="46">Check for update</button></div></div></div>
 <div class="header-qr"><img src="./assets/student-qr-v10.png" width="656" height="656" alt="Scan to open the IT Lab Student Learning App">
 <a href="./assets/IT-Lab-Student-QR-v10.png" download="IT-Lab-Student-QR.png">Download QR</a></div></header>
-<nav role="tablist"><button data-tab="bm522Map">🧠 BM522 Learning Map</button><button data-tab="parkRideMap">🚲 ParkRide Mind Map</button><button data-tab="smartSearch">🔎 Smart Search</button><button data-tab="overview" aria-selected="true"><span class="button-icon" aria-hidden="true">🏠</span><span>Overview</span></button><button data-tab="blueprint"><span class="button-icon" aria-hidden="true">🗺️</span><span>Assignment blueprint</span></button><button data-tab="review"><span class="button-icon" aria-hidden="true">🔍</span><span>Digital reviewer</span></button><button data-tab="quiz"><span class="button-icon" aria-hidden="true">🧠</span><span>Practice quiz</span></button><button data-tab="games">Learning games</button><button data-tab="flashcards">Visual flashcards</button><button data-tab="readingLibrary">Reading library</button></nav><label class="mobile-navigation" for="mobileSection">☰ Dashboard menu<select id="mobileSection" aria-label="Dashboard menu"><option value="overview" selected>🏠Overview</option><option value="bm522Map">🧠 BM522 Learning Map</option><option value="parkRideMap">🚲 ParkRide Mind Map</option><option value="smartSearch">🔎 Smart Search</option><option value="readingLibrary">📚 Reading library</option><option value="flashcards">🃏 Visual flashcards</option><option value="quiz">🧠Practice quiz</option><option value="games">🎮 Games</option><option value="blueprint">🗺️Assignment blueprint</option><option value="review">🔍Digital reviewer</option><option value="help">❓ Help</option><option value="settings">⚙️ Settings</option><option value="offlineApp">📱 App & offline</option></select><div class="section-actions"><button id="sectionBack" aria-label="Back to previous section" hidden>✕ Back</button> <button id="sectionHome" aria-label="Go to welcome page" hidden>🏠 Home</button></div></label><details class="reading-tools" data-reader-ui><summary>🔊 Reading tools</summary><div class="actions"><button type="button" id="readingPage">🔊 Read this page</button><button type="button" id="readingMenu">☰ Read menu</button><button type="button" id="readingSelection">🔎 Read selected text</button><button type="button" id="readingPause" disabled>⏸️ Pause</button><button type="button" id="readingResume" disabled>▶️ Resume</button><button type="button" id="readingStop" disabled>⏹️ Stop</button><button type="button" data-jump="settings">⚙️ Voice & text settings</button></div><p id="readingStatus" role="status">Choose what you would like to hear.</p></details><div class="connection-strip"><span id="connectionStatus" role="status" hidden></span></div><main><noscript><div class="card">This dashboard needs JavaScript. Open the live website in Safari or Chrome instead of an attachment preview.</div></noscript>
+<nav role="tablist"><button data-tab="bm522Map">🧠 BM522 Learning Map</button><button data-tab="parkRideMap">🚲 ParkRide Mind Map</button><button data-tab="smartSearch">🔎 Smart Search</button><button data-tab="overview" aria-selected="true"><span class="button-icon" aria-hidden="true">🏠</span><span>Overview</span></button><button data-tab="blueprint"><span class="button-icon" aria-hidden="true">🗺️</span><span>Assignment blueprint</span></button><button data-tab="review"><span class="button-icon" aria-hidden="true">🔍</span><span>Digital reviewer</span></button><button data-tab="quiz"><span class="button-icon" aria-hidden="true">🧠</span><span>Practice quiz</span></button><button data-tab="games">Learning games</button><button data-tab="flashcards">Visual flashcards</button><button data-tab="readingLibrary">Reading library</button></nav><div class="mobile-navigation">
+<div class="navigation-search-row">
+<label class="compact-menu" for="mobileSection"><span aria-hidden="true">☰ Menu</span><select id="mobileSection" aria-label="Dashboard menu"><option value="overview" selected>🏠Overview</option><option value="bm522Map">🧠 BM522 Learning Map</option><option value="parkRideMap">🚲 ParkRide Mind Map</option><option value="smartSearch">🔎 Smart Search</option><option value="readingLibrary">📚 Reading library</option><option value="flashcards">🃏 Visual flashcards</option><option value="quiz">🧠Practice quiz</option><option value="games">🎮 Games</option><option value="blueprint">🗺️Assignment blueprint</option><option value="review">🔍Digital reviewer</option><option value="help">❓ Help</option><option value="settings">⚙️ Settings</option><option value="offlineApp">📱 App & offline</option></select></label>
+<form id="quickSearchForm" class="quick-search" role="search" aria-label="Quick Smart Search">
+<input id="quickSearchInput" type="search" aria-label="Smart Search" placeholder="Smart Search" maxlength="160" enterkeyhint="search" required>
+<button type="submit" aria-label="Run Smart Search">Go</button>
+</form></div>
+<div class="section-actions"><button id="sectionBack" aria-label="Back to previous section" hidden>✕ Back</button> <button id="sectionHome" aria-label="Go to welcome page" hidden>🏠 Home</button></div></div><details class="reading-tools" data-reader-ui><summary>🔊 Reading tools</summary><div class="actions"><button type="button" id="readingPage">🔊 Read this page</button><button type="button" id="readingMenu">☰ Read menu</button><button type="button" id="readingSelection">🔎 Read selected text</button><button type="button" id="readingPause" disabled>⏸️ Pause</button><button type="button" id="readingResume" disabled>▶️ Resume</button><button type="button" id="readingStop" disabled>⏹️ Stop</button><button type="button" data-jump="settings">⚙️ Voice & text settings</button></div><p id="readingStatus" role="status">Choose what you would like to hear.</p></details><div class="connection-strip"><span id="connectionStatus" role="status" hidden></span></div><main><noscript><div class="card">This dashboard needs JavaScript. Open the live website in Safari or Chrome instead of an attachment preview.</div></noscript>
 <section id="overview"><div class="card welcome-card welcome-visual"><div class="welcome-copy"><h2>Welcome to IT lab 1</h2><p class="actions"><button type="button" data-jump="bm522Map">🧠 Open BM522 Learning Map</button> <a class="button" href="./parkride-guide/#bm522">Open BM522 and ParkRide guide</a></p><p><button type="button" data-jump="smartSearch">🔎 Smart Search</button></p><p>Read, revise and practise business management.</p><aside class="guide-featured" aria-labelledby="guideFeaturedTitle">
 <h2 id="guideFeaturedTitle">Featured learning</h2>
 <div class="guide-featured-window">
@@ -332,7 +348,7 @@ html:not([data-theme=dark]) nav button[aria-selected=true]{background:#164b36;co
 <div id="bm522LessonBody"></div>
 </div>
 <p class="learning-map-return"><button type="button" data-learning-map-return>Back to Learning Map</button></p></section><section id="smartSearch" hidden>
-<div class="card"><h2>Smart Search</h2>
+<div class="card"><h2 id="smartSearchHeading" tabindex="-1">Smart Search</h2>
 <form id="smartSearchForm" role="search"><label for="smartSearchInput">Search public lessons and practice</label>
 <div class="smart-search-form"><input id="smartSearchInput" type="search" maxlength="160" placeholder="Try types of methodology"><button type="submit">Search</button></div></form>
 <p id="smartSearchStatus" role="status"></p><ol id="smartSearchResults"></ol></div>
@@ -1421,6 +1437,22 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
 })();
 </script>
 <script src="./assets/parkride.js?v=13"></script><script src="./assets/smart-search.js"></script>
+<script>
+document.getElementById('quickSearchForm').addEventListener('submit', event => {
+  event.preventDefault();
+  const quickInput = document.getElementById('quickSearchInput');
+  const query = quickInput.value.trim();
+  if (!query) {
+    quickInput.value = '';
+    quickInput.reportValidity();
+    return;
+  }
+  show('smartSearch');
+  document.getElementById('smartSearchInput').value = query;
+  document.getElementById('smartSearchHeading').focus();
+  document.getElementById('smartSearchForm').requestSubmit();
+});
+</script>
 <script>
 (() => {
   const map = document.getElementById('bm522Map');
