@@ -1,5 +1,5 @@
 /* IT lab 1: offline assets stay on this device. Never cache external services. */
-const CACHE='it-lab1-shell-public-v44';
+const CACHE='it-lab1-shell-public-v45';
 const ROOT=new URL('./',self.location.href).href;
 const GUIDE=new URL('parkride-guide/',ROOT).href;
 const ASSETS=['assets/student-logo.png','assets/parkride-example-art.css','assets/smart-search.js','assets/parkride.js?v=13','manifest.webmanifest?v=33','assets/student-qr-v10.png','assets/IT-Lab-Student-QR-v10.png','icons/itlab-green-192.png','icons/itlab-green-512.png','icons/itlab-green-180.png','assets/parkride-welcome.jpg','parkride-people/parkride-scene-photos.css','parkride-people/learning-photo-6.css','parkride-people/learning-photo-7.css'].map(p=>new URL(p,ROOT).href);
