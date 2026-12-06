@@ -397,3 +397,9 @@ Share https://itlab.florinenache.com/ as the single student-facing link. This ru
 Overview now comes first in the mobile menu, followed by BM522 Learning Map, ParkRide Mind Map and Smart Search. Study resources and practice follow, then assignment tools, Help, Settings and App & offline. The homepage links directly to the existing map and BM522 guide. The map links to About BM522, Learning topics and Methodologies, and the guide provides shortcuts and a route back to the interactive map.
 
 Verified menu order, version and the new homepage and guide links at both public addresses. Checks used the served HTML. Source: `8fed717e61b77df87343046386032041b8c8d9a1`. Deployment: `appgdep_6b152968ca688191937a5ce773b5c6f7`. GitHub Pages: `e7b5ff623d87d35bf93c8e178d6ff46ba244c75f`.
+
+### [Build → Verification] Compact menu and visible Smart Search · release 46 · 2026-12-06
+
+The compact mobile Menu sits beside the Smart Search field and Go button. Students can search directly from the navigation row. Results open in the existing search view. Overview and BM522 Learning Map remain the first two menu choices.
+
+In a 320 CSS pixel browser preview, the controls fit side by side, submitting “scope management” returned matching lessons, and the Menu opened BM522 Learning Map. Verified release 46, the search controls, and the menu order on both public URLs. Physical Home Screen installations were not tested. Source: `8d4cf452a37399d116d275e3d5721aacdd145fdc`. Deployment: `appgdep_6b152ca925d0819186faa14503374e50`. GitHub Pages: `f72c2e9bd52e125707594c3477a712447abdc223`.
