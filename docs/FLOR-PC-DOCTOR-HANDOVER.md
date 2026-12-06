@@ -82,3 +82,9 @@ Design approved; prototypes in chat only. No PC Doctor source, PDFs, offline imp
 
 - Florin approved public use. Released **v0.2.0** at https://flor-the-pc-doctor.swiftlatte64.chatgpt.site/. Added seven everyday Tips & Tricks for Windows and Mac users. Smart Search now indexes both the tips and the Windows storage lesson.
 - Public access policy confirmed. Chrome verified the live homepage, Tips & Tricks navigation, the screenshot search result, the Windows storage lesson search result and return to the homepage. Physical phone testing is pending. The private GitHub source is [index.html](https://github.com/Enache101/flor-the-pc-doctor/blob/main/index.html) at `fab9a5b218ec921183ea5784adce8ddaca3b353b`. The deployment archive and private GitHub file share the same HTML blob.
+
+### Work Development follow-up — v0.3.0
+
+- Public release: https://flor-the-pc-doctor.swiftlatte64.chatgpt.site/. Optional beginner/intermediate/advanced choice recommends a starting point and is saved locally. Report a problem accepts only category and outcome. It aggregates counts by UTC week in private D1 table `problem_report_counts`. No free text, transcripts, user IDs or contact fields are stored. There is no public reporting read endpoint or in-app owner dashboard. Read trends through the authorised Sites database view.
+- Checks: browser recommendations for all three levels, preference after reload and sample report confirmation. Local SQLite checks passed validation, request limit, rejection of cross-origin and read requests, and aggregation. One synthetic live report (Something else / Yes, week of 30 November 2026) was counted and should be excluded when reviewing feedback.
+- Source: https://github.com/Enache101/flor-the-pc-doctor/commit/43df339a3ba3d7e810e1c235899822ab007899bb; deployment commit `6c3b21fc08e2dcf902a82c515955122e5b673f85`. Physical phone verification remains separate.
