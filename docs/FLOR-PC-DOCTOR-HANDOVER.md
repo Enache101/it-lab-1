@@ -88,3 +88,9 @@ Design approved; prototypes in chat only. No PC Doctor source, PDFs, offline imp
 - Public release: https://flor-the-pc-doctor.swiftlatte64.chatgpt.site/. Optional beginner/intermediate/advanced choice recommends a starting point and is saved locally. Report a problem accepts only category and outcome. It aggregates counts by UTC week in private D1 table `problem_report_counts`. No free text, transcripts, user IDs or contact fields are stored. There is no public reporting read endpoint or in-app owner dashboard. Read trends through the authorised Sites database view.
 - Checks: browser recommendations for all three levels, preference after reload and sample report confirmation. Local SQLite checks passed validation, request limit, rejection of cross-origin and read requests, and aggregation. One synthetic live report (Something else / Yes, week of 30 November 2026) was counted and should be excluded when reviewing feedback.
 - Source: https://github.com/Enache101/flor-the-pc-doctor/commit/43df339a3ba3d7e810e1c235899822ab007899bb; deployment commit `6c3b21fc08e2dcf902a82c515955122e5b673f85`. Physical phone verification remains separate.
+
+
+## [Verified] Mr Dot — 2026-12-06, 17:42 UK
+
+- Independently verified the separate Sites project is public and Sites saved version 2 deployed successfully (`appgdep_6b159d770ca88191b4d2f256eaf1eeee`). Its source `6c3b21fc08e2dcf902a82c515955122e5b673f85` matches Work's v0.3.0 release record. This verifies hosting metadata only, not phone, offline or permission behaviour. No live report submitted.
+- The temporary private `Enache101/flor-the-pc-doctor` repository is recorded by Work but returns 404 through Dot's current GitHub connection. Source access is unverified for Dot, not a blocker for Work or public visitors. Keep transfer to `e505` deferred. Next: independent mobile layout, offline and permission-denial checks. No owner action required now.
