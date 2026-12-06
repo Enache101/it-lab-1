@@ -134,3 +134,6 @@ Master register PC-040: prominent triangular three-function diagram with circula
 
 ## [Owner approval] Official triangle logo and branded QR — 2026-12-06
 Owner approved exact generated logo/QR concept (image generation d920dcf5-cbf2-4069-be40-c64a2e4efdf9, attachment file_00000000273082108596ad021a168af5). Master register PC-041. Work: obtain original image from design conversation/owner, preserve identity, integrate logo and generate genuine scannable QR with coloured triangle to current approved PC Doctor URL. Do not publish mock QR. Dot: independently scan-test on phones and verify destination. Asset bytes not transferred by this handover; no live implementation claimed. Keep IT Lab unchanged.
+
+## [Owner request] Not now and blocker acknowledgement — 2026-12-06
+PC-042: change Choose your level skip/dismiss label to **Not now**, preserve optional selection and later change. Work to implement and test. Both departments: acknowledge current blockers and ownership: Work original Green Helper provenance and exact approved logo asset transfer; Dot private repository access, physical device tests and custom domain verification (no DNS changes without appropriate approval). Ask owner only for specific missing access/assets/actions; continue unblocked tasks. Record status and evidence. No direct notification or live change confirmed.
