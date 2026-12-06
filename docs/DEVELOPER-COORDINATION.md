@@ -427,3 +427,7 @@ Added a visible Home link to all BM522 guide headers. It returns to the homepage
 ### [Build → Verification] Green Helper · release 52 · 2026-12-06
 
 Restored a fixed green Help button across public app sections, the BM522 guide and ParkRide people page. It answers common typed questions locally and offers shortcuts for navigation, updates, suggestions and troubleshooting. It displays the page release where available and uses the existing WhatsApp contact link for suggestions. Verified the release and helper assets on both public deployments and checked JavaScript syntax. Physical iPhone display and WhatsApp message delivery remain unverified. Deployment: `appgdep_6b15347b288c81919292c958847fdbc6`. GitHub Pages: `89ec2c9287fd0fde297aaab1e9a8ed7aabb97a0d`.
+
+### [Build → Verification] Smart Search and Green Helper dictation · release 53 · 2026-12-06
+
+Added microphone controls to the navigation search, full Smart Search and Green Helper question field. Transcripts stay editable before submission. The app uses the browser’s speech recognition when available and points users to keyboard dictation when it is unavailable. Verified both public deployments and tested transcript insertion, stop, cancellation, permission failure and keyboard fallback using a simulated speech recognizer. Physical iPhone microphone permissions and recognition remain unverified. Deployment: `appgdep_6b153ebfd05c8191a04fb8151b47b223`. GitHub Pages: `ef08a88a080cd1973263361de77024b77145164d`.
