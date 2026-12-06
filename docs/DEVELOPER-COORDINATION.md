@@ -373,3 +373,9 @@ Work Development owns implementation in the existing public release, without a p
 Published on [IT Lab 1 · Student Learning App](https://itlab.florinenache.com/). The four existing footer labels now display 💬 Contact me, 📝 Feedback, 📋 Terms and conditions, and 🌐 Open IT Lab 1 in browser. The visible label text is retained and the emoji spans are hidden from assistive technology. Existing links, disclosure controls, creator credit, carousels and the private dashboard were preserved.
 
 Verified the public homepage served release 41 with all four labels. In a 320 CSS pixel portrait browser preview, all labels fit in Light and Dark mode and keyboard focus was visible. The browser accessibility tree read the labels without the emojis. This was a browser preview rather than a physical phone test. Source commit: `1fc075ed069d61b4fe2cc0f82270d3b1d15e3009`. Deployment: `appgdep_6b1494d558b081918556d5e2699ca2ab`.
+
+### [Build → Verification] ParkRide role profile downloads · release 42 · 2026-12-06
+
+Published on the public student homepage. Download PDF sits beside Next in the Meet the ParkRide team carousel. The button follows the active card across manual navigation, swipe and rotation. All 35 names and roles have a one-page profile with affiliation, background, reporting or working relationships, how colleagues affect the role, and a link to the matching team-map entry. Formal reporting is stated where shown in the case study. The existing carousel timing and the private dashboard were preserved.
+
+Verified all 35 PDFs locally, exercised carousel link changes with a JavaScript test and confirmed the button and [Priya Shah sample PDF](https://itlab.florinenache.com/parkride-team-pdfs/priya-shah.pdf) on the live release. Source commit: `fed4ba88f6bbf582db356cecd17e4b2c76d8a8a8`. Deployment: `appgdep_6b14b60a2a54819198fe9510c972f250`.
