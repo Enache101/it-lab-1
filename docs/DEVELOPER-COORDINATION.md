@@ -411,3 +411,7 @@ Removed the duplicate Smart Search button from the welcome card. The Smart Searc
 ### [Build → Verification] Button emoji contrast · release 48 · 2026-12-06
 
 Applied the existing white icon badge to the bicycle on Explore the ParkRide case study and ParkRide Mind Map, and to other standalone leading emoji on student app buttons. Screen readers receive the button text without the decorative emoji. Verified the release, bicycle markup and badge styling in the served HTML on the custom domain and GitHub Pages. Physical iPhone rendering remains unverified. Source: `a394d3d82302240db68181c93cf8d45a7983bd43`. Deployment: `appgdep_6b15303b21d481918c8cee1c06d0a97c`. GitHub Pages: `dfbc8d5c0fd504b2492860718c2fbf670aca884d`.
+
+### [Build → Verification] BM522 guide update prompt · release 49 · 2026-12-06
+
+The guide advertised release 46 while the public release check returned 48, so the update prompt could repeat after reopening the guide. The homepage, guide, release file and offline cache now use 49. Verified the homepage, guide and release file over HTTPS on the custom domain and GitHub Pages. Physical Home Screen installation remains unverified. Source: `09ec5214d644bd5c30609e5e9ea477d9935370e8`. Deployment: `appgdep_6b15312f14188191b91013019bef286f`. GitHub Pages: `542656bee958a411e69adec8ffe1c5dedb68870d`.
