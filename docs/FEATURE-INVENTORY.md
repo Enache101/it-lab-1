@@ -1,6 +1,6 @@
 # IT Lab 1 public Student Learning App feature inventory
 
-**Baseline:** release 47, 6 December 2026. [Public app](https://itlab.florinenache.com/) · [Release source](../current/index.html) · [BM522 guide source](../current/parkride-guide/index.html)
+**Baseline:** release 48, 6 December 2026. [Public app](https://itlab.florinenache.com/) · [Release source](../current/index.html) · [BM522 guide source](../current/parkride-guide/index.html)
 
 | Area | Features in the public app |
 | --- | --- |
