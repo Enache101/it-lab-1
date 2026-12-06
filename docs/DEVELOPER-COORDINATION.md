@@ -379,3 +379,9 @@ Verified the public homepage served release 41 with all four labels. In a 320 CS
 Published on the public student homepage. Download PDF sits beside Next in the Meet the ParkRide team carousel. The button follows the active card across manual navigation, swipe and rotation. All 35 names and roles have a one-page profile with affiliation, background, reporting or working relationships, how colleagues affect the role, and a link to the matching team-map entry. Formal reporting is stated where shown in the case study. The existing carousel timing and the private dashboard were preserved.
 
 Verified all 35 PDFs locally, exercised carousel link changes with a JavaScript test and confirmed the button and [Priya Shah sample PDF](https://itlab.florinenache.com/parkride-team-pdfs/priya-shah.pdf) on the live release. Source commit: `fed4ba88f6bbf582db356cecd17e4b2c76d8a8a8`. Deployment: `appgdep_6b14b60a2a54819198fe9510c972f250`.
+
+### [Build → Verification] ParkRide PDF navigation and existing installs · release 43 · 2026-12-06
+
+All 35 ParkRide role PDFs have Previous and Next links in carousel order, and Exit returns to the ParkRide team carousel on the public homepage. The canonical site and the GitHub Pages path used by existing Home Screen installations now both serve release 43 with the Download PDF button and profile files. Keep https://itlab.florinenache.com/ as the student sharing address. When updating features used by existing installations, check the canonical and GitHub Pages releases for parity before announcing availability.
+
+Verified every PDF link locally, and verified both public homepages and matching Priya Shah PDFs over HTTPS. Individual Home Screen icons on a physical iPhone have not been tested. Public source commit: `1de91a4251e4a56ab876117c4ade5d31922d1d9f`. Deployment: `appgdep_6b14b743cbd481918aa26264495ac635`. GitHub Pages commit: `6d927aa6cfb3da47f0d6034e06585968d943e578`.
