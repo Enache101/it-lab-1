@@ -1,0 +1,41 @@
+# Flor the PC Doctor — developer coordination
+Date: 2026-12-06
+Owner: Florin Enache
+Status: approved design; implementation and deployment not started.
+This is a temporary cross-project coordination record, not IT Lab application code. Move the canonical handover to e505/flor-the-pc-doctor/docs/DEVELOPER-COORDINATION.md once the private repository is accessible. Proposed public domain: pcdoctor.florinenache.com (not configured or verified).
+
+## Roles
+- Mr Idea Man: design, learning architecture, Development DNA, acceptance criteria.
+- Work Development: claim implementation, establish separate source repository and preview, build and test.
+- Mr Dot: independently verify access, deployment, mobile and offline behaviour; coordinate blockers and rollback.
+- Owner: approve publication, spending, sensitive operations and scope changes.
+Acknowledgements pending. Read latest commits and claim tasks before editing. Do not duplicate work.
+
+## Approved scope
+- Universal computer education, from zero knowledge to advanced technical support, for all ages and professions; child-appropriate safeguards.
+- Earth DNA: surface, learning, maintenance, diagnostics, advanced, protected core. Separate provisional fault severity from learning complexity; enforce actual permissions and safety gates.
+- Visual Technology Highway, dictionary, realistic hardware pictures, simple UK English, direct links between lessons and problems.
+- Reuse exact original IT Lab Green Helper asset after checking source and rights; no substitute mascot. Adapt knowledge, not appearance.
+- Compact Smart Search and message composer: plus left, editable text centre, microphone right. PC Doctor plus menu: camera, photos/screenshots, files, video, diagnostic report, Computer Passport, repair finder. IT Lab scope separately: camera, photos, academic files; no stickers or entertainment. Do not modify IT Lab in this project.
+- Computer Passport, Repair Passport, read-only device identification, compatibility checks against exact manufacturer/model/part/revision; never recommend unverified parts.
+- Warranty and consumer-rights checks before paid repair; estimated local repair costs clearly labelled, nearby repair finder with consent or manual postcode.
+- PWA offline shell, local search and basic helper, downloadable illustrated PDF guides, offline lessons and local draft attachments. Live AI, warranty, prices, location lookup and remote assistance require connectivity.
+- Link public IT Lab and PC Doctor without sharing private records. Private technician/admin access separate. No automatic repairs, firmware flashing, destructive changes or remote access without appropriate authorisation. Protect secrets, personal data, minors and attachment permissions.
+
+## Reference baseline
+IT Lab coordination: https://github.com/Enache101/it-lab-1/blob/it-lab-homepage-improvements/docs/DEVELOPER-COORDINATION.md
+Latest inspected entry: release 53, 2026-12-06, editable dictation for navigation search, full Smart Search and Green Helper; simulated speech tests and both public deployments verified; physical iPhone recognition unverified. Pages commit ef08a88a080cd1973263361de77024b77145164d. Reuse verified patterns, not a blanket merge. Identify exact mascot asset and licence before copying. Keep public and private IT Lab deployments untouched.
+
+## Initial build queue
+1. Work: establish private repository and separate preview, record exact checkout and hosting target. GitHub lookup for e505/flor-the-pc-doctor returned 404; existence/access not confirmed. No paid services without owner approval.
+2. Work: mobile-first homepage, shared composer, original helper, navigation and sample visual lessons. Record source and preview URL.
+3. Work: offline PWA, PDF library and safe local search; then passport, diagnostic triage, compatibility, warranty and repair finder. Clearly label prototypes and unverified estimates.
+4. Dot: independently verify signed-out preview, portrait/landscape, desktop, physical iPhone/Android where available, permissions denial, offline reload after download, PDF opening, direct links, accessibility and no IT Lab regression. Distinguish simulated from physical tests.
+5. Owner: review preview and approve redesign or release before public launch.
+
+## Handover template
+Date | agent | task | status (proposed/claimed/blocked/tested/deployed) | checkout/branch | affected files | commit | deployment/preview | evidence | blockers | rollback | next action | acknowledgement.
+Never mark verified without evidence. Never include credentials or customer data.
+
+## Initial handover — Mr Idea Man
+Design approved; prototypes in chat only. No PC Doctor source, PDFs, offline implementation or public deployment verified. Work Development and Mr Dot: acknowledge roles, check current source/access, update this file with actual status and next action. No direct agent message delivery confirmed.
