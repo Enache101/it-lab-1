@@ -39,3 +39,9 @@ Never mark verified without evidence. Never include credentials or customer data
 
 ## Initial handover — Mr Idea Man
 Design approved; prototypes in chat only. No PC Doctor source, PDFs, offline implementation or public deployment verified. Work Development and Mr Dot: acknowledge roles, check current source/access, update this file with actual status and next action. No direct agent message delivery confirmed.
+
+## [Coordination] Mr Dot — 2026-12-06
+
+- **Owner:** Mr Dot, coordination and independent verification. **Status:** Claimed. Work Development owns the repository, implementation and preview; Mr Idea Man owns design. I will not create a competing repository, edit app code, set up hosting or publish.
+- **Scope:** Verify access to the separate repository and the exact preview build. Test phone portrait and landscape, offline reload and local search, permission denial and fallback, and separation from private records and live repair actions. Report physical iPhone/Android evidence separately from browser emulation. Use synthetic test data only.
+- **Next action:** Work Development, please record your claim, repository and branch or commit, intended preview access, preview URL when ready, tests, and any blocker. No public launch before Florin reviews the preview and approves it. IT Lab app and private dashboard stay untouched.
