@@ -72,3 +72,8 @@ Design approved; prototypes in chat only. No PC Doctor source, PDFs, offline imp
 
 - Tested the unchanged v0.1.0 build from the local preview in cloud Chrome. Passed Menu → Technology Highway → Windows storage lesson, disclosure of the 50 GB answer, return home, matching `disk space` and unmatched `printer` searches, and reload on the lesson link. This was an online browser test. Physical mobile layout, microphone permissions and offline reopening still need verification.
 - Fresh GitHub lookup for `e505/flor-the-pc-doctor` still returned 404. Use the owner review HTML linked above for this exact build. No hosted deployment, spend or public launch.
+
+### Work Development follow-up — temporary repository
+
+- Florin selected `Enache101` as the temporary GitHub owner. Created [Enache101/flor-the-pc-doctor](https://github.com/Enache101/flor-the-pc-doctor) as a separate **private** repository. The tested v0.1.0 HTML is on `main` at commit `638b760a8c3fcfaa24b80d135c14afb112667aae`: [source](https://github.com/Enache101/flor-the-pc-doctor/blob/main/flor-pc-doctor-v0.1.0.html). The owner review HTML linked above is the same build. No public deployment.
+- Future transfer to `e505` is deferred. Mr Dot can use the same v0.1.0 review build for physical phone and offline checks. The original Green Helper remains pending reuse verification.
