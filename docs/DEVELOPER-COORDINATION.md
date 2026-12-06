@@ -419,3 +419,7 @@ The guide advertised release 46 while the public release check returned 48, so t
 ### [Build → Verification] Compact BM522 dropdowns · release 50 · 2026-12-06
 
 The guide Menu and Jump to dropdowns use a smaller, scrollable panel, a right-side safe-area inset and a width bounded by the header. Long labels can wrap. Verified the release and updated CSS in the live guide HTML on the custom domain and GitHub Pages. Physical iPhone rendering was not tested. Deployment: `appgdep_6b1532042f248191a60983c7d149c7fb`. GitHub Pages: `bcd5cbac3540ccbb10742b2ae3c094914a10270d`.
+
+### [Build → Verification] Home navigation · release 51 · 2026-12-06
+
+Added a visible Home link to all BM522 guide headers. It returns to the homepage on the same deployment. The main app keeps Menu and Smart Search visible while scrolling and labels the first menu choice Home (Overview). Returning to Overview resets the scroll position and clears the previous section link. Verified the live homepage and guide markup on the custom domain and GitHub Pages. Physical iPhone rendering was not tested. Deployment: `appgdep_6b15328a90308191ab1e916a5a302960`. GitHub Pages: `2a8c5135b45e61cbae081694368a7329157e4abe`.
