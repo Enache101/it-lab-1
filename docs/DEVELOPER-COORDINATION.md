@@ -423,3 +423,7 @@ The guide Menu and Jump to dropdowns use a smaller, scrollable panel, a right-si
 ### [Build → Verification] Home navigation · release 51 · 2026-12-06
 
 Added a visible Home link to all BM522 guide headers. It returns to the homepage on the same deployment. The main app keeps Menu and Smart Search visible while scrolling and labels the first menu choice Home (Overview). Returning to Overview resets the scroll position and clears the previous section link. Verified the live homepage and guide markup on the custom domain and GitHub Pages. Physical iPhone rendering was not tested. Deployment: `appgdep_6b15328a90308191ab1e916a5a302960`. GitHub Pages: `2a8c5135b45e61cbae081694368a7329157e4abe`.
+
+### [Build → Verification] Green Helper · release 52 · 2026-12-06
+
+Restored a fixed green Help button across public app sections, the BM522 guide and ParkRide people page. It answers common typed questions locally and offers shortcuts for navigation, updates, suggestions and troubleshooting. It displays the page release where available and uses the existing WhatsApp contact link for suggestions. Verified the release and helper assets on both public deployments and checked JavaScript syntax. Physical iPhone display and WhatsApp message delivery remain unverified. Deployment: `appgdep_6b15347b288c81919292c958847fdbc6`. GitHub Pages: `89ec2c9287fd0fde297aaab1e9a8ed7aabb97a0d`.
