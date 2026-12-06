@@ -391,3 +391,9 @@ Verified every PDF link locally, and verified both public homepages and matching
 Florin confirmed on 6 December 2026 that every change, fix and redesign applies to all public IT Lab 1 student versions, including existing green and red Home Screen installs. Identify each public entry point by its URL and deployment, since icon colour alone cannot establish which build it opens. Publish the same student-facing changes to the canonical site and every active public compatibility deployment, currently including GitHub Pages. Before announcing a release, verify the release number, changed features and relevant links or downloads at every active public address. Record the results and distinguish browser checks from physical-device checks. Report any release mismatch as pending and resolve it before calling the rollout complete.
 
 Share https://itlab.florinenache.com/ as the single student-facing link. This rule covers public student versions only. The separate private admin dashboard requires its own instruction before any change.
+
+### [Build → Verification] BM522 map shortcuts and mobile menu order · release 45 · 2026-12-06
+
+Overview now comes first in the mobile menu, followed by BM522 Learning Map, ParkRide Mind Map and Smart Search. Study resources and practice follow, then assignment tools, Help, Settings and App & offline. The homepage links directly to the existing map and BM522 guide. The map links to About BM522, Learning topics and Methodologies, and the guide provides shortcuts and a route back to the interactive map.
+
+Verified menu order, version and the new homepage and guide links at both public addresses. Checks used the served HTML. Source: `8fed717e61b77df87343046386032041b8c8d9a1`. Deployment: `appgdep_6b152968ca688191937a5ce773b5c6f7`. GitHub Pages: `e7b5ff623d87d35bf93c8e178d6ff46ba244c75f`.
