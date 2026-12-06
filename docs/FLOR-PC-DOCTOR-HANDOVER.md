@@ -128,3 +128,6 @@ Canonical checklist: [FLOR-PC-DOCTOR-MASTER-REGISTER.md](FLOR-PC-DOCTOR-MASTER-R
 
 ## [Owner clarification] Learn AND Fix — 2026-12-06
 Owner confirms PC Doctor has two equal purposes: teach users to use any device and actually solve supported technical problems. IT Lab supplies reusable educational architecture/resources subject to rights, not repair execution. Master register PC-037–039 records both journeys and a separate secure repair engine with consent, compatible local execution or authorised technician support, rollback and post-repair evidence. Work owns implementation, Dot verifies real repair outcomes separately from simulated tests. No new permission for automatic or destructive repairs. No IT Lab app/private dashboard changes. Current repair execution capability not verified.
+
+## [Owner direction] Find–Learn–Fix homepage triangle — 2026-12-06
+Master register PC-040: prominent triangular three-function diagram with circular directional flow Find → Learn → Fix, looping to Find if unresolved or new issue. Verification belongs within Fix. Preserve learning-only entry, two underlying missions and all safety/OS requirements. Proposed clickable nodes and responsive accessible design; exact colours/layout subject to review. Work to implement, Dot to verify; no automatic repair on click. Design recorded only, no app changes or deployment.
