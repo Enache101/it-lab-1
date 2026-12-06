@@ -23,7 +23,7 @@ Baseline statuses below are based on handover reports, not a fresh app audit. Al
 | [ ] | PC-006 | Technology Highway | Visual linked hardware/software/OS/network/security map, expandable lessons, realistic pictures, direct links | Partial |
 | [ ] | PC-007 | Dictionary | Full names, abbreviations, purpose, analogies, pros/cons, faults, safe checks and related lessons; CPU, RAM, DDR, HDD, SSD, motherboard | Open |
 | [ ] | PC-008 | Cross-device learning | Compare Finder/File Explorer/Files, Ctrl/Cmd, Task Manager/Activity Monitor and equivalent tools | Open |
-| [ ] | PC-009 | Green Helper | Exact original IT Lab mascot, no replacement; verify asset provenance and rights; visual answers, direct lesson/diagnostic links, typo tolerance | Blocked: asset rights/path |
+| [ ] | PC-009 | Original PC Doctor helper | Create a new PC Doctor character and name from scratch. Preserve visual answers, direct lesson/diagnostic links and typo tolerance. | Owner direction approved; design and name pending |
 | [ ] | PC-010 | Smart Search | Compact search, aliases, typo tolerance, OS filtering, local index, stable deep links and editable dictation/fallback | Partial |
 | [ ] | PC-011 | Composer | Plus left, text centre, mic right; camera, screenshots/photos, files, video, diagnostic report, passport, repair finder; no entertainment extras | Open |
 | [ ] | PC-012 | Attachment safety | On-demand permissions, denial fallback, preview/crop/remove, privacy warnings, offline drafts, child safeguards | Open |
@@ -79,3 +79,6 @@ These extend PC-001, PC-004, PC-028 and PC-029 without removing any earlier safe
 
 ## PC-042 — Optional skill-level selection (owner request, 2026-12-06)
 - [ ] Replace the existing skip/dismiss label in Choose your level with exactly **Not now**. Continue without requiring a selection; do not assign a level implicitly. Allow choosing/changing level later. Preserve existing level recommendations and saved preferences. Test on mobile and desktop. Work implements, Dot verifies. Pending.
+
+## PC-009 amendment — Original PC Doctor helper (owner direction, 2026-12-06)
+Florin approved starting over with a new helper and plans to give it a new name. This supersedes the earlier requirement to reuse the exact IT Lab Green Helper mascot. The previous asset search remains in the handover for history. Work Development can begin an original character concept without the IT Lab asset or its reuse permission. Leave the name open for Florin and preserve the approved helper functionality. No design, build or independent verification has been completed under this amendment.
