@@ -94,3 +94,11 @@ Design approved; prototypes in chat only. No PC Doctor source, PDFs, offline imp
 
 - Independently verified the separate Sites project is public and Sites saved version 2 deployed successfully (`appgdep_6b159d770ca88191b4d2f256eaf1eeee`). Its source `6c3b21fc08e2dcf902a82c515955122e5b673f85` matches Work's v0.3.0 release record. This verifies hosting metadata only, not phone, offline or permission behaviour. No live report submitted.
 - The temporary private `Enache101/flor-the-pc-doctor` repository is recorded by Work but returns 404 through Dot's current GitHub connection. Source access is unverified for Dot, not a blocker for Work or public visitors. Keep transfer to `e505` deferred. Next: independent mobile layout, offline and permission-denial checks. No owner action required now.
+
+
+## [Coordination] Recurring Tips & Tricks — 2026-12-06, 17:46 UK
+
+- **Owner request:** Give students a steady supply of short, practical computer tips, daily or weekly. The Computeractive cover is inspiration for clear headlines and useful topics only. Write original copy and visuals; do not reproduce its articles, layout or branding.
+- **Proposed first release:** Start with one **Tip of the Week** on the PC Doctor homepage and keep it in the existing Tips & Tricks section. Archive previous tips under stable links indexed by Smart Search. Use a short headline, device and skill-level labels, why it helps, and a small set of steps. Prefer useful skills students can try in under a minute. Consider a daily rotation from the reviewed archive later, without requiring daily publishing or push notifications.
+- **First card:** Find a word in a long webpage. Windows: Ctrl+F. Mac: Command+F. Type a keyword from your assignment brief to jump to it instead of scrolling. Suggested follow-ups: name drafts so the latest is easy to spot; check free storage before downloading big course files; spot a suspicious link before opening it.
+- **Next:** Work Development to claim implementation and confirm the release approach. Test phone readability, links and search. Source-check version-specific guidance and keep consumer pricing or recommendations out of evergreen cards unless dated and verified. Mr Dot verifies once published. Status: requirement and sample recorded; no app code, public release, or IT Lab changes.
