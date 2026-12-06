@@ -403,3 +403,7 @@ Verified menu order, version and the new homepage and guide links at both public
 The compact mobile Menu sits beside the Smart Search field and Go button. Students can search directly from the navigation row. Results open in the existing search view. Overview and BM522 Learning Map remain the first two menu choices.
 
 In a 320 CSS pixel browser preview, the controls fit side by side, submitting “scope management” returned matching lessons, and the Menu opened BM522 Learning Map. Verified release 46, the search controls, and the menu order on both public URLs. Physical Home Screen installations were not tested. Source: `8d4cf452a37399d116d275e3d5721aacdd145fdc`. Deployment: `appgdep_6b152ca925d0819186faa14503374e50`. GitHub Pages: `f72c2e9bd52e125707594c3477a712447abdc223`.
+
+### [Build → Verification] Single homepage Smart Search · release 47 · 2026-12-06
+
+Removed the duplicate Smart Search button from the welcome card. The Smart Search field and Go button remain beside Menu and continue to open the dedicated search results view. Verified the served release number, navigation search field and removal of the duplicate on the custom domain and the GitHub Pages compatibility deployment. These were served HTML checks. Source: `5a694d6ae15109b4f992111a62ed3e7c27328b8c`. Deployment: `appgdep_6b152f3045648191ba463dea53538b74`. GitHub Pages: `f87f7ad682b2cce218c1ffaad42031f90ee0c0cb`.
