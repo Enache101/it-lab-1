@@ -1,0 +1,19 @@
+button.dictate-button {
+  flex:0 0 auto;
+  min-inline-size:44px;
+  min-block-size:44px;
+  padding:.25rem;
+}
+button.dictate-button[aria-pressed="true"] {
+  outline:3px solid #b6334b;
+  outline-offset:1px;
+}
+.dictate-status {
+  flex-basis:100%;
+  grid-column:1 / -1;
+  margin:.2rem 0 0;
+  padding-inline:.25rem;
+  font-size:.875rem;
+}
+.dictate-status:empty { display:none; }
+.quick-search { display:grid;grid-template-columns:minmax(0,1fr) auto auto; }

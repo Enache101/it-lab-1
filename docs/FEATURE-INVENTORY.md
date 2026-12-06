@@ -1,6 +1,6 @@
 # IT Lab 1 public Student Learning App feature inventory
 
-**Baseline:** release 52, 6 December 2026. [Public app](https://itlab.florinenache.com/) · [Release source](../current/index.html) · [BM522 guide source](../current/parkride-guide/index.html)
+**Baseline:** release 53, 6 December 2026. [Public app](https://itlab.florinenache.com/) · [Release source](../current/index.html) · [BM522 guide source](../current/parkride-guide/index.html)
 
 | Area | Features in the public app |
 | --- | --- |
@@ -22,3 +22,4 @@
 | Installation and offline | iPhone/iPad and Android installation instructions, offline download status and an explanation of offline coverage. |
 | Sharing and support | Branded QR with a downloadable card, Contact me, Feedback, Terms and conditions, and Open IT Lab 1 in browser. |
 | Green Helper | Floating help panel on the homepage, student sections, BM522 guide and ParkRide people pages. Includes app navigation, updates, troubleshooting and a feature suggestion link. |
+| Dictation | Microphone controls in Smart Search and Green Helper insert speech as editable text. Keyboard dictation remains available on supported devices. |

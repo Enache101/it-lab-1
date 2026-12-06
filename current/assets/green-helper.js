@@ -14,7 +14,7 @@
         <button type="button" data-topic="suggest">Suggest a feature</button>
         <button type="button" data-topic="stuck">I’m stuck</button>
       </div>
-      <form><input name="question" type="search" aria-label="Question for Green Helper" placeholder="Ask about IT Lab" maxlength="160" required><button type="submit">Ask</button></form>
+      <form><input id="greenHelperQuestion" name="question" type="search" aria-label="Question for Green Helper" placeholder="Ask about IT Lab" maxlength="160" required><button type="button" class="dictate-button" data-dictate="greenHelperQuestion" aria-label="Dictate a question for Green Helper" aria-describedby="greenHelperQuestionDictateStatus" aria-pressed="false"><span aria-hidden="true">🎙️</span></button><button type="submit">Ask</button><p class="dictate-status" id="greenHelperQuestionDictateStatus" role="status"></p></form>
       <div data-answer role="status"></div>
     </div>
     <button class="helper-launch" type="button" aria-controls="greenHelperPanel" aria-expanded="false"><span aria-hidden="true">🤖</span> Help</button>`;
@@ -54,6 +54,7 @@
   }
 
   function setOpen(open) {
+    if (!open) helper.querySelector('[data-dictate]').dispatchEvent(new Event('dictationcancel', {bubbles: true}));
     panel.hidden = !open;
     launcher.setAttribute('aria-expanded', String(open));
     (open ? close : launcher).focus();
