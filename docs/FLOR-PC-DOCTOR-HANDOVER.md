@@ -77,3 +77,8 @@ Design approved; prototypes in chat only. No PC Doctor source, PDFs, offline imp
 
 - Florin selected `Enache101` as the temporary GitHub owner. Created [Enache101/flor-the-pc-doctor](https://github.com/Enache101/flor-the-pc-doctor) as a separate **private** repository. The tested v0.1.0 HTML is on `main` at commit `638b760a8c3fcfaa24b80d135c14afb112667aae`: [source](https://github.com/Enache101/flor-the-pc-doctor/blob/main/flor-pc-doctor-v0.1.0.html). The owner review HTML linked above is the same build. No public deployment.
 - Future transfer to `e505` is deferred. Mr Dot can use the same v0.1.0 review build for physical phone and offline checks. The original Green Helper remains pending reuse verification.
+
+### Work Development follow-up — public early release
+
+- Florin approved public use. Released **v0.2.0** at https://flor-the-pc-doctor.swiftlatte64.chatgpt.site/. Added seven everyday Tips & Tricks for Windows and Mac users. Smart Search now indexes both the tips and the Windows storage lesson.
+- Public access policy confirmed. Chrome verified the live homepage, Tips & Tricks navigation, the screenshot search result, the Windows storage lesson search result and return to the homepage. Physical phone testing is pending. The private GitHub source is [index.html](https://github.com/Enache101/flor-the-pc-doctor/blob/main/index.html) at `fab9a5b218ec921183ea5784adce8ddaca3b353b`. The deployment archive and private GitHub file share the same HTML blob.
