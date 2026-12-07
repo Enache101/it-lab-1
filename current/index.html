@@ -220,6 +220,9 @@ html:has(#bm522FullScreenDialog[open]){overflow:hidden}
 #bm522LessonBody p,#bm522Practice p{font-size:inherit;line-height:inherit;margin-block:.5rem}
 #bm522Return,.bm522-bubble-row button{font-size:.9rem;min-height:44px}
 .student-update{margin-block-start:.45rem;min-height:44px;padding:.4rem .7rem;max-width:100%;white-space:normal;overflow-wrap:anywhere;font-size:.875rem}
+#studentUpdate[data-state="checking"]::before{content:"";display:inline-block;width:.8em;height:.8em;margin-inline-end:.4em;border:2px solid currentColor;border-inline-end-color:transparent;border-radius:50%;vertical-align:-.1em;animation:student-update-spin .75s linear infinite}
+@keyframes student-update-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#studentUpdate[data-state="checking"]::before{animation:none}}
 #studentUpdate[data-state="current"]{background:#9bdc86;color:#163d20;border-color:#d6f2b9}
 #studentUpdate[data-state="ready"]{background:#ad2536;color:#fff;border-color:#f08b95}
 #studentUpdate[data-state="error"]{background:#ffad47;color:#382004;border-color:#ffda9c}
@@ -434,7 +437,7 @@ html:not([data-theme=dark]) nav button[aria-selected=true]{background:#164b36;co
 .quick-search button{flex:0 0 auto;min-width:44px;min-height:44px;margin:0;padding:.25rem .45rem;border:0;border-radius:.55rem;background:#124735;color:#fff;font-size:.875rem}
 </style>
 <link rel="stylesheet" href="./assets/green-helper.css"><link rel="stylesheet" href="./assets/dictation.css"><script defer src="./assets/dictation.js"></script><script defer src="./assets/green-helper.js"></script>
-<header class="itlab-header"><div class="student-brand"><img src="./assets/student-logo.png" width="54" height="54" alt=""><div><h1>IT Lab 1</h1><small>Student Learning App</small><div><button class="student-update" id="studentUpdate" type="button" data-release="53">Check for update</button></div></div></div>
+<header class="itlab-header"><div class="student-brand"><img src="./assets/student-logo.png" width="54" height="54" alt=""><div><h1>IT Lab 1</h1><small>Student Learning App</small><div><button class="student-update" id="studentUpdate" type="button" data-release="54">Check for update</button></div></div></div>
 <div class="header-qr"><img src="./assets/student-qr-v10.png" width="656" height="656" alt="Scan to open the IT Lab Student Learning App">
 <a href="./assets/IT-Lab-Student-QR-v10.png" download="IT-Lab-Student-QR.png">Download QR</a></div></header>
 <nav role="tablist"><button data-tab="bm522Map"><span class="button-icon" aria-hidden="true">🧠</span><span>BM522 Learning Map</span></button><button data-tab="parkRideMap"><span class="button-icon" aria-hidden="true">🚲</span><span>ParkRide Mind Map</span></button><button data-tab="smartSearch"><span class="button-icon" aria-hidden="true">🔎</span><span>Smart Search</span></button><button data-tab="overview" aria-selected="true"><span class="button-icon" aria-hidden="true">🏠</span><span>Overview</span></button><button data-tab="blueprint"><span class="button-icon" aria-hidden="true">🗺️</span><span>Assignment blueprint</span></button><button data-tab="review"><span class="button-icon" aria-hidden="true">🔍</span><span>Digital reviewer</span></button><button data-tab="quiz"><span class="button-icon" aria-hidden="true">🧠</span><span>Practice quiz</span></button><button data-tab="games">Learning games</button><button data-tab="flashcards">Visual flashcards</button><button data-tab="readingLibrary">Reading library</button></nav><div class="mobile-navigation">
@@ -1692,8 +1695,8 @@ document.getElementById('quickSearchForm').addEventListener('submit', event => {
   const release = Number(button.dataset.release);
   const key = 'itlab-student-acknowledged-release';
   let acknowledged = release;
-  let latest = release;
-  let checking = false;
+  let pending;
+  let manual = false;
   const requestUrl = new URL(location.href);
   const requested = Number(requestUrl.searchParams.get('release'));
   if (requested === release) requestUrl.searchParams.delete('release');
@@ -1711,40 +1714,60 @@ document.getElementById('quickSearchForm').addEventListener('submit', event => {
     button.dataset.state = state;
     button.textContent = label;
   }
-  async function check() {
-    if (checking || document.hidden) return;
-    checking = true;
-    try {
-      const url = new URL(button.dataset.releaseFile || './release.txt', location.href);
-      url.searchParams.set('check', String(Date.now()));
-      const response = await fetch(url, {cache:'no-store'});
+  function fetchRelease() {
+    if (pending) return pending;
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 8000);
+    const url = new URL(button.dataset.releaseFile || './release.txt', location.href);
+    url.searchParams.set('check', String(Date.now()));
+    pending = fetch(url, {cache:'no-store', signal:controller.signal}).then(async response => {
       const text = (await response.text()).trim();
       if (!response.ok || !/^\d+$/.test(text)) throw Error('Release check failed');
-      latest = Number(text);
+      return Number(text);
+    }).finally(() => {
+      clearTimeout(timeout);
+      pending = undefined;
+    });
+    return pending;
+  }
+  async function check() {
+    if (pending || manual || document.hidden) return;
+    try {
+      const latest = await fetchRelease();
+      if (manual) return;
       if (latest > release || acknowledged < release) setState('ready', 'Please update the app');
       else setState('current', 'Your app is up to date ✓');
     } catch {
-      if (button.dataset.state !== 'ready') setState('error', 'Retry update check');
-    } finally {
-      checking = false;
+      if (!manual && button.dataset.state !== 'ready') setState('error', 'Retry update check');
     }
   }
-  button.addEventListener('click', () => {
-    if (button.dataset.state !== 'ready') {
-      check();
-      return;
+  button.addEventListener('click', async () => {
+    if (manual) return;
+    manual = true;
+    button.setAttribute('aria-busy', 'true');
+    setState('checking', 'Checking for updates…');
+    const feedback = new Promise(resolve => setTimeout(resolve, 450));
+    try {
+      const latest = await fetchRelease();
+      await feedback;
+      if (latest > release) {
+        const url = new URL(location.href);
+        setState('checking', 'Updating…');
+        url.searchParams.set('release', String(latest));
+        url.searchParams.set('refresh', String(Date.now()));
+        location.replace(url);
+        return;
+      }
+      acknowledged = release;
+      try { localStorage.setItem(key, String(release)); } catch {}
+      setState('current', 'Your app is up to date ✓');
+    } catch {
+      await feedback;
+      setState('error', 'Retry update check');
+    } finally {
+      manual = false;
+      button.removeAttribute('aria-busy');
     }
-    if (latest > release) {
-      const url = new URL(location.href);
-      setState('checking', 'Updating…');
-      url.searchParams.set('release', String(latest));
-      url.searchParams.set('refresh', String(Date.now()));
-      location.replace(url);
-      return;
-    }
-    acknowledged = release;
-    try { localStorage.setItem(key, String(release)); } catch {}
-    setState('current', 'Your app is up to date ✓');
   });
   if (acknowledged < release) setState('ready', 'Please update the app');
   document.addEventListener('visibilitychange', check);
