@@ -87,13 +87,19 @@ html:has(#bm522FullScreenDialog[open]){overflow:hidden}
 #bm522FullScreenDialog .bm522-graph{display:none}
 .bm522-bubble-map{display:none}
 #bm522FullScreenDialog .bm522-mobile{display:none}
-#bm522FullScreenDialog .bm522-bubble-map{display:grid;gap:1rem;padding:1rem .55rem;border:1px solid #71a693;border-radius:1rem;background:#e3f1e9}
+#bm522FullScreenDialog .bm522-bubble-map{display:grid}
+.bm522-bubble-map{gap:1rem;padding:1rem .55rem;border:1px solid #71a693;border-radius:1rem;background:#e3f1e9}
+@media(min-width:900px){
+  #bm522NormalMap .bm522-graph{display:none}
+  #bm522NormalMap .bm522-bubble-map{display:grid;padding:1.5rem 1rem}
+  #bm522NormalMap .bm522-bubble-row{gap:.5rem}
+}
 .bm522-bubble-row{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem}
 .bm522-bubble-row+.bm522-bubble-row::before{content:"";position:absolute;top:-1rem;left:50%;height:1rem;border-inline-start:2px solid #528c74}
 .bm522-bubble-row:not(:first-child)::after{content:"";position:absolute;inset:.45rem 12% auto;border-block-start:2px solid #528c74;z-index:0}
-#bm522FullScreenDialog .bm522-bubble-row button{position:relative;z-index:1;flex:0 1 auto;min-height:44px;margin:0;padding:.35rem .65rem;border:1px solid #609480;border-radius:2rem;max-width:100%;background:#f9fffb;color:#163b2c;white-space:normal;overflow-wrap:anywhere}
-#bm522FullScreenDialog .bm522-bubble-row button[data-path],#bm522FullScreenDialog .bm522-bubble-row button[aria-current]{background:#175b42;color:white}
-#bm522FullScreenDialog .bm522-bubble-row button:focus-visible{outline:3px solid #b57421;outline-offset:2px}
+.bm522-bubble-row button{position:relative;z-index:1;flex:0 1 auto;min-height:44px;margin:0;padding:.35rem .65rem;border:1px solid #609480;border-radius:2rem;max-width:100%;background:#f9fffb;color:#163b2c;white-space:normal;overflow-wrap:anywhere}
+.bm522-bubble-row button[data-path],.bm522-bubble-row button[aria-current]{background:#175b42;color:white}
+.bm522-bubble-row button:focus-visible{outline:3px solid #b57421;outline-offset:2px}
 #bm522FullScreenDialog #bm522Practice{min-width:0;margin:0;border:1px solid #71a693;border-radius:1rem;padding:.7rem;background:var(--surface)}
 #bm522FullScreenDialog #bm522Practice h3{margin-top:0}
 .bm522-dialogue{margin:.75rem 0!important;padding:0;border:0}
@@ -212,7 +218,6 @@ html:has(#bm522FullScreenDialog[open]){overflow:hidden}
 #bm522Resources>summary{min-height:44px;padding:.65rem 0;cursor:pointer;font-weight:700}
 .bm522-resource-content{padding-bottom:.75rem}
 @media(min-width:900px){
-  #bm522NormalMap .bm522-graph{height:clamp(410px,64vh,690px)}
   #bm522NormalMap #bm522Practice{max-width:78ch}
 }
 
@@ -1329,7 +1334,7 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
     const next = topicOrder[topicOrder.indexOf(topic)+1];
     if (next) actions.append(button('Next lesson', () => follow(next)));
     practice.append(actions);
-    if (focus && fullScreen.open && activeBubble) {
+    if (focus && activeBubble && (fullScreen.open || window.matchMedia('(min-width: 900px)').matches)) {
       activeBubble.focus({preventScroll:true});
     } else if (focus && window.matchMedia('(max-width: 700px)').matches) {
       mobileHeading.focus();
