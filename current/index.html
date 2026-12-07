@@ -206,6 +206,16 @@ html:has(#bm522FullScreenDialog[open]){overflow:hidden}
 .bm522-trail{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
 .bm522-trail button{min-height:44px;max-width:100%;white-space:normal}
 #bm522Network{max-width:100%;min-width:0}
+.bm522-map-toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.65rem}
+.bm522-map-toolbar h3,.bm522-map-toolbar p{margin:0}
+#bm522Resources{margin:1rem 0;border:1px solid #6b9988;border-radius:12px;padding:.25rem .75rem}
+#bm522Resources>summary{min-height:44px;padding:.65rem 0;cursor:pointer;font-weight:700}
+.bm522-resource-content{padding-bottom:.75rem}
+@media(min-width:900px){
+  #bm522NormalMap .bm522-graph{height:clamp(410px,64vh,690px)}
+  #bm522NormalMap #bm522Practice{max-width:78ch}
+}
+
 .bm522-graph{overflow:auto;max-width:100%;height:min(52vh,500px);min-height:200px;border:1px solid #6b9988;border-radius:16px;background:#eff8f2}
 .bm522-board{position:relative}
 .bm522-board>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
@@ -688,6 +698,23 @@ html:not([data-theme=dark]) nav button[aria-selected=true]{background:#164b36;co
 </div><p class="learning-map-return"><button type="button" data-learning-map-return>Back to Learning Map</button></p></section><section id="bm522Map" hidden>
 <div class="card">
 <h2>BM522 Learning Map</h2>
+<div class="bm522-map-toolbar">
+<div><h3 id="bm522Topics" tabindex="-1">BM522 project management topics</h3>
+<p>Select a topic on the map to explore it.</p></div>
+<button type="button" id="bm522FullScreen">Full screen</button>
+</div>
+<dialog id="bm522FullScreenDialog" aria-labelledby="bm522FullScreenTitle">
+<div class="bm522-full-bar"><h2 id="bm522FullScreenTitle">BM522 Learning Map</h2><button type="button" id="bm522ExitFullScreen">× Exit full screen</button></div>
+<div id="bm522FullScreenBody"></div>
+</dialog>
+<div id="bm522NormalMap"><div id="bm522Workspace">
+<div id="bm522Trail" class="bm522-trail" aria-label="Current path"></div>
+<div id="bm522Network" aria-label="Clickable learning map"></div>
+<div id="bm522Practice" aria-live="polite"></div>
+</div></div>
+<details id="bm522Resources">
+<summary>ParkRide guides and IT Lab resources</summary>
+<div class="bm522-resource-content">
 <div class="actions" role="group" aria-label="BM522 guide sections">
 <a class="button" href="./parkride-guide/#about-bm522">About BM522</a>
 <a class="button" href="./parkride-guide/#topics">Learning topics</a>
@@ -730,19 +757,8 @@ html:not([data-theme=dark]) nav button[aria-selected=true]{background:#164b36;co
 
 <button type="button" data-jump="parkRideMap"><span class="button-icon" aria-hidden="true">🚲</span><span>Explore the ParkRide case study</span></button> <a href="#parkRide-scope">Open ParkRide Scope</a>
 <div class="actions"><button type="button" data-jump="publicMethods">Project management methodologies</button><button type="button" data-jump="publicScope">Scope management guide</button><a class="button" href="./parkride-guide/#meet-team">Meet the ParkRide team</a><a class="button" href="./parkride-guide/">BM522 Project Management guide</a></div>
-<h3 id="bm522Topics" tabindex="-1">BM522 project management topics</h3>
-<p>Select a topic. To return to the topic list, select <strong>Back to centre</strong>.</p>
-
-<button type="button" id="bm522FullScreen">Full screen</button>
-<dialog id="bm522FullScreenDialog" aria-labelledby="bm522FullScreenTitle">
-<div class="bm522-full-bar"><h2 id="bm522FullScreenTitle">BM522 Learning Map</h2><button type="button" id="bm522ExitFullScreen">× Exit full screen</button></div>
-<div id="bm522FullScreenBody"></div>
-</dialog>
-<div id="bm522NormalMap"><div id="bm522Workspace">
-<div id="bm522Trail" class="bm522-trail" aria-label="Current path"></div>
-<div id="bm522Network" aria-label="Clickable learning map"></div>
-<div id="bm522Practice" aria-live="polite"></div>
-</div></div>
+</div>
+</details>
 <button type="button" data-jump="overview">Back to main menu</button>
 </div>
 </section><section id="flashcards" hidden><div class="card"><h2>🃏 Visual flashcards</h2><p>Look at the prompt, recall the idea, then reveal the explanation. Original learning cards, not predictions of exam questions.</p><div class="field-grid"><div><label for="flashDeck">Flashcard set</label><select id="flashDeck"><option value="all">All 108 flashcards</option><option value="business">Business management · 36 cards</option><option value="original">Original project practice · 12 cards</option></select><label for="flashTopic">Flashcard topic</label><select id="flashTopic"><option value="all">All topics</option><option value="management">🧭 Management</option><option value="marketing">🎯 Marketing</option><option value="economics">⚖️ Business economics</option><option value="operations">⚙️ Operations</option><option value="strategy">♟️ Business strategy</option><option value="projects">🗂️ Project management</option></select></div><div><label for="flashMode">Cards to study</label><select id="flashMode"><option value="all">All cards</option><option value="again">Cards marked practise again</option></select></div></div><div class="actions"><button type="button" id="flashShuffle"><span class="button-icon" aria-hidden="true">🔀</span><span>Shuffle cards</span></button><button type="button" id="flashReset">↺ Reset learning marks</button></div><p id="flashProgress" role="status"></p><div class="revision-meter"><h3>📈 Flashcard confidence</h3><progress id="flashConfidenceBar" max="100" value="0" aria-label="Flashcards marked understood"></progress><p id="flashConfidenceText" role="status"></p><p>Self-assessment, not a tested exam score. Reveal the answer, then choose I understand or Practise again.</p></div></div><div class="card study-card" id="flashCard"><span class="pill" id="flashTopicLabel"></span><div class="flash-icon" id="flashIcon" aria-hidden="true"></div><h2 id="flashQuestion"></h2><ul id="flashOptions" class="flash-choices"></ul><button type="button" id="flashFlip" aria-expanded="false" aria-controls="flashAnswer"><span class="button-icon" aria-hidden="true">👀</span><span>Reveal answer</span></button><div id="flashAnswer" hidden><p id="flashExplanation"></p><p id="flashWhy"></p><div id="flashDiagram" class="learning-diagram"></div><p><strong>Example:</strong> <span id="flashExample"></span></p><a id="flashSource" target="_blank" rel="noopener noreferrer">Read more online</a></div><div class="actions flash-controls"><button type="button" id="flashAgain"><span class="button-icon" aria-hidden="true">🔁</span><span>Practise again</span></button><button type="button" id="flashKnow"><span class="button-icon" aria-hidden="true">✅</span><span>I understand</span></button></div><div class="actions"><button type="button" id="flashPrev">← Previous</button><button type="button" id="flashNext">Next →</button><button type="button" id="flashRead" data-reader-ui><span class="button-icon" aria-hidden="true">🔊</span><span>Read this card</span></button></div></div><p id="flashNotice" role="status"></p><p>Learning marks are saved on this browser only. All 108 cards, answers and explanations are included in the offline app download. Original explanations accompany the supplied sample questions; official rationale links are optional online reading.</p><p class="learning-map-return"><button type="button" data-learning-map-return>Back to Learning Map</button></p></section><section id="readingLibrary" hidden><div class="card"><h2>📚 Business management reading</h2><p>Six short visual guides are included in the offline app. These are original revision notes with further-reading links, not downloaded LSST textbooks or a complete module syllabus.</p><label for="readingSearch">Find a topic</label><input id="readingSearch" type="search" placeholder="Try marketing, strategy or operations"><p id="readingCount" role="status"></p><button type="button" id="printReading"><span class="button-icon" aria-hidden="true">🖨️</span><span>Print / save these guides as PDF</span></button></div><div class="cards" id="readingGuides"></div><div class="card"><h2>From the LSST Library & Learning Resources Centre</h2><p>Reviewed on 24 November 2026. LSST lists EBSCOhost, Bookboon, The Free Library and Free Management Library. These services need internet and may need your university login. Any offline ebook download is subject to that provider’s terms; the dashboard has not copied their books.</p><ul><li><a href="https://portal.lsst.ac/mod/page/view.php?id=2851" target="_blank" rel="noopener noreferrer">LSST library and learning resources</a></li><li><a href="https://portal.lsst.ac/mod/url/view.php?id=4643" target="_blank" rel="noopener noreferrer">Bookboon through LSST</a></li><li><a href="https://portal.lsst.ac/mod/url/view.php?id=5527" target="_blank" rel="noopener noreferrer">Free Management Library through LSST</a></li><li><a href="https://portal.lsst.ac/mod/url/view.php?id=5528" target="_blank" rel="noopener noreferrer">The Free Library through LSST</a></li></ul><h3>Free textbook downloads for further reading</h3><p>Open the publisher’s page online and choose its PDF download. Save the PDF to Files / Downloads before travelling; it is separate from the app’s six offline guides.</p><ul><li><a href="https://openstax.org/details/books/principles-management" target="_blank" rel="noopener noreferrer">OpenStax: Principles of Management</a></li><li><a href="https://openstax.org/details/books/introduction-business" target="_blank" rel="noopener noreferrer">OpenStax: Introduction to Business</a></li><li><a href="https://openstax.org/details/books/principles-marketing" target="_blank" rel="noopener noreferrer">OpenStax: Principles of Marketing</a></li><li><a href="https://openstax.org/details/books/principles-economics-3e" target="_blank" rel="noopener noreferrer">OpenStax: Principles of Economics 3e</a></li></ul><p>OpenStax content remains subject to the licence shown by its publisher. This dashboard is not an official LSST or OpenStax product.</p></div><p class="learning-map-return"><button type="button" data-learning-map-return>Back to Learning Map</button></p></section><section id="quiz" hidden><div class="card"><h2>🧠 Quiz & exam practice</h2><p>Exercise your understanding with short questions and explanations. Choose a practice area.</p><label for="practiceTrack">Practice area</label><select id="practiceTrack"><option value="prince2">PRINCE2 7 · exam practice</option><option value="guide">Assignment guide · existing practice</option></select></div><div id="prince2Practice"><div class="revision-meter"><h3>📈 Exam practice progress</h3><label for="quizCoverageBar">Question coverage</label><progress id="quizCoverageBar" max="100" value="0"></progress><p id="quizCoverageText"></p><label for="quizAccuracyBar">Accuracy on attempted questions</label><progress id="quizAccuracyBar" max="100" value="0"></progress><p id="quizAccuracyText"></p><p id="quizReadinessText" role="status"></p><p id="quizTopicAdvice"></p><p>Based on your latest checked answer to each question in the selected set. Repeated sample questions can become familiar. This does not assess longer answers or guarantee exam readiness. Progress is saved on this browser only.</p></div><div class="card"><h2>PRINCE2 7 Foundation practice</h2><label for="princeSet">Question set</label><select id="princeSet"><option value="original">Original practice · 12 questions</option></select><p>Use these original practice questions to revise PRINCE2 concepts.</p><p>Sample questions: © PeopleCert International Ltd. Supplied by Florin for revision. Answers checked against the matching official rationales on 24 November 2026. Use the explanation link after each answer to understand all four options.</p><p>Choose the supplied sample paper or the separate original practice set. Each new session mixes both question order and answer positions. Choose a 60-minute countdown or untimed revision. Scores do not predict exam results.</p><div class="field-grid"><div><label for="princeTopic">Topic</label><select id="princeTopic"><option value="All">All topics</option><option>Principles</option><option>People</option><option>Projects</option><option>Business case</option><option>Organizing</option><option>Plans</option><option>Quality</option><option>Risk</option><option>Issues</option><option>Progress</option><option>Processes</option></select></div><div><label for="princeCount">Session length</label><select id="princeCount"><option value="5">Up to 5 questions</option><option value="10">Up to 10 questions</option><option value="all">All questions in topic</option></select></div></div><label for="princeMode">Practice mode</label><select id="princeMode"><option value="timed">⏱️ 60-minute session</option><option value="untimed">📖 Untimed revision</option></select><p>At 60 minutes the session ends and shows your score. Unanswered questions count as missed. The countdown continues while you use another section or tab. Reloading or closing this page ends the session.</p><div class="actions"><button id="princeStart" type="button">▶️ Start shuffled practice</button><button id="princeRetry" type="button" disabled>↻ Retry mistakes</button></div><p id="princeStatus" role="status"></p></div><div class="card" id="princeQuestionCard" hidden><div id="princeTimerPanel" class="quiz-timer" hidden><span>⏱️ Time remaining</span><time id="princeTimer" role="timer" aria-live="off">60:00</time></div><p id="princeTimeNotice" role="status"></p><p id="princeProgress" aria-live="polite"></p><progress id="princeProgressBar" value="0" max="1" aria-label="Questions answered" style="width:100%"></progress><button type="button" id="readingQuestion" data-reader-ui><span class="button-icon" aria-hidden="true">🔊</span><span>Read question & answers</span></button><form id="princeAnswerForm"><fieldset><legend id="princeQuestion"></legend><div id="princeOptions"></div></fieldset><button type="submit" id="princeCheck"><span class="button-icon" aria-hidden="true">🔍</span><span>Check answer</span></button><div id="princeFeedback" role="status"></div><button type="button" id="princeNext" hidden>Next question</button></form></div><div class="card" id="princeSummary" hidden><h3>Practice complete</h3><p id="princeScore"></p><ul id="princeReview"></ul><p>Your most recent practice result is stored on this browser only. No grades are sent to teachers or classmates.</p></div><p><strong>BM522 pictures:</strong> the first cover identifies a 2022/23 reassessment paper. The embedded question pages have not been reliably transcribed. They are not included in this question bank; a text version is needed to add them accurately.</p></details></div><div id="guidePractice" hidden><div class="card"><h2>📋 Assignment guide practice</h2><p>General practice using the assignment guide. This does not check your uploaded homework, award marks or replace your module’s brief.</p><form id="quizForm"><fieldset><legend>1. What should guide your assignment structure?</legend><label class="quiz-choice"><input type="radio" name="quiz1" value="a" required>A previous assignment, regardless of the new task</label><label class="quiz-choice"><input type="radio" name="quiz1" value="b">The current assessment brief, rubric and teacher’s guidance</label></fieldset><fieldset><legend>2. What does applying a theory involve?</legend><label class="quiz-choice"><input type="radio" name="quiz2" value="a" required>Explaining how it helps interpret the case, its effects and the evidence</label><label class="quiz-choice"><input type="radio" name="quiz2" value="b">Only giving its definition</label></fieldset><fieldset><legend>3. What makes a recommendation stronger?</legend><label class="quiz-choice"><input type="radio" name="quiz3" value="a" required>A broad claim that the business should improve</label><label class="quiz-choice"><input type="radio" name="quiz3" value="b">A specific action linked to findings, with a reason and success measure</label></fieldset><fieldset><legend>4. What should you do with an unfamiliar reference?</legend><label class="quiz-choice"><input type="radio" name="quiz4" value="a" required>Find the original source, verify its details and follow the required referencing guide</label><label class="quiz-choice"><input type="radio" name="quiz4" value="b">Assume it exists if its format looks right</label></fieldset><button type="submit"><span class="button-icon" aria-hidden="true">🔍</span><span>Check practice answers</span></button><button type="button" id="quizReset"><span class="button-icon" aria-hidden="true">↻</span><span>Try again</span></button><div id="quizResult" role="status"></div></form></div></div><p class="learning-map-return"><button type="button" data-learning-map-return>Back to Learning Map</button></p></section><dialog id="helpDialog" aria-labelledby="helpTitle"><h2 id="helpTitle"></h2><p id="helpText"></p><button type="button" id="closeHelp">Close help</button></dialog></main>
@@ -1070,6 +1086,17 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
   const normalMap = document.getElementById('bm522NormalMap');
   const enterFullScreen = document.getElementById('bm522FullScreen');
   const exitFullScreen = document.getElementById('bm522ExitFullScreen');
+  const resources = document.getElementById('bm522Resources');
+  function revealLinkedResource() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target && resources.contains(target)) {
+      resources.open = true;
+      requestAnimationFrame(() => target.scrollIntoView());
+    }
+  }
+  window.addEventListener('hashchange', revealLinkedResource);
+  revealLinkedResource();
+
   let pageOffset = 0;
   function showFullScreen() {
     if (fullScreen.open) return;
@@ -1212,11 +1239,11 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
       const firstRow = row;
       if (children.length) children.forEach(child => layout(child, depth + 1));
       else row++;
-      positions.set(name, {x:84 + depth * 164, y:40 + (firstRow + row - 1) * 34});
+      positions.set(name, {x:84 + depth * 164, y:48 + (firstRow + row - 1) * 44});
     }
     layout(root,0);
     board.style.width = (maxDepth + 1) * 164 + 'px';
-    board.style.height = Math.max(80, row * 68 + 12) + 'px';
+    board.style.height = Math.max(96, row * 88 + 8) + 'px';
     let active;
     function line(from, to, cross) {
       const link = document.createElementNS(svgNS, 'path');
