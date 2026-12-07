@@ -109,6 +109,19 @@ html:has(#bm522FullScreenDialog[open]){overflow:hidden}
 }
 .bm522-lesson-nav{display:flex;flex-wrap:wrap;gap:.4rem;margin-block-end:.65rem}
 .bm522-lesson-nav button{min-height:44px}
+#bm522Tree{margin:0 0 .85rem;border:1px solid #6b9988;border-radius:1rem;padding:.45rem .7rem;background:var(--surface)}
+#bm522Tree summary{cursor:pointer;min-height:44px;padding:.55rem .2rem;font-weight:700}
+#bm522Tree h3{margin:.4rem 0}
+#bm522Tree p{margin:.35rem 0}
+.bm522-people-group{border-inline-start:3px solid var(--branch);padding-inline-start:.5rem}
+.bm522-people-list{display:flex;flex-wrap:wrap;gap:.4rem;padding-block:.2rem .6rem}
+#bm522Map .bm522-colour,#bm522FullScreenDialog .bm522-colour{border:2px solid var(--branch);background:var(--tint);color:#172a25}
+#bm522Tree button{min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere;margin:0}
+#bm522Map .bm522-colour[aria-current],#bm522FullScreenDialog .bm522-colour[aria-current],
+#bm522Map .bm522-colour[data-related],#bm522FullScreenDialog .bm522-colour[data-related]{box-shadow:inset 0 0 0 2px #223b32;font-weight:750}
+#bm522NormalMap:has(#bm522Tree[open]) #bm522Network{position:static}
+.bm522-role-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:.7rem}
+
 .bm522-bubble-row{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem}
 .bm522-bubble-row+.bm522-bubble-row::before{content:"";position:absolute;top:-1rem;left:50%;height:1rem;border-inline-start:2px solid #528c74}
 .bm522-bubble-row:not(:first-child)::after{content:"";position:absolute;inset:.45rem 12% auto;border-block-start:2px solid #528c74;z-index:0}
@@ -229,9 +242,6 @@ html:has(#bm522FullScreenDialog[open]){overflow:hidden}
 #bm522Network{max-width:100%;min-width:0}
 .bm522-map-toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.65rem}
 .bm522-map-toolbar h3,.bm522-map-toolbar p{margin:0}
-#bm522Resources{margin:1rem 0;border:1px solid #6b9988;border-radius:12px;padding:.25rem .75rem}
-#bm522Resources>summary{min-height:44px;padding:.65rem 0;cursor:pointer;font-weight:700}
-.bm522-resource-content{padding-bottom:.75rem}
 @media(min-width:900px){
   #bm522NormalMap #bm522Practice{
     min-width:0;
@@ -739,53 +749,6 @@ html:not([data-theme=dark]) nav button[aria-selected=true]{background:#164b36;co
 <div id="bm522Network" aria-label="Clickable learning map"></div>
 <div id="bm522Practice" aria-live="polite"></div>
 </div></div>
-<details id="bm522Resources">
-<summary>ParkRide guides and IT Lab resources</summary>
-<div class="bm522-resource-content">
-<div class="actions" role="group" aria-label="BM522 guide sections">
-<a class="button" href="./parkride-guide/#about-bm522">About BM522</a>
-<a class="button" href="./parkride-guide/#topics">Learning topics</a>
-<a class="button" href="./parkride-guide/#methodologies">Methodologies</a>
-</div>
-<p class="learning-rotate-tip">Please rotate your phone for a wider view.</p>
-<div class="learning-root"><strong>IT Lab 1</strong></div>
-<ul class="learning-branches" aria-label="IT Lab learning branches">
-<li><details><summary>Subjects and lessons</summary><ul><li><a href="#bm522Topics">BM522 project management topics</a></li><li><button type="button" data-jump="parkRideMap">ParkRide case study</button></li><li><a href="#parkride-authority-title">ParkRide authority chart</a></li><li><button type="button" data-jump="publicMethods">Methodologies</button></li><li><button type="button" data-jump="publicScope">Scope Management</button></li><li><a href="#parkRide-scope">Scope practice</a></li><li><a href="./parkride-people/">Meet the ParkRide team</a></li><li><button type="button" data-map-flash="management">Management flashcards</button></li><li><button type="button" data-map-flash="marketing">Marketing flashcards</button></li><li><button type="button" data-map-flash="economics">Business economics flashcards</button></li><li><button type="button" data-map-flash="operations">Operations flashcards</button></li><li><button type="button" data-map-flash="strategy">Business strategy flashcards</button></li><li><button type="button" data-map-flash="projects">Project management flashcards</button></li></ul></details></li>
-<li><details><summary>Practice and games</summary><ul><li><button type="button" data-jump="flashcards">All visual flashcards</button></li><li><button type="button" data-jump="quiz">Practice quiz</button></li><li><button type="button" data-jump="games">Learning games</button></li></ul></details></li>
-<li><details><summary>Resources and assignment tools</summary><ul><li><button type="button" data-jump="readingLibrary">Reading library</button></li><li><button type="button" data-jump="smartSearch">Smart Search</button></li><li><button type="button" data-jump="blueprint">Assignment blueprint</button></li><li><button type="button" data-jump="review">Digital reviewer</button></li></ul></details></li>
-<li><details><summary>App and support</summary><ul><li><button type="button" data-jump="overview">Home</button></li><li><button type="button" data-jump="offlineApp">App and offline</button></li><li><button type="button" data-jump="settings">Settings</button></li><li><button type="button" data-jump="help">Help</button></li></ul></details></li>
-</ul>
-
-<section class="parkride-authority" aria-labelledby="parkride-authority-title">
-<h3 id="parkride-authority-title">ParkRide authority map</h3>
-<p>Read from top to bottom. Each level shows who can make decisions and who carries them out.</p>
-<div class="authority-chart">
-<div class="authority-node authority-board">
-  <strong>Project Board</strong>
-  <span>Directs ParkRide and decides on escalated issues within its authority.</span>
-</div>
-<ul class="authority-fork" aria-label="Project Board members">
-  <li class="authority-node"><strong>Council Executive</strong><span>Chairs the Board and owns the Business Case.</span></li>
-  <li class="authority-node"><strong>Senior User</strong><span>Represents riders and expected benefits.</span></li>
-  <li class="authority-node"><strong>Senior Supplier</strong><span>Represents the teams and resources needed to deliver.</span></li>
-</ul>
-<div class="authority-connector"><span>The Board delegates day-to-day management</span></div>
-<div class="authority-node authority-manager">
-  <strong>Priya Shah · Project Manager</strong>
-  <span>Coordinates the teams and escalates forecasts beyond agreed limits.</span>
-</div>
-<ul class="authority-fork" aria-label="Delivery leads coordinated by Priya">
-  <li class="authority-node"><strong>Tom · Installation</strong><span>Leads station installation and equipment checks.</span></li>
-  <li class="authority-node"><strong>Aisha · App delivery</strong><span>Leads app development and testing.</span></li>
-</ul>
-</div>
-<p><a href="#parkRide-people">Explore ParkRide roles</a></p>
-</section>
-
-<button type="button" data-jump="parkRideMap"><span class="button-icon" aria-hidden="true">🚲</span><span>Explore the ParkRide case study</span></button> <a href="#parkRide-scope">Open ParkRide Scope</a>
-<div class="actions"><button type="button" data-jump="publicMethods">Project management methodologies</button><button type="button" data-jump="publicScope">Scope management guide</button><a class="button" href="./parkride-guide/#meet-team">Meet the ParkRide team</a><a class="button" href="./parkride-guide/">BM522 Project Management guide</a></div>
-</div>
-</details>
 <button type="button" data-jump="overview">Back to main menu</button>
 </div>
 </section><section id="flashcards" hidden><div class="card"><h2>🃏 Visual flashcards</h2><p>Look at the prompt, recall the idea, then reveal the explanation. Original learning cards, not predictions of exam questions.</p><div class="field-grid"><div><label for="flashDeck">Flashcard set</label><select id="flashDeck"><option value="all">All 108 flashcards</option><option value="business">Business management · 36 cards</option><option value="original">Original project practice · 12 cards</option></select><label for="flashTopic">Flashcard topic</label><select id="flashTopic"><option value="all">All topics</option><option value="management">🧭 Management</option><option value="marketing">🎯 Marketing</option><option value="economics">⚖️ Business economics</option><option value="operations">⚙️ Operations</option><option value="strategy">♟️ Business strategy</option><option value="projects">🗂️ Project management</option></select></div><div><label for="flashMode">Cards to study</label><select id="flashMode"><option value="all">All cards</option><option value="again">Cards marked practise again</option></select></div></div><div class="actions"><button type="button" id="flashShuffle"><span class="button-icon" aria-hidden="true">🔀</span><span>Shuffle cards</span></button><button type="button" id="flashReset">↺ Reset learning marks</button></div><p id="flashProgress" role="status"></p><div class="revision-meter"><h3>📈 Flashcard confidence</h3><progress id="flashConfidenceBar" max="100" value="0" aria-label="Flashcards marked understood"></progress><p id="flashConfidenceText" role="status"></p><p>Self-assessment, not a tested exam score. Reveal the answer, then choose I understand or Practise again.</p></div></div><div class="card study-card" id="flashCard"><span class="pill" id="flashTopicLabel"></span><div class="flash-icon" id="flashIcon" aria-hidden="true"></div><h2 id="flashQuestion"></h2><ul id="flashOptions" class="flash-choices"></ul><button type="button" id="flashFlip" aria-expanded="false" aria-controls="flashAnswer"><span class="button-icon" aria-hidden="true">👀</span><span>Reveal answer</span></button><div id="flashAnswer" hidden><p id="flashExplanation"></p><p id="flashWhy"></p><div id="flashDiagram" class="learning-diagram"></div><p><strong>Example:</strong> <span id="flashExample"></span></p><a id="flashSource" target="_blank" rel="noopener noreferrer">Read more online</a></div><div class="actions flash-controls"><button type="button" id="flashAgain"><span class="button-icon" aria-hidden="true">🔁</span><span>Practise again</span></button><button type="button" id="flashKnow"><span class="button-icon" aria-hidden="true">✅</span><span>I understand</span></button></div><div class="actions"><button type="button" id="flashPrev">← Previous</button><button type="button" id="flashNext">Next →</button><button type="button" id="flashRead" data-reader-ui><span class="button-icon" aria-hidden="true">🔊</span><span>Read this card</span></button></div></div><p id="flashNotice" role="status"></p><p>Learning marks are saved on this browser only. All 108 cards, answers and explanations are included in the offline app download. Original explanations accompany the supplied sample questions; official rationale links are optional online reading.</p><p class="learning-map-return"><button type="button" data-learning-map-return>Back to Learning Map</button></p></section><section id="readingLibrary" hidden><div class="card"><h2>📚 Business management reading</h2><p>Six short visual guides are included in the offline app. These are original revision notes with further-reading links, not downloaded LSST textbooks or a complete module syllabus.</p><label for="readingSearch">Find a topic</label><input id="readingSearch" type="search" placeholder="Try marketing, strategy or operations"><p id="readingCount" role="status"></p><button type="button" id="printReading"><span class="button-icon" aria-hidden="true">🖨️</span><span>Print / save these guides as PDF</span></button></div><div class="cards" id="readingGuides"></div><div class="card"><h2>From the LSST Library & Learning Resources Centre</h2><p>Reviewed on 24 November 2026. LSST lists EBSCOhost, Bookboon, The Free Library and Free Management Library. These services need internet and may need your university login. Any offline ebook download is subject to that provider’s terms; the dashboard has not copied their books.</p><ul><li><a href="https://portal.lsst.ac/mod/page/view.php?id=2851" target="_blank" rel="noopener noreferrer">LSST library and learning resources</a></li><li><a href="https://portal.lsst.ac/mod/url/view.php?id=4643" target="_blank" rel="noopener noreferrer">Bookboon through LSST</a></li><li><a href="https://portal.lsst.ac/mod/url/view.php?id=5527" target="_blank" rel="noopener noreferrer">Free Management Library through LSST</a></li><li><a href="https://portal.lsst.ac/mod/url/view.php?id=5528" target="_blank" rel="noopener noreferrer">The Free Library through LSST</a></li></ul><h3>Free textbook downloads for further reading</h3><p>Open the publisher’s page online and choose its PDF download. Save the PDF to Files / Downloads before travelling; it is separate from the app’s six offline guides.</p><ul><li><a href="https://openstax.org/details/books/principles-management" target="_blank" rel="noopener noreferrer">OpenStax: Principles of Management</a></li><li><a href="https://openstax.org/details/books/introduction-business" target="_blank" rel="noopener noreferrer">OpenStax: Introduction to Business</a></li><li><a href="https://openstax.org/details/books/principles-marketing" target="_blank" rel="noopener noreferrer">OpenStax: Principles of Marketing</a></li><li><a href="https://openstax.org/details/books/principles-economics-3e" target="_blank" rel="noopener noreferrer">OpenStax: Principles of Economics 3e</a></li></ul><p>OpenStax content remains subject to the licence shown by its publisher. This dashboard is not an official LSST or OpenStax product.</p></div><p class="learning-map-return"><button type="button" data-learning-map-return>Back to Learning Map</button></p></section><section id="quiz" hidden><div class="card"><h2>🧠 Quiz & exam practice</h2><p>Exercise your understanding with short questions and explanations. Choose a practice area.</p><label for="practiceTrack">Practice area</label><select id="practiceTrack"><option value="prince2">PRINCE2 7 · exam practice</option><option value="guide">Assignment guide · existing practice</option></select></div><div id="prince2Practice"><div class="revision-meter"><h3>📈 Exam practice progress</h3><label for="quizCoverageBar">Question coverage</label><progress id="quizCoverageBar" max="100" value="0"></progress><p id="quizCoverageText"></p><label for="quizAccuracyBar">Accuracy on attempted questions</label><progress id="quizAccuracyBar" max="100" value="0"></progress><p id="quizAccuracyText"></p><p id="quizReadinessText" role="status"></p><p id="quizTopicAdvice"></p><p>Based on your latest checked answer to each question in the selected set. Repeated sample questions can become familiar. This does not assess longer answers or guarantee exam readiness. Progress is saved on this browser only.</p></div><div class="card"><h2>PRINCE2 7 Foundation practice</h2><label for="princeSet">Question set</label><select id="princeSet"><option value="original">Original practice · 12 questions</option></select><p>Use these original practice questions to revise PRINCE2 concepts.</p><p>Sample questions: © PeopleCert International Ltd. Supplied by Florin for revision. Answers checked against the matching official rationales on 24 November 2026. Use the explanation link after each answer to understand all four options.</p><p>Choose the supplied sample paper or the separate original practice set. Each new session mixes both question order and answer positions. Choose a 60-minute countdown or untimed revision. Scores do not predict exam results.</p><div class="field-grid"><div><label for="princeTopic">Topic</label><select id="princeTopic"><option value="All">All topics</option><option>Principles</option><option>People</option><option>Projects</option><option>Business case</option><option>Organizing</option><option>Plans</option><option>Quality</option><option>Risk</option><option>Issues</option><option>Progress</option><option>Processes</option></select></div><div><label for="princeCount">Session length</label><select id="princeCount"><option value="5">Up to 5 questions</option><option value="10">Up to 10 questions</option><option value="all">All questions in topic</option></select></div></div><label for="princeMode">Practice mode</label><select id="princeMode"><option value="timed">⏱️ 60-minute session</option><option value="untimed">📖 Untimed revision</option></select><p>At 60 minutes the session ends and shows your score. Unanswered questions count as missed. The countdown continues while you use another section or tab. Reloading or closing this page ends the session.</p><div class="actions"><button id="princeStart" type="button">▶️ Start shuffled practice</button><button id="princeRetry" type="button" disabled>↻ Retry mistakes</button></div><p id="princeStatus" role="status"></p></div><div class="card" id="princeQuestionCard" hidden><div id="princeTimerPanel" class="quiz-timer" hidden><span>⏱️ Time remaining</span><time id="princeTimer" role="timer" aria-live="off">60:00</time></div><p id="princeTimeNotice" role="status"></p><p id="princeProgress" aria-live="polite"></p><progress id="princeProgressBar" value="0" max="1" aria-label="Questions answered" style="width:100%"></progress><button type="button" id="readingQuestion" data-reader-ui><span class="button-icon" aria-hidden="true">🔊</span><span>Read question & answers</span></button><form id="princeAnswerForm"><fieldset><legend id="princeQuestion"></legend><div id="princeOptions"></div></fieldset><button type="submit" id="princeCheck"><span class="button-icon" aria-hidden="true">🔍</span><span>Check answer</span></button><div id="princeFeedback" role="status"></div><button type="button" id="princeNext" hidden>Next question</button></form></div><div class="card" id="princeSummary" hidden><h3>Practice complete</h3><p id="princeScore"></p><ul id="princeReview"></ul><p>Your most recent practice result is stored on this browser only. No grades are sent to teachers or classmates.</p></div><p><strong>BM522 pictures:</strong> the first cover identifies a 2022/23 reassessment paper. The embedded question pages have not been reliably transcribed. They are not included in this question bank; a text version is needed to add them accurately.</p></details></div><div id="guidePractice" hidden><div class="card"><h2>📋 Assignment guide practice</h2><p>General practice using the assignment guide. This does not check your uploaded homework, award marks or replace your module’s brief.</p><form id="quizForm"><fieldset><legend>1. What should guide your assignment structure?</legend><label class="quiz-choice"><input type="radio" name="quiz1" value="a" required>A previous assignment, regardless of the new task</label><label class="quiz-choice"><input type="radio" name="quiz1" value="b">The current assessment brief, rubric and teacher’s guidance</label></fieldset><fieldset><legend>2. What does applying a theory involve?</legend><label class="quiz-choice"><input type="radio" name="quiz2" value="a" required>Explaining how it helps interpret the case, its effects and the evidence</label><label class="quiz-choice"><input type="radio" name="quiz2" value="b">Only giving its definition</label></fieldset><fieldset><legend>3. What makes a recommendation stronger?</legend><label class="quiz-choice"><input type="radio" name="quiz3" value="a" required>A broad claim that the business should improve</label><label class="quiz-choice"><input type="radio" name="quiz3" value="b">A specific action linked to findings, with a reason and success measure</label></fieldset><fieldset><legend>4. What should you do with an unfamiliar reference?</legend><label class="quiz-choice"><input type="radio" name="quiz4" value="a" required>Find the original source, verify its details and follow the required referencing guide</label><label class="quiz-choice"><input type="radio" name="quiz4" value="b">Assume it exists if its format looks right</label></fieldset><button type="submit"><span class="button-icon" aria-hidden="true">🔍</span><span>Check practice answers</span></button><button type="button" id="quizReset"><span class="button-icon" aria-hidden="true">↻</span><span>Try again</span></button><div id="quizResult" role="status"></div></form></div></div><p class="learning-map-return"><button type="button" data-learning-map-return>Back to Learning Map</button></p></section><dialog id="helpDialog" aria-labelledby="helpTitle"><h2 id="helpTitle"></h2><p id="helpText"></p><button type="button" id="closeHelp">Close help</button></dialog></main>
@@ -1113,17 +1076,6 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
   const normalMap = document.getElementById('bm522NormalMap');
   const enterFullScreen = document.getElementById('bm522FullScreen');
   const exitFullScreen = document.getElementById('bm522ExitFullScreen');
-  const resources = document.getElementById('bm522Resources');
-  function revealLinkedResource() {
-    const target = document.getElementById(location.hash.slice(1));
-    if (target && resources.contains(target)) {
-      resources.open = true;
-      requestAnimationFrame(() => target.scrollIntoView());
-    }
-  }
-  window.addEventListener('hashchange', revealLinkedResource);
-  revealLinkedResource();
-
   let pageOffset = 0;
   function showFullScreen() {
     if (fullScreen.open) return;
@@ -1226,6 +1178,7 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
           if (branches[child]) expanded.add(child);
           draw(child,true);
         }));
+        colourTopic(item.firstElementChild, child);
         if (child === topic) item.firstElementChild.setAttribute('aria-current', 'true');
         childList.append(item);
       });
@@ -1244,6 +1197,7 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
       names.forEach(name => {
         const label = name === 'Methodologies and Approaches' ? 'Methodologies' : displayName(name);
         const node = button(label, () => draw(name, true));
+        colourTopic(node, name);
         if (name === topic) {
           node.setAttribute('aria-current','true');
           activeBubble = node;
@@ -1257,7 +1211,8 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
       appendBubbleRow(siblings, step);
     });
     appendBubbleRow(branches[topic] || [], null);
-    network.append(mobileBranch, graph, bubbleMap);
+    tree.querySelector('[aria-current]')?.removeAttribute('aria-current');
+    network.append(tree, mobileBranch, graph, bubbleMap);
     const positions = new Map();
     let row = 0;
     let maxDepth = 0;
@@ -1297,6 +1252,7 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
         }
         draw(name,true);
       });
+      colourTopic(node, name);
       node.style.left = x + 'px';
       node.style.top = y + 'px';
       if (branches[name]) node.setAttribute('aria-expanded',String(expanded.has(name)));
@@ -1364,6 +1320,9 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
     if (next) lessonNav.append(button('Next lesson', () => follow(next)));
     if (lessonNav.childElementCount) practice.prepend(lessonNav);
     practice.append(actions);
+    if (topic === root) practice.append(makeLink('BM522 module guide', './parkride-guide/#about-bm522'));
+    if (path.includes('Scope Management')) practice.append(makeLink('ParkRide scope example', '#parkRide-scope'));
+    if (path.includes('Methodologies and Approaches')) practice.append(makeLink('Methodologies guide', './parkride-guide/#methodologies'));
     if (focus && activeBubble && (fullScreen.open || window.matchMedia('(min-width: 701px)').matches)) {
       activeBubble.focus({preventScroll:true});
       if (!fullScreen.open && window.matchMedia('(min-width: 900px)').matches && practice.getBoundingClientRect().top < 0) {
@@ -1499,6 +1458,97 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
     if (new URLSearchParams(location.search).get('map') === 'full') showFullScreen();
   }
   window.addEventListener('hashchange',syncStudyRoute);
+
+  const parkRideGroups = [["Company and Project Board",[["ceo","CEO","VeloTech company leadership"],["cfo","CFO","VeloTech finance leadership"],["project-board","Project Board","Directs the ParkRide project"],["council-executive","Council Executive","Project sponsor and Board chair"],["senior-user","Senior User","Represents riders on the Project Board"],["senior-supplier","Senior Supplier","Represents VeloTech on the Project Board"],["project-assurance","Project Assurance","Checks project controls"],["change-authority","Change Authority","Decides delegated changes"]],["Project Governance","A proposed change could exceed the agreed cost limit.","Refer the forecast to the person or board with authority to decide.","Approve it immediately because the request is urgent."]],["Project management and support",[["priya-shah","Priya Shah","Project Manager"],["team-manager","Team Manager","Coordinates assigned work"],["project-support","Project Support","Maintains project plans and records"],["hr-and-business-support","HR and business support","HR, finance, procurement, IT and marketing"],["risk-owner-and-actionee","Risk owner and actionee","Own risks and carry out responses"]],["Risk Management","A supplier warns that docking equipment might arrive late.","Record the risk, agree an owner and plan a response.","Wait until installation is already late."]],["Stations, design and quality",[["tom","Tom","Installation lead"],["engineers-and-installation-specialists","Engineers and installation specialists","Install and check station equipment"],["alex","Alex","Design lead"],["jo","Jo","Safety and access adviser"],["producer-reviewer-and-approver","Producer, reviewer and approver","Build, review and approve deliverables"],["nadia","Nadia","Quality and improvement lead"],["imani","Imani","Quality analyst and tester"]],["Quality Management","A pilot station fails an accessibility check.","Record the result, fix the issue and repeat the agreed check.","Sign it off because the other checks passed."]],["App delivery",[["aisha","Aisha","App delivery lead"],["developers-and-testers","Developers and testers","Build and test the ParkRide app"],["sam","Sam","Product Owner"],["daniel","Daniel","Scrum Master"],["leah","Leah","User researcher"]],["Scope Management","A week before launch, the council requests live bike tracking. It is outside the agreed scope.","Log the request and assess its impact before seeking approval.","Start building it immediately."]],["Operations and service",[["operations-manager","Operations Manager","Coordinates day-to-day service operations"],["morgan","Morgan","Service Manager (Operations)"],["robin","Robin","Maintenance lead and site supervisor"],["casey","Casey","Service support lead"],["benefit-owner","Benefit owner","Tracks benefits after launch"],["ellie","Ellie","Pilot site attendant"],["reece","Reece","Pilot site attendant"]],["Scheduling","The pilot opens Friday, but the stations have yet to pass their checks.","Check the dependencies and agree a revised plan before opening.","Open on Friday regardless of which checks are complete."]],["Riders and community",[["customers-and-users","Customers and users","Commission and use the service"],["mia","Mia","Pilot rider and customer"],["community-and-regulators","Community and regulators","Represent community and regulatory interests"]],["Stakeholder Management","Pilot riders report that a station is difficult to reach.","Gather their feedback and share it with the project team.","Wait until the pilot ends before raising it."]]];
+  const colours = [
+    ['#19736a','#d1f5ec'], ['#6643ac','#eee4ff'], ['#9c5415','#ffebcb'],
+    ['#215ba0','#ddeeff'], ['#a53563','#ffe2ed'], ['#527514','#edf6cc'],
+    ['#a14523','#ffe3d6'], ['#365d8c','#e3edf9'], ['#7e4619','#f6e6d5'],
+    ['#776019','#fff2bc']
+  ];
+  function colourNode(node, index) {
+    const [branch, tint] = colours[index];
+    node.classList.add('bm522-colour');
+    node.style.setProperty('--branch', branch);
+    node.style.setProperty('--tint', tint);
+  }
+  function colourTopic(node, name) {
+    const index = branches[root].indexOf(findPath(name)[1]);
+    if (index >= 0) colourNode(node, index);
+    node.dataset.bm522Topic = name;
+  }
+  function makeLink(label, href) {
+    const link = document.createElement('a');
+    link.textContent = label;
+    link.href = href;
+    return link;
+  }
+  const tree = document.createElement('details');
+  tree.id = 'bm522Tree';
+  const treeSummary = document.createElement('summary');
+  treeSummary.id = 'parkride-authority-title';
+  treeSummary.textContent = '↑ ParkRide example · People and decisions';
+  const company = document.createElement('h3');
+  company.textContent = 'VeloTech and the ParkRide team';
+  tree.append(treeSummary, company, makeLink('ParkRide case study guide', './parkride-guide/'));
+  function showRole(person, scenario, roleButton) {
+    const [id, name, role] = person;
+    const roleScenarios = {
+      'priya-shah': ['Project Governance', 'Live bike tracking would push the launch beyond the agreed deadline.', 'Escalate the forecast to the Project Board with options and a recommendation.', 'Move the launch date without consulting the Board.'],
+      tom: ['Scheduling', 'The docking equipment has arrived, but the site safety check is still outstanding.', 'Check the dependencies and agree when installation can safely begin.', 'Install the equipment now to save time.'],
+      aisha: ['Scope Management', 'A week before launch, the council requests live bike tracking. It is outside the agreed scope.', 'Ask Priya to log the request and assess its impact before seeking approval.', 'Add live tracking to the next build because the council asked.']
+    };
+    const [topic, situation, correct, distractor] = roleScenarios[id] || scenario;
+    tree.querySelector('[aria-current]')?.removeAttribute('aria-current');
+    roleButton.setAttribute('aria-current','true');
+    network.querySelectorAll('[data-bm522-topic]').forEach(node => {
+      node.toggleAttribute('data-related', node.dataset.bm522Topic === topic);
+    });
+    const heading = document.createElement('h3');
+    heading.tabIndex = -1;
+    heading.textContent = name + ' · ' + role;
+    const question = document.createElement('p');
+    question.textContent = situation + ' What should ' + name + ' do or recommend first?';
+    const choices = document.createElement('div');
+    choices.className = 'bm522-role-actions';
+    const feedback = document.createElement('p');
+    feedback.setAttribute('role','status');
+    const answers = [[correct,true],[distractor,false]];
+    if (id.length % 2) answers.reverse();
+    answers.forEach(([label, right]) => choices.append(button(label, () => {
+      feedback.textContent = right
+        ? 'Correct. Remember: ' + correct + ' This applies ' + topic.toLowerCase() + '.'
+        : 'Try again. Think about how this role applies ' + topic.toLowerCase() + '.';
+    })));
+    const links = document.createElement('div');
+    links.className = 'bm522-role-actions';
+    links.append(button('Explore the root · ' + topic, () => {
+      tree.open = false;
+      draw(topic, true);
+      const topicButton = [...network.querySelectorAll('[data-bm522-topic]')]
+        .find(node => node.dataset.bm522Topic === topic && node.getClientRects().length);
+      topicButton?.scrollIntoView({block:'nearest'});
+    }), makeLink('Full role profile', './parkride-guide/?person=' + id + '#meet-team'));
+    practice.replaceChildren(heading, question, choices, feedback, links);
+    heading.focus();
+  }
+  parkRideGroups.forEach(([name, people, scenario], index) => {
+    const group = document.createElement('details');
+    group.className = 'bm522-people-group';
+    group.style.setProperty('--branch', colours[index][0]);
+    group.name = 'bm522-parkride-groups';
+    const summary = document.createElement('summary');
+    summary.textContent = name;
+    const list = document.createElement('div');
+    list.className = 'bm522-people-list';
+    people.forEach((person, personIndex) => {
+      const roleButton = button(person[1], () => showRole(person, scenario, roleButton));
+      colourNode(roleButton, (index + personIndex) % colours.length);
+      list.append(roleButton);
+    });
+    group.append(summary, list);
+    tree.append(group);
+  });
   draw(root);
   if (location.hash === '#bm522Map') document.querySelector('[data-tab="bm522Map"]').click();
 })();
