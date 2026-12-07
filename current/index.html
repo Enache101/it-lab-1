@@ -121,7 +121,7 @@ html:has(#bm522FullScreenDialog[open]){overflow:hidden}
 #bm522Map .bm522-colour[data-related],#bm522FullScreenDialog .bm522-colour[data-related]{box-shadow:inset 0 0 0 2px #223b32;font-weight:750}
 #bm522NormalMap:has(#bm522Tree[open]) #bm522Network{position:static}
 .bm522-role-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:.7rem}
-.bm522-column-title{display:none}
+.bm522-column-title,.bm522-relationship{display:none}
 .bm522-scope-lesson details{margin:.4rem 0;border:1px solid #6b9988;border-radius:.65rem;padding:.25rem .65rem}
 .bm522-scope-lesson summary{cursor:pointer;font-weight:700;padding:.45rem 0}
 .bm522-scope-lesson ul{padding-inline-start:1.2rem}
@@ -129,7 +129,7 @@ html:has(#bm522FullScreenDialog[open]){overflow:hidden}
   #bm522NormalMap #bm522Workspace,#bm522FullScreenDialog #bm522Workspace{
     display:grid;
     grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1.2fr);
-    grid-template-areas:"trail trail trail" "topics lesson people";
+    grid-template-areas:"trail trail trail" "relationship relationship relationship" "topics lesson people";
     gap:.65rem 1rem;
     align-items:start;
   }
@@ -147,12 +147,19 @@ html:has(#bm522FullScreenDialog[open]){overflow:hidden}
   #bm522Workspace #bm522Practice{grid-area:lesson;position:relative}
   #bm522Workspace .bm522-root-topics{grid-template-columns:minmax(0,1fr)}
   #bm522Workspace .bm522-column-title{display:block;margin:0;font-size:1rem}
-  #bm522Workspace[data-case-topic] #bm522Practice::before,
-  #bm522Workspace[data-case-topic] #bm522Practice::after{
-    content:"";position:absolute;top:2.15rem;width:1rem;border-top:2px solid #b56a04;
+  #bm522Workspace .bm522-relationship{
+    grid-area:relationship;display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1.2fr);
+    gap:1rem;align-items:center;
   }
-  #bm522Workspace[data-case-topic] #bm522Practice::before{right:100%}
-  #bm522Workspace[data-case-topic] #bm522Practice::after{left:100%}
+  .bm522-relationship>button{
+    position:relative;min-width:0;min-height:44px;margin:0;
+    white-space:normal;overflow-wrap:anywhere;
+  }
+  .bm522-relationship>button:not(:last-child)::after{
+    content:"";position:absolute;top:50%;left:100%;width:calc(1rem + 2px);
+    border-top:2px solid var(--branch);pointer-events:none;
+  }
 }
 
 .bm522-tree-map{display:grid;justify-items:stretch;isolation:isolate;border:1px solid #6b9988;border-radius:1rem;overflow:hidden;background:#e8f5e9}
@@ -1287,8 +1294,6 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
     highlightRoleTopic();
     const title = document.createElement('h3');
     title.textContent = topic === 'Scope Management' ? 'BM522 · Scope Management' : detailNodes.get(topic)?.heading || topic;
-    if (path.includes('Scope Management')) workspace.dataset.caseTopic = 'Scope Management';
-    else delete workspace.dataset.caseTopic;
     practice.append(title);
     function paragraph(value) {
       const element = document.createElement('p');
@@ -1355,6 +1360,7 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
       tree.querySelectorAll('[data-related]').forEach(node => node.removeAttribute('data-related'));
       example.setAttribute('data-related', '');
     }
+    if (example) showRelationship(linkedTopic, example);
     if (example) practice.append(button('Try it with ParkRide · ' + example.textContent, () => {
       tree.open = true;
       example.closest('details').open = true;
@@ -1539,6 +1545,30 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
       node.toggleAttribute('data-related', node.dataset.bm522Topic === selectedRoleTopic);
     });
   }
+  function showRelationship(topic, roleButton) {
+    const diagram = document.createElement('div');
+    diagram.className = 'bm522-relationship';
+    diagram.setAttribute('role', 'group');
+    diagram.setAttribute('aria-label', 'Related theory, lesson and ParkRide role');
+    const nodes = [
+      button(displayName(topic), () => draw(topic, true)),
+      button('BM522 · Lesson', () => {
+        const heading = practice.querySelector('h3');
+        heading.tabIndex = -1;
+        heading.focus();
+      }),
+      button('ParkRide · ' + roleButton.textContent, () => {
+        tree.open = true;
+        roleButton.closest('details').open = true;
+        roleButton.click();
+      })
+    ];
+    const index = branches[root].indexOf(topic);
+    nodes.forEach(node => colourNode(node, index));
+    diagram.append(...nodes);
+    network.querySelector('.bm522-relationship')?.remove();
+    network.prepend(diagram);
+  }
   function showRole(person, scenario, roleButton) {
     const [id, name, role] = person;
     const [topic, situation, correct, distractor] = roleScenarios[id] || scenario;
@@ -1546,8 +1576,8 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
     tree.querySelectorAll('[data-related]').forEach(node => node.removeAttribute('data-related'));
     roleButton.setAttribute('aria-current','true');
     selectedRoleTopic = topic;
-    workspace.dataset.caseTopic = topic;
     highlightRoleTopic();
+    showRelationship(topic, roleButton);
     const heading = document.createElement('h3');
     heading.tabIndex = -1;
     heading.textContent = name + ' · ' + role;
