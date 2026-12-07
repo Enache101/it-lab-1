@@ -89,11 +89,26 @@ html:has(#bm522FullScreenDialog[open]){overflow:hidden}
 #bm522FullScreenDialog .bm522-mobile{display:none}
 #bm522FullScreenDialog .bm522-bubble-map{display:grid}
 .bm522-bubble-map{gap:1rem;padding:1rem .55rem;border:1px solid #71a693;border-radius:1rem;background:#e3f1e9}
-@media(min-width:900px){
+@media(min-width:701px){
   #bm522NormalMap .bm522-graph{display:none}
-  #bm522NormalMap .bm522-bubble-map{display:grid;padding:1.5rem 1rem}
-  #bm522NormalMap .bm522-bubble-row{gap:.5rem}
+  #bm522NormalMap .bm522-bubble-map{display:grid;padding:.85rem .75rem}
 }
+@media(min-width:900px){
+  #bm522NormalMap #bm522Workspace{
+    display:grid;
+    grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+    gap:.75rem 1.25rem;
+    align-items:start;
+  }
+  #bm522NormalMap #bm522Trail{grid-column:1/-1;margin:.65rem 0 0}
+  #bm522NormalMap .bm522-bubble-row[data-ancestor]{display:none}
+  #bm522NormalMap .bm522-bubble-row:not(:first-child)::before{display:none}
+}
+@media(min-width:900px) and (min-height:650px){
+  #bm522NormalMap #bm522Network{position:sticky;top:1rem}
+}
+.bm522-lesson-nav{display:flex;flex-wrap:wrap;gap:.4rem;margin-block-end:.65rem}
+.bm522-lesson-nav button{min-height:44px}
 .bm522-bubble-row{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem}
 .bm522-bubble-row+.bm522-bubble-row::before{content:"";position:absolute;top:-1rem;left:50%;height:1rem;border-inline-start:2px solid #528c74}
 .bm522-bubble-row:not(:first-child)::after{content:"";position:absolute;inset:.45rem 12% auto;border-block-start:2px solid #528c74;z-index:0}
@@ -218,7 +233,14 @@ html:has(#bm522FullScreenDialog[open]){overflow:hidden}
 #bm522Resources>summary{min-height:44px;padding:.65rem 0;cursor:pointer;font-weight:700}
 .bm522-resource-content{padding-bottom:.75rem}
 @media(min-width:900px){
-  #bm522NormalMap #bm522Practice{max-width:78ch}
+  #bm522NormalMap #bm522Practice{
+    min-width:0;
+    margin:0;
+    border:1px solid #71a693;
+    border-radius:1rem;
+    padding:.75rem 1rem;
+    background:var(--surface);
+  }
 }
 
 .bm522-graph{overflow:auto;max-width:100%;height:min(52vh,500px);min-height:200px;border:1px solid #6b9988;border-radius:16px;background:#eff8f2}
@@ -1218,6 +1240,7 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
       if (!names.length) return;
       const row = document.createElement('div');
       row.className = 'bm522-bubble-row';
+      if (step && step !== topic) row.dataset.ancestor = '';
       names.forEach(name => {
         const label = name === 'Methodologies and Approaches' ? 'Methodologies' : displayName(name);
         const node = button(label, () => draw(name, true));
@@ -1331,11 +1354,21 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
       actions.append(button('Open full lesson · ' + lessonName, () => openFullLesson(lessonName, topic, selectedDetail)));
     }
     if (parent.has(topic)) actions.append(button('Back to ' + displayName(parent.get(topic)), () => draw(parent.get(topic), true)));
-    const next = topicOrder[topicOrder.indexOf(topic)+1];
-    if (next) actions.append(button('Next lesson', () => follow(next)));
+    const topicIndex = topicOrder.indexOf(topic);
+    const lessonNav = document.createElement('nav');
+    lessonNav.className = 'bm522-lesson-nav';
+    lessonNav.setAttribute('aria-label', 'Lesson navigation');
+    const previous = topicOrder[topicIndex - 1];
+    const next = topicOrder[topicIndex + 1];
+    if (previous) lessonNav.append(button('Previous lesson', () => follow(previous)));
+    if (next) lessonNav.append(button('Next lesson', () => follow(next)));
+    if (lessonNav.childElementCount) practice.prepend(lessonNav);
     practice.append(actions);
-    if (focus && activeBubble && (fullScreen.open || window.matchMedia('(min-width: 900px)').matches)) {
+    if (focus && activeBubble && (fullScreen.open || window.matchMedia('(min-width: 701px)').matches)) {
       activeBubble.focus({preventScroll:true});
+      if (!fullScreen.open && window.matchMedia('(min-width: 900px)').matches && practice.getBoundingClientRect().top < 0) {
+        practice.scrollIntoView({block:'start'});
+      }
     } else if (focus && window.matchMedia('(max-width: 700px)').matches) {
       mobileHeading.focus();
     } else if (focus && active) {
