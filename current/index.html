@@ -121,6 +121,40 @@ html:has(#bm522FullScreenDialog[open]){overflow:hidden}
 #bm522Map .bm522-colour[data-related],#bm522FullScreenDialog .bm522-colour[data-related]{box-shadow:inset 0 0 0 2px #223b32;font-weight:750}
 #bm522NormalMap:has(#bm522Tree[open]) #bm522Network{position:static}
 .bm522-role-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:.7rem}
+.bm522-column-title{display:none}
+.bm522-scope-lesson details{margin:.4rem 0;border:1px solid #6b9988;border-radius:.65rem;padding:.25rem .65rem}
+.bm522-scope-lesson summary{cursor:pointer;font-weight:700;padding:.45rem 0}
+.bm522-scope-lesson ul{padding-inline-start:1.2rem}
+@media(min-width:1000px){
+  #bm522NormalMap #bm522Workspace,#bm522FullScreenDialog #bm522Workspace{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1.2fr);
+    grid-template-areas:"trail trail trail" "topics lesson people";
+    gap:.65rem 1rem;
+    align-items:start;
+  }
+  #bm522Workspace #bm522Trail{grid-area:trail}
+  #bm522Workspace #bm522Network,#bm522Workspace .bm522-tree-map{display:contents}
+  #bm522Workspace .bm522-tree-trunk{display:none}
+  #bm522Workspace .bm522-tree-roots,#bm522Workspace .bm522-tree-canopy{
+    display:grid;gap:.5rem;padding:.65rem;min-width:0;
+    background:var(--surface);color:var(--text);
+    border:1px solid #6b9988;border-radius:.85rem;
+  }
+  #bm522Workspace .bm522-tree-roots{grid-area:topics}
+  #bm522Workspace .bm522-tree-canopy{grid-area:people}
+  #bm522Workspace .bm522-tree-roots::before,#bm522Workspace .bm522-tree-canopy::after{display:none}
+  #bm522Workspace #bm522Practice{grid-area:lesson;position:relative}
+  #bm522Workspace .bm522-root-topics{grid-template-columns:minmax(0,1fr)}
+  #bm522Workspace .bm522-column-title{display:block;margin:0;font-size:1rem}
+  #bm522Workspace[data-case-topic] #bm522Practice::before,
+  #bm522Workspace[data-case-topic] #bm522Practice::after{
+    content:"";position:absolute;top:2.15rem;width:1rem;border-top:2px solid #b56a04;
+  }
+  #bm522Workspace[data-case-topic] #bm522Practice::before{right:100%}
+  #bm522Workspace[data-case-topic] #bm522Practice::after{left:100%}
+}
+
 .bm522-tree-map{display:grid;justify-items:stretch;isolation:isolate;border:1px solid #6b9988;border-radius:1rem;overflow:hidden;background:#e8f5e9}
 .bm522-tree-canopy{position:relative;padding:.8rem .7rem 1.15rem;background:
  radial-gradient(ellipse at 18% 25%,#cce67f 0 19%,transparent 42%),
@@ -1172,6 +1206,30 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
     while (parent.has(path[0])) path.unshift(parent.get(path[0]));
     return path;
   }
+
+  function showScopeOverview(target) {
+    const lesson = document.createElement('div');
+    lesson.className = 'bm522-scope-lesson';
+    const sections = [
+      ['What is scope management?', 'Define and agree what a project will deliver, check that the outputs meet the agreed requirements, and control changes to those commitments. Product scope describes what the app or service does. Project scope describes the work needed to deliver it.'],
+      ['What is in and out of scope?', 'For this ParkRide exercise, the first release includes finding stations and checking bike availability. Live bike tracking is outside the agreed release. An acceptance criterion could be that a rider sees availability for a selected station during the pilot test.'],
+      ['Advantages', 'Clear boundaries help people agree priorities and estimate time and cost. Acceptance criteria make it easier to verify what was delivered. A change record shows who decided and why.'],
+      ['Disadvantages and trade-offs', 'Agreeing and maintaining scope takes time. Excessive paperwork can slow small decisions, and rigid boundaries can delay valuable improvements. A proportionate approval process helps the team respond to new information.'],
+      ['Who does what and who decides?', 'Aisha, the app delivery lead, identifies the request and explains the technical impact. Priya, the Project Manager, coordinates the assessment and can decide only within her delegated authority. The Change Authority can decide changes within its delegated limits. The Project Board decides on escalated changes within its authority, for example when the proposed change would exceed agreed project tolerances.'],
+      ['How do we control a change?', 'Log the request → assess impact on time, cost, quality, benefits and risk → get a decision from the authorised person → update the agreed scope and plan if approved → tell the teams affected.']
+    ];
+    sections.forEach(([label, text], index) => {
+      const detail = document.createElement('details');
+      detail.open = index === 0;
+      const summary = document.createElement('summary');
+      summary.textContent = label;
+      const paragraph = document.createElement('p');
+      paragraph.textContent = text;
+      detail.append(summary, paragraph);
+      lesson.append(detail);
+    });
+    target.append(lesson);
+  }
   function draw(topic, focus = false) {
     const path = findPath(topic);
     path.slice(0,-1).forEach(step => expanded.add(step));
@@ -1182,7 +1240,10 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
     map.className = 'bm522-tree-map';
     const canopy = document.createElement('div');
     canopy.className = 'bm522-tree-canopy';
-    canopy.append(tree);
+    const peopleHeading = document.createElement('h3');
+    peopleHeading.className = 'bm522-column-title';
+    peopleHeading.textContent = 'ParkRide example';
+    canopy.append(peopleHeading, tree);
     const trunk = button('BM522', () => draw(root, true));
     trunk.className = 'bm522-tree-trunk';
     trunk.setAttribute('aria-label', 'BM522 · Return to the main topics');
@@ -1208,7 +1269,10 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
     branches[root].forEach((name, index) => {
       (index < 2 ? methods : topicGrid).append(topicButton(name));
     });
-    roots.append(topicGrid, methods);
+    const topicsHeading = document.createElement('h3');
+    topicsHeading.className = 'bm522-column-title';
+    topicsHeading.textContent = 'Topics';
+    roots.append(topicsHeading, topicGrid, methods);
     const subtopics = branches[topic] || branches[parent.get(topic)] || [];
     if (topic !== root && subtopics.length && subtopics !== branches[root]) {
       const group = document.createElement('div');
@@ -1222,7 +1286,9 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
     network.append(map);
     highlightRoleTopic();
     const title = document.createElement('h3');
-    title.textContent = detailNodes.get(topic)?.heading || topic;
+    title.textContent = topic === 'Scope Management' ? 'BM522 · Scope Management' : detailNodes.get(topic)?.heading || topic;
+    if (path.includes('Scope Management')) workspace.dataset.caseTopic = 'Scope Management';
+    else delete workspace.dataset.caseTopic;
     practice.append(title);
     function paragraph(value) {
       const element = document.createElement('p');
@@ -1237,6 +1303,8 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
         addFlow(practice, lessonDetails[selectedDetail.name][5]);
         addDialogue(practice, selectedDetail.name);
       }
+    } else if (topic === 'Scope Management') {
+      showScopeOverview(practice);
     } else if (lessons[topic]) paragraph(lessons[topic]);
     const card = cards[topic];
     if (card) {
@@ -1279,10 +1347,15 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
     if (lessonNav.childElementCount) practice.prepend(lessonNav);
     practice.append(actions);
     const linkedTopic = path.includes(selectedRoleTopic) ? selectedRoleTopic : path[1];
-    const example = [...tree.querySelectorAll('[data-role-topic]')].find(node =>
-      node.dataset.roleTopic === linkedTopic && node.hasAttribute('aria-current')
-    ) || tree.querySelector('[data-role-topic="' + linkedTopic + '"]');
-    if (example) practice.append(button('ParkRide example · ' + example.textContent, () => {
+    const examples = [...tree.querySelectorAll('[data-role-topic]')].filter(node => node.dataset.roleTopic === linkedTopic);
+    const example = examples.find(node => node.hasAttribute('aria-current')) || examples[0];
+    if (example && topic === 'Scope Management' && window.matchMedia('(min-width: 1000px)').matches) {
+      tree.open = true;
+      example.closest('details').open = true;
+      tree.querySelectorAll('[data-related]').forEach(node => node.removeAttribute('data-related'));
+      example.setAttribute('data-related', '');
+    }
+    if (example) practice.append(button('Try it with ParkRide · ' + example.textContent, () => {
       tree.open = true;
       example.closest('details').open = true;
       example.click();
@@ -1412,7 +1485,8 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
     syncStudyRoute();
   });
   function syncStudyRoute() {
-    const name = studyRoutes.get(location.hash.slice(1));
+    const hash = location.hash.slice(1);
+    const name = studyRoutes.get(hash) || topicOrder.find(topic => routeFor(topic) === hash);
     if (!name) return;
     show('bm522Map');
     if (branches[name]) expanded.add(name);
@@ -1469,8 +1543,10 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
     const [id, name, role] = person;
     const [topic, situation, correct, distractor] = roleScenarios[id] || scenario;
     tree.querySelector('[aria-current]')?.removeAttribute('aria-current');
+    tree.querySelectorAll('[data-related]').forEach(node => node.removeAttribute('data-related'));
     roleButton.setAttribute('aria-current','true');
     selectedRoleTopic = topic;
+    workspace.dataset.caseTopic = topic;
     highlightRoleTopic();
     const heading = document.createElement('h3');
     heading.tabIndex = -1;
@@ -1519,6 +1595,7 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
   });
   draw(root);
   if (location.hash === '#bm522Map') document.querySelector('[data-tab="bm522Map"]').click();
+  else syncStudyRoute();
 })();
 </script>
 <script src="./assets/parkride.js?v=13"></script><script src="./assets/smart-search.js"></script>
