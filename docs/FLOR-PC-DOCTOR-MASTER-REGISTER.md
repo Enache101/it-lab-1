@@ -82,3 +82,6 @@ These extend PC-001, PC-004, PC-028 and PC-029 without removing any earlier safe
 
 ## PC-009 amendment — Original PC Doctor helper (owner direction, 2026-12-06)
 Florin approved starting over with a new helper and plans to give it a new name. This supersedes the earlier requirement to reuse the exact IT Lab Green Helper mascot. The previous asset search remains in the handover for history. Work Development can begin an original character concept without the IT Lab asset or its reuse permission. Leave the name open for Florin and preserve the approved helper functionality. No design, build or independent verification has been completed under this amendment.
+
+## PC-001 / PC-041 amendment — Mr. PC Doctor (owner direction, 2026-12-07)
+The website name is **Mr. PC Doctor**. Place the logo at the top right and group the branded QR, download link and contact entry in the footer banner. Keep the approved Repair Bench homepage, Field Guide magazine and glass treatments. The approved Find–Learn–Fix artwork remains the source of the header mark. Review in the private design Site before any public rollout. The QR continues to target the existing public address until a new destination is approved and verified. The final contact destination is pending.
