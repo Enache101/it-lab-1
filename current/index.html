@@ -121,6 +121,30 @@ html:has(#bm522FullScreenDialog[open]){overflow:hidden}
 #bm522Map .bm522-colour[data-related],#bm522FullScreenDialog .bm522-colour[data-related]{box-shadow:inset 0 0 0 2px #223b32;font-weight:750}
 #bm522NormalMap:has(#bm522Tree[open]) #bm522Network{position:static}
 .bm522-role-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:.7rem}
+.bm522-tree-map{display:grid;justify-items:stretch;isolation:isolate;border:1px solid #6b9988;border-radius:1rem;overflow:hidden;background:#e8f5e9}
+.bm522-tree-canopy{position:relative;padding:.8rem .7rem 1.15rem;background:
+ radial-gradient(ellipse at 18% 25%,#cce67f 0 19%,transparent 42%),
+ radial-gradient(ellipse at 80% 25%,#a2dbaf 0 24%,transparent 48%),
+ radial-gradient(ellipse at 50% 40%,#b9dda4 0 30%,transparent 68%)}
+.bm522-tree-canopy::after{content:"";position:absolute;bottom:0;left:50%;height:1.15rem;width:.7rem;transform:translateX(-50%);background:#845b37}
+#bm522Tree{margin:0;background:#f4fbf0;color:#18362a}
+#bm522Tree>summary{color:#18362a}
+#bm522Tree a{color:#175b42}
+#bm522Tree .bm522-people-group{margin-block:.2rem}
+.bm522-tree-map .bm522-tree-trunk{justify-self:center;position:relative;z-index:1;min-height:44px;margin:0;padding:.4rem 1.1rem;background:#654123;color:#fff;border:2px solid #8e6947;border-radius:.65rem;font-weight:800}
+.bm522-tree-roots{position:relative;display:grid;gap:.55rem;padding:1.2rem .7rem .8rem;background:#523521}
+.bm522-tree-roots::before{content:"";position:absolute;inset:0;pointer-events:none;background:
+ linear-gradient(151deg,transparent 47%,#926340 48% 51%,transparent 52%) left top/50% 85% no-repeat,
+ linear-gradient(29deg,transparent 47%,#926340 48% 51%,transparent 52%) right top/50% 85% no-repeat,
+ linear-gradient(#926340,#926340) center top/.55rem 90% no-repeat}
+.bm522-root-topics,.bm522-root-methods{position:relative;display:grid;gap:.4rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.bm522-root-topics button,.bm522-root-methods button{min-height:44px;white-space:normal;overflow-wrap:anywhere;margin:0;padding:.3rem .45rem;border-radius:.7rem;font-size:.88rem}
+#bm522Map .bm522-colour[data-related],#bm522FullScreenDialog .bm522-colour[data-related]{outline:3px solid #f4ba43;outline-offset:1px}
+#bm522Tree .bm522-colour[aria-current]{outline:3px solid #b56a04;outline-offset:1px}
+@media(min-width:1250px){
+  .bm522-root-topics{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+
 
 .bm522-bubble-row{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem}
 .bm522-bubble-row+.bm522-bubble-row::before{content:"";position:absolute;top:-1rem;left:50%;height:1rem;border-inline-start:2px solid #528c74}
@@ -1097,7 +1121,6 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
   exitFullScreen.addEventListener('click', () => fullScreen.close());
   fullScreen.addEventListener('close', restoreMap);
 
-  const svgNS = 'http://www.w3.org/2000/svg';
   function button(label, action) {
     const element = document.createElement('button');
     element.type = 'button';
@@ -1155,114 +1178,49 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
     trail.replaceChildren(...path.map((step, i) => button(i ? displayName(step) : 'Back to centre', () => draw(step, true))));
     network.replaceChildren();
     practice.replaceChildren();
-    const board = document.createElement('div');
-    board.className = 'bm522-board';
-    const svg = document.createElementNS(svgNS, 'svg');
-    svg.setAttribute('aria-hidden','true');
-    board.append(svg);
-    const graph = document.createElement('div');
-    graph.className = 'bm522-graph';
-    graph.append(board);
-    const mobileBranch = document.createElement('div');
-    mobileBranch.className = 'bm522-mobile';
-    const mobileHeading = document.createElement('h3');
-    mobileHeading.textContent = displayName(topic);
-    mobileHeading.tabIndex = -1;
-    mobileBranch.append(mobileHeading);
-    const nearby = branches[topic] || (detailNodes.has(topic) ? branches[parent.get(topic)] : []);
-    if (nearby.length) {
-      const childList = document.createElement('ul');
-      nearby.forEach(child => {
-        const item = document.createElement('li');
-        item.append(button(displayName(child), () => {
-          if (branches[child]) expanded.add(child);
-          draw(child,true);
-        }));
-        colourTopic(item.firstElementChild, child);
-        if (child === topic) item.firstElementChild.setAttribute('aria-current', 'true');
-        childList.append(item);
-      });
-      mobileBranch.append(childList);
-    }
-    const bubbleMap = document.createElement('div');
-    bubbleMap.className = 'bm522-bubble-map';
-    bubbleMap.setAttribute('aria-label','Connected topic bubbles');
-    const visiblePath = path.slice(-3);
-    let activeBubble;
-    const appendBubbleRow = (names, step) => {
-      if (!names.length) return;
-      const row = document.createElement('div');
-      row.className = 'bm522-bubble-row';
-      if (step && step !== topic) row.dataset.ancestor = '';
-      names.forEach(name => {
-        const label = name === 'Methodologies and Approaches' ? 'Methodologies' : displayName(name);
-        const node = button(label, () => draw(name, true));
-        colourTopic(node, name);
-        if (name === topic) {
-          node.setAttribute('aria-current','true');
-          activeBubble = node;
-        } else if (name === step) node.dataset.path = '';
-        row.append(node);
-      });
-      bubbleMap.append(row);
-    };
-    visiblePath.forEach((step, i) => {
-      const siblings = i ? branches[parent.get(step)] : [step];
-      appendBubbleRow(siblings, step);
-    });
-    appendBubbleRow(branches[topic] || [], null);
-    tree.querySelector('[aria-current]')?.removeAttribute('aria-current');
-    network.append(tree, mobileBranch, graph, bubbleMap);
-    const positions = new Map();
-    let row = 0;
-    let maxDepth = 0;
-    function layout(name, depth) {
-      maxDepth = Math.max(maxDepth, depth);
-      const children = expanded.has(name) ? (branches[name] || []) : [];
-      const firstRow = row;
-      if (children.length) children.forEach(child => layout(child, depth + 1));
-      else row++;
-      positions.set(name, {x:84 + depth * 164, y:48 + (firstRow + row - 1) * 44});
-    }
-    layout(root,0);
-    board.style.width = (maxDepth + 1) * 164 + 'px';
-    board.style.height = Math.max(96, row * 88 + 8) + 'px';
-    let active;
-    function line(from, to, cross) {
-      const link = document.createElementNS(svgNS, 'path');
-      const middle = (from.x + to.x) / 2;
-      link.setAttribute('d', 'M '+from.x+' '+from.y+' C '+middle+' '+from.y+', '+middle+' '+to.y+', '+to.x+' '+to.y);
-      link.setAttribute('fill','none');
-      link.setAttribute('stroke',cross?'#965520':'#528c74');
-      link.setAttribute('stroke-width','2');
-      if (cross) link.setAttribute('stroke-dasharray','5 4');
-      svg.append(link);
-    }
-    positions.forEach((position, name) => {
-      if (parent.has(name)) line(positions.get(parent.get(name)),position,false);
-      const cross = cards[name]?.[2];
-      if (cross && positions.has(cross)) line(position, positions.get(cross), true);
-    });
-    [...positions.keys()].sort((a,b) => topicOrder.indexOf(a)-topicOrder.indexOf(b)).forEach(name => {
-      const {x,y} = positions.get(name);
-      const node = button(displayName(name), () => {
-        if (branches[name]) {
-          if (name === topic && name !== root && expanded.has(name)) expanded.delete(name);
-          else expanded.add(name);
-        }
-        draw(name,true);
-      });
+    const map = document.createElement('div');
+    map.className = 'bm522-tree-map';
+    const canopy = document.createElement('div');
+    canopy.className = 'bm522-tree-canopy';
+    canopy.append(tree);
+    const trunk = button('BM522', () => draw(root, true));
+    trunk.className = 'bm522-tree-trunk';
+    trunk.setAttribute('aria-label', 'BM522 · Return to the main topics');
+    const roots = document.createElement('div');
+    roots.className = 'bm522-tree-roots';
+    const topicGrid = document.createElement('div');
+    topicGrid.className = 'bm522-root-topics';
+    topicGrid.setAttribute('role', 'group');
+    topicGrid.setAttribute('aria-label', 'BM522 topics');
+    const methods = document.createElement('div');
+    methods.className = 'bm522-root-methods';
+    methods.setAttribute('role', 'group');
+    methods.setAttribute('aria-label', 'Project approaches');
+    let activeNode = trunk;
+    function topicButton(name) {
+      const label = name === 'Methodologies and Approaches' ? 'Methodologies' : displayName(name);
+      const node = button(label, () => draw(name, true));
       colourTopic(node, name);
-      node.style.left = x + 'px';
-      node.style.top = y + 'px';
-      if (branches[name]) node.setAttribute('aria-expanded',String(expanded.has(name)));
-      if (name === topic) {
-        node.className = 'bm522-hub';
-        node.setAttribute('aria-current','true');
-        active = node;
-      }
-      board.append(node);
+      if (path.includes(name)) node.setAttribute('aria-current', name === topic ? 'true' : 'location');
+      if (name === topic) activeNode = node;
+      return node;
+    }
+    branches[root].forEach((name, index) => {
+      (index < 2 ? methods : topicGrid).append(topicButton(name));
     });
+    roots.append(topicGrid, methods);
+    const subtopics = branches[topic] || branches[parent.get(topic)] || [];
+    if (topic !== root && subtopics.length && subtopics !== branches[root]) {
+      const group = document.createElement('div');
+      group.className = 'bm522-root-methods';
+      group.setAttribute('role', 'group');
+      group.setAttribute('aria-label', 'Related subtopics');
+      group.append(...subtopics.map(topicButton));
+      roots.append(group);
+    }
+    map.append(canopy, trunk, roots);
+    network.append(map);
+    highlightRoleTopic();
     const title = document.createElement('h3');
     title.textContent = detailNodes.get(topic)?.heading || topic;
     practice.append(title);
@@ -1320,20 +1278,24 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
     if (next) lessonNav.append(button('Next lesson', () => follow(next)));
     if (lessonNav.childElementCount) practice.prepend(lessonNav);
     practice.append(actions);
+    const linkedTopic = path.includes(selectedRoleTopic) ? selectedRoleTopic : path[1];
+    const example = [...tree.querySelectorAll('[data-role-topic]')].find(node =>
+      node.dataset.roleTopic === linkedTopic && node.hasAttribute('aria-current')
+    ) || tree.querySelector('[data-role-topic="' + linkedTopic + '"]');
+    if (example) practice.append(button('ParkRide example · ' + example.textContent, () => {
+      tree.open = true;
+      example.closest('details').open = true;
+      example.click();
+    }));
     if (topic === root) practice.append(makeLink('BM522 module guide', './parkride-guide/#about-bm522'));
     if (path.includes('Scope Management')) practice.append(makeLink('ParkRide scope example', '#parkRide-scope'));
     if (path.includes('Methodologies and Approaches')) practice.append(makeLink('Methodologies guide', './parkride-guide/#methodologies'));
-    if (focus && activeBubble && (fullScreen.open || window.matchMedia('(min-width: 701px)').matches)) {
-      activeBubble.focus({preventScroll:true});
+    if (focus) {
+      activeNode.focus({preventScroll:true});
+      activeNode.scrollIntoView({block:'nearest', inline:'nearest'});
       if (!fullScreen.open && window.matchMedia('(min-width: 900px)').matches && practice.getBoundingClientRect().top < 0) {
         practice.scrollIntoView({block:'start'});
       }
-    } else if (focus && window.matchMedia('(max-width: 700px)').matches) {
-      mobileHeading.focus();
-    } else if (focus && active) {
-      active.focus({preventScroll:true});
-      graph.scrollLeft = Math.max(0,active.offsetLeft-graph.clientWidth/2);
-      graph.scrollTop = Math.max(0,active.offsetTop-graph.clientHeight/2);
     }
   }
   const exampleDialogues = {
@@ -1488,22 +1450,28 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
   const treeSummary = document.createElement('summary');
   treeSummary.id = 'parkride-authority-title';
   treeSummary.textContent = '↑ ParkRide example · People and decisions';
+  tree.open = true;
   const company = document.createElement('h3');
   company.textContent = 'VeloTech and the ParkRide team';
   tree.append(treeSummary, company, makeLink('ParkRide case study guide', './parkride-guide/'));
+  const roleScenarios = {
+    'priya-shah': ['Project Governance', 'Live bike tracking would push the launch beyond the agreed deadline.', 'Escalate the forecast to the Project Board with options and a recommendation.', 'Move the launch date without consulting the Board.'],
+    tom: ['Scheduling', 'The docking equipment has arrived, but the site safety check is still outstanding.', 'Check the dependencies and agree when installation can safely begin.', 'Install the equipment now to save time.'],
+    aisha: ['Scope Management', 'A week before launch, the council requests live bike tracking. It is outside the agreed scope.', 'Ask Priya to log the request and assess its impact before seeking approval.', 'Add live tracking to the next build because the council asked.']
+  };
+  let selectedRoleTopic;
+  function highlightRoleTopic() {
+    network.querySelectorAll('[data-bm522-topic]').forEach(node => {
+      node.toggleAttribute('data-related', node.dataset.bm522Topic === selectedRoleTopic);
+    });
+  }
   function showRole(person, scenario, roleButton) {
     const [id, name, role] = person;
-    const roleScenarios = {
-      'priya-shah': ['Project Governance', 'Live bike tracking would push the launch beyond the agreed deadline.', 'Escalate the forecast to the Project Board with options and a recommendation.', 'Move the launch date without consulting the Board.'],
-      tom: ['Scheduling', 'The docking equipment has arrived, but the site safety check is still outstanding.', 'Check the dependencies and agree when installation can safely begin.', 'Install the equipment now to save time.'],
-      aisha: ['Scope Management', 'A week before launch, the council requests live bike tracking. It is outside the agreed scope.', 'Ask Priya to log the request and assess its impact before seeking approval.', 'Add live tracking to the next build because the council asked.']
-    };
     const [topic, situation, correct, distractor] = roleScenarios[id] || scenario;
     tree.querySelector('[aria-current]')?.removeAttribute('aria-current');
     roleButton.setAttribute('aria-current','true');
-    network.querySelectorAll('[data-bm522-topic]').forEach(node => {
-      node.toggleAttribute('data-related', node.dataset.bm522Topic === topic);
-    });
+    selectedRoleTopic = topic;
+    highlightRoleTopic();
     const heading = document.createElement('h3');
     heading.tabIndex = -1;
     heading.textContent = name + ' · ' + role;
@@ -1523,7 +1491,6 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
     const links = document.createElement('div');
     links.className = 'bm522-role-actions';
     links.append(button('Explore the root · ' + topic, () => {
-      tree.open = false;
       draw(topic, true);
       const topicButton = [...network.querySelectorAll('[data-bm522-topic]')]
         .find(node => node.dataset.bm522Topic === topic && node.getClientRects().length);
@@ -1544,6 +1511,7 @@ try{const level=localStorage.getItem('it-lab-game-level-v1');if(['entry','interm
     people.forEach((person, personIndex) => {
       const roleButton = button(person[1], () => showRole(person, scenario, roleButton));
       colourNode(roleButton, (index + personIndex) % colours.length);
+      roleButton.dataset.roleTopic = (roleScenarios[person[0]] || scenario)[0];
       list.append(roleButton);
     });
     group.append(summary, list);
