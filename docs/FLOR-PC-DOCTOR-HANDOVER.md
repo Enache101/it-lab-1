@@ -211,3 +211,6 @@ PC-042: change Choose your level skip/dismiss label to **Not now**, preserve opt
 ## [Work Development] Corrected Mr. PC Doctor logo and preview address — 2026-12-07
 - Current private preview: https://mr-pc-doctor-design-preview.swiftlatte64.chatgpt.site. Sites confirmed the new slug and title. Use this link for review in place of the historical Flor preview links above.
 - Source `744890c771341ad179259e7b7643364236cb8a0e` reuses the approved Find–Learn–Fix emblem with the former wordmark removed, in the round header and PDF watermark. Render and text extraction checked on the corrected PDF. The public QR destination is still the existing public site and remains separate from the private preview.
+
+## [Work Development] Named round badge — 2026-12-07
+- Added **Mr. PC Doctor** below the approved Find–Learn–Fix emblem inside the circular header badge. The same badge appears in the sample guide watermark. Private preview source `5a862377a43778c5cff5b8186a41cc2d3ffef6bc`; PDF render and unchanged selectable text verified.
