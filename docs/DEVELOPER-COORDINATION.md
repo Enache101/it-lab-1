@@ -461,3 +461,10 @@ Owner iPhone screenshot: Green Helper returns No results found for `Srum framewo
 
 - On the existing public Sites release 82 (source `31a2aef7a891740a95151901224de1b52ee234c4`), signed-out desktop Chrome still shows **Practise all 60 questions** as a standalone action alongside **Start 90-minute mock** in Exam preparation & quiz. Starting the mock displayed 90:00 and the instructions to answer 20 multiple-choice questions plus three of five written questions. No mock submitted. Non-repeating retakes were reported by Work in release 69, not independently verified here.
 - **Outstanding for Work:** retire only the redundant all-60 entry, reuse the existing 60-question bank across shuffled timed attempts, retain the 20-question format (not all 60 in one sitting), preserve the written format and untimed topic practice. Verify three successive completed sets using synthetic progress, mobile discoverability, and the public route before closing. Dot did not edit or deploy app code. Physical iPhone testing remains open.
+
+
+## [Verified] Public release and Update recheck — 2026-12-08, 21:45 UK
+
+- Unauthenticated served markers: custom domain **82**, legacy Pages `/it-lab-1/current/` **54**. Existing Home Screen shortcut source, saved state, iPhone/Android behaviour and parity are not verified.
+- In signed-out desktop Chrome on canonical v82, the Update control initially said “Please update the app” and had the `student-update-pulse` animation. Pressing it showed “Checking for updates…” then a green current state with a tick. That proves the visible check, not an actual old-to-new installed upgrade. Genuine update-available, failure/amber, reduced-motion and saved-progress checks on phones remain open.
+- BM522 Learning Map → Risk Management → Open full lesson → Back to previous section returned to Risk Management. The full-lesson route displayed the Definition heading but did not expose the former Grid / One at a time controls on that route in this desktop test. This is not proof they are absent from all routes or device layouts. No product changes or refresh request.
