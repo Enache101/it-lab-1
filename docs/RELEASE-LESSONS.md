@@ -19,6 +19,10 @@ Sources: [IT Lab developer coordination](DEVELOPER-COORDINATION.md) and [Mr. PC 
 
 ## Before building
 
+Review the files most relevant to the task. Start with the current requirements register and project handover, then check the feature inventory, prior decisions, design and asset records, tests and release notes where available. Follow their links to the relevant source. When records disagree, check the latest owner decision and the live or tested behaviour, then flag any conflict that affects the work.
+
+Bring forward practical suggestions supported by what you find. Point to the source file and explain what can be reused, what check we nearly missed, or what earlier failure could repeat. Make reversible choices within the approved scope and record them. Ask the owner when an unresolved decision changes the scope or outcome.
+
 1. Read the current handover and approved requirements. Check the live version, existing implementation, shared components and asset inventory. Record the owner of the change and the target deployment.
 2. Define the user journey from entry to outcome. Include the wording users actually type, the controls they tap, device and layout variants, and what they should see after success or failure.
 3. Reuse approved assets, routes, patterns and shared logic. Keep data and permissions specific to the app. If a similar feature exists, check whether it can be extended before creating another version.
