@@ -46,3 +46,41 @@ Sources: [IT Lab developer coordination](DEVELOPER-COORDINATION.md) and [Mr. PC 
 ## Record a lesson when something goes wrong
 
 Add the date and release, the user’s exact steps, the expected and observed result, the confirmed cause or open hypothesis, the fix and the regression check. Record where the fix was published and who verified it on which device. When a lesson applies across projects, link it from the relevant handover so the next builder sees it before repeating the work.
+
+## Copy this skeleton for a new app or feature
+
+```markdown
+# App or feature name
+
+## 1. Purpose
+Who will use it:
+What they need to do:
+How we will know it works:
+
+## 2. Scope and reuse
+Approved requirements and handover:
+Existing code, assets and public routes to reuse:
+Public and private boundaries:
+
+## 3. Build and test
+Normal user journey:
+Known failure to reproduce and regression test:
+Desktop, mobile and Home Screen checks:
+Fallback for missing content or unavailable capabilities:
+
+## 4. Release
+Source commit and version:
+Public URL, legacy entry points and QR destination:
+Update and saved-data check:
+Rollback version:
+
+## 5. Verification and lessons
+Published:
+Verified on desktop:
+Verified on the owner's device:
+Independent verifier and evidence:
+Pending checks or blockers:
+Lesson to carry into future builds:
+```
+
+Use the skeleton in the project handover. Fill it in as the work progresses so a new builder can pick up the current state.
