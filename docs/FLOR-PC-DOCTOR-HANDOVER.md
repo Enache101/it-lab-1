@@ -326,3 +326,10 @@ Published on the existing public Site, Sites version 11, source `f4b9f7d0576eff8
 Mr Green now shows an optional Find out more section, including applicable verified support links and editable Google/Bing web search. The app constructs the links locally and sends no query until the user chooses a provider. Saved checklist fields are never interpolated into these links. The web option remains available after a local no-match result.
 
 Live desktop Chrome confirmed that Windows storage links to Microsoft Support, an unfamiliar question offers a web search, and edits are reflected in both provider URLs. Independent physical iPhone confirmation is pending. Acceptance criteria are in [PC-064](FLOR-PC-DOCTOR-MASTER-REGISTER.md#pc-064--find-out-more-on-the-web-from-mr-green-owner-request-2026-12-08).
+
+
+## [Verified] Mr Dot — public v0.4.10 desktop search regression — 2026-12-08
+
+- Signed-out Chrome displayed **v0.4.10** at the existing public PC Doctor URL. Sites v14 publish succeeded, source `ec31264abe7c0885f9b4524abf41d0f4781b1727`, deployment `appgdep_6b1827991a948191b0f46d50658677ac`. No build or settings changes by Dot.
+- Before pressing Search, `MR` and `MET` suggested the Windows MRT learning guide; `no problem` offered General health check. `Windows storage PDF` surfaced the guide in Smart Search and an explicit Download PDF action in Mr Green. Its destination served a valid one-page PDF titled “Check storage space in Windows” without credentials. An unmatched synthetic query still exposed Find out more on the web; no external query was sent. Optional level field reads “Not now”; Apple touch-icon link remains present.
+- **Still open:** physical iPhone Safari and existing Home Screen shortcut, name/icon and update without lost progress, mobile PDF handling, offline reload and permission fallback. No real repair or OS scheduling performed. This check is for PC Doctor only, not IT Lab or the private dashboard.
