@@ -5,6 +5,7 @@ Start here to find reported problems, fixes, and verification still needed. This
 | Issue | App | Status and evidence |
 | --- | --- | --- |
 | [Helper results cover too much of the screen](helper-results-screen-space.md) | Both | See issue record for release and phone verification. |
+| [Green Helper shortcut boxes take too much room](green-helper-shortcut-carousel.md) | IT Lab | Carousel published in release 72. Desktop verified; physical iPhone swipe pending. |
 | Public and older Pages links served different releases | IT Lab | Historical parity gap. Canonical and legacy versions must be checked separately. [Developer coordination](../DEVELOPER-COORDINATION.md) |
 | Guide version differed from the update check | IT Lab | Fixed in the reported release. Keep home, guide and offline cache version checks in regression testing. [Developer coordination](../DEVELOPER-COORDINATION.md) |
 | Microphone stalled or froze on iPhone | IT Lab | Keyboard dictation fallback and pull-to-refresh introduced in release 57. Physical verification remains separate from simulation. [Release lessons](../RELEASE-LESSONS.md) |
