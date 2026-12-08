@@ -20,3 +20,7 @@ Related [visual quality](animated-banner-visual-quality.md), [character motion](
 ## IT Lab campus footage
 
 The homepage video uses the landscape clip [College Students Studying Outside Their Campus](https://www.pexels.com/video/college-students-studying-outside-their-campus-6145420/) by Keira Burton. The [Pexels licence](https://www.pexels.com/license/) permits website use and edits without requiring on-page attribution. The source is recorded here. The video fills the welcome banner edge to edge at its original 16:9 ratio.
+
+## Mr. PC Doctor laptop repair footage
+
+The interim homepage banner uses [A Man Reparing A Laptop](https://www.pexels.com/video/a-man-reparing-a-laptop-5211073/) by Carlos Barco, under the [Pexels licence](https://www.pexels.com/license/). The source is recorded here. The video fills the banner edge to edge at 16:9.
