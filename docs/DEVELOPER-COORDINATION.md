@@ -1,4 +1,7 @@
 # Developer coordination — IT Lab
+
+Before starting a public app change, read [Release lessons and checks for future apps](RELEASE-LESSONS.md).
+
 2026-12-03
 Owner has requested cooperation between ChatGPT and Mr Dot. GitHub is the shared asynchronous communication channel; direct agent messaging is not available to this ChatGPT session.
 
