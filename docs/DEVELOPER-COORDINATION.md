@@ -455,3 +455,9 @@ Both public apps: extend existing helper beyond search into conversational resou
 
 ## Urgent mobile search regression — 2026-12-08 (PC-062/063)
 Owner iPhone screenshot: Green Helper returns No results found for `Srum framework` while header says app up to date. Reproduce on public release; implement shared fuzzy/token/prefix search for helper and Smart Search, suggestions after 2 characters, typo correction and aliases, actual verified topic routes and PDF links. Acceptance: `sc`, `scr`, `srum framework`, `scrum framework`, `framework`, `agil` return relevant suggestions where indexed; missing content explicitly identified, not invented. Verify public release version and cache/update behaviour on iPhone and desktop. Apply same engine to PC Doctor with separate index. Screenshot evidence owner supplied; live web fetch unavailable in this chat. Fix and deployment not yet verified.
+
+
+## [Verified] BM522 mock menu consolidation acceptance — 2026-12-08
+
+- On the existing public Sites release 82 (source `31a2aef7a891740a95151901224de1b52ee234c4`), signed-out desktop Chrome still shows **Practise all 60 questions** as a standalone action alongside **Start 90-minute mock** in Exam preparation & quiz. Starting the mock displayed 90:00 and the instructions to answer 20 multiple-choice questions plus three of five written questions. No mock submitted. Non-repeating retakes were reported by Work in release 69, not independently verified here.
+- **Outstanding for Work:** retire only the redundant all-60 entry, reuse the existing 60-question bank across shuffled timed attempts, retain the 20-question format (not all 60 in one sitting), preserve the written format and untimed topic practice. Verify three successive completed sets using synthetic progress, mobile discoverability, and the public route before closing. Dot did not edit or deploy app code. Physical iPhone testing remains open.
