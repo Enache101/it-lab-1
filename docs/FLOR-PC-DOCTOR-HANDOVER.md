@@ -1,4 +1,7 @@
 # Flor the PC Doctor — developer coordination
+
+Before starting a public app change, read [Release lessons and checks for future apps](RELEASE-LESSONS.md).
+
 Date: 2026-12-06
 Owner: Florin Enache
 Status: approved design; implementation and deployment not started.
