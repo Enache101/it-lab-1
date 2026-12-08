@@ -318,3 +318,11 @@ Public build v0.4.6, Sites version 10, source `723cb95b19441d3bde3b1e641ecfead18
 Smart Search and Mr Green reuse the shared engine. PC-specific result entries route everyday symptoms to the existing checklist with a suggested symptom. The user confirms the operating system and chooses Build checklist. The route changes the form selection only. It does not run a diagnostic or change the saved checklist. Florin reported unrelated results for `no problem`; explicit no-fault searches now return only General health check. Unrelated terms without a match stay in search and show a clear no-results message.
 
 Live desktop Chrome passed `no problem` from Smart Search through clicking the only suggestion and reaching General health, and `my laptop keeps freezing` from Mr Green through preselecting Slow or freezing. Search tests covered charging, Wi-Fi, disk space, pop-ups and unmatched queries. Physical iPhone verification remains pending.
+
+## [Work Development] v0.4.7 — PC-064 Find out more — 2026-12-08
+
+Published on the existing public Site, Sites version 11, source `f4b9f7d0576eff89781dbef333c0c740ebb48da6`, deployment `appgdep_6b18023cc0fc8191a97638fb416d2ae1`. Previous public version v0.4.6 is the rollback target.
+
+Mr Green now shows an optional Find out more section, including applicable verified support links and editable Google/Bing web search. The app constructs the links locally and sends no query until the user chooses a provider. Saved checklist fields are never interpolated into these links. The web option remains available after a local no-match result.
+
+Live desktop Chrome confirmed that Windows storage links to Microsoft Support, an unfamiliar question offers a web search, and edits are reflected in both provider URLs. Independent physical iPhone confirmation is pending. Acceptance criteria are in [PC-064](FLOR-PC-DOCTOR-MASTER-REGISTER.md#pc-064--find-out-more-on-the-web-from-mr-green-owner-request-2026-12-08).
