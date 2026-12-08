@@ -1,0 +1,8 @@
+# Instructions for app work
+
+Before developing, fixing or publishing a public app, read [the release lessons and regression checks](docs/RELEASE-LESSONS.md) and the relevant handover.
+
+- [IT Lab developer coordination](docs/DEVELOPER-COORDINATION.md)
+- [Mr. PC Doctor developer coordination](docs/FLOR-PC-DOCTOR-HANDOVER.md)
+
+For a reported failure, carry the exact user steps into verification. Record the source commit, deployed version, public URL and device evidence. Add newly learned release checks to the shared release lessons.
