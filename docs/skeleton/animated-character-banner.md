@@ -6,8 +6,17 @@ Use a short original character animation in the homepage banner when it can show
 
 | App | Scene |
 | --- | --- |
-| IT Lab | A student walks to a desk, sits, switches on a lamp and turns a page. |
-| Mr. PC Doctor | A technician walks to a workstation, sits and watches a demo check finish. The animation is illustrative. |
+| IT Lab | A student in a sunlit library opens a study guide and marks a passage. |
+| Mr. PC Doctor | A technician at a repair bench inspects a laptop, then looks up as a demo check finishes. The animation is illustrative. |
+
+## Visual quality checks
+
+- Give each app its own setting, character, framing and action. Compare both previews side by side with app names hidden to see whether the designs are still distinct.
+- Check proportions, hands, materials, lighting and shadows. Match the level of detail to a polished homepage and leave space for legible headline text.
+- Watch the entire animation, including the loop transition. Check that gestures feel natural and movement supports the scene without pulling attention away from the primary action.
+- Review both preview directions on desktop and mobile with the owner before publication.
+
+[Issue that prompted these standards](../issues/animated-banner-visual-quality.md)
 
 ## Implementation and release checks
 
