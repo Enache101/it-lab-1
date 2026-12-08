@@ -20,6 +20,8 @@ Use a short original character animation in the homepage banner when it can show
 
 ## Implementation and release checks
 
+- Use horizontal 16:9 video for homepage banners on desktop and mobile. Prefer landscape footage. When reframing approved portrait footage, keep the full subject in view and fill the sides without stretching the clip.
+
 - Put the scene beside the heading on desktop. On small screens keep it compact and place the main action where it is easy to tap.
 - Use a still frame for reduced motion. Provide a pause control for continuous motion, or play the scene once and hold the final frame.
 - Keep any animated status illustration separate from real app status. Essential text and controls must work with the animation disabled.
