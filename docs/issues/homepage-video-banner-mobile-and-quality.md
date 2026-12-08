@@ -16,3 +16,7 @@
 - Keep the mobile video compact so the headline and controls remain easy to find. Check layout and playback on physical iPhone Safari and desktop. Check pause, muted inline playback, and the still frame when reduced motion is enabled.
 
 Related [visual quality](animated-banner-visual-quality.md), [character motion](animated-banner-character-motion.md), and [banner rules](../skeleton/animated-character-banner.md).
+
+## IT Lab campus footage
+
+The homepage video uses the landscape clip [College Students Studying Outside Their Campus](https://www.pexels.com/video/college-students-studying-outside-their-campus-6145420/) by Keira Burton. The [Pexels licence](https://www.pexels.com/license/) permits website use and edits without requiring on-page attribution. The source is recorded here. The video fills the welcome banner edge to edge at its original 16:9 ratio.
