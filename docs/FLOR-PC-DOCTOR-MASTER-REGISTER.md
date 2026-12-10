@@ -168,3 +168,7 @@ Build the Windows maintenance workflow around Find → Learn → Fix. Include de
 See the [PC Pilot checklist](skeleton/windows-maintenance/pc-pilot-checklist.md), [PowerShell commands](skeleton/windows-maintenance/powershell-commands.md), [Command Prompt and BAT reference](skeleton/windows-maintenance/windows-command-prompt.md) and [rollback rules](skeleton/windows-update-backup-and-rollback.md).
 
 Status: documentation recorded. App integration, launcher implementation and Windows testing pending.
+
+## PC Pilot resource and cleanup review (2026-12-10)
+
+Add a read-only view of per-app RAM, CPU and disk activity, plus storage used by installed apps, caches and offline AI models. Distinguish live readings from disk footprint, note update activity, and label last use as unknown where evidence is unavailable. Suggest a suitable installed local AI model based on available RAM and user needs. Let users review Keep or Remove options with estimated savings, dependencies and explicit approval before changes. See the [PC Pilot Checklist](skeleton/windows-maintenance/pc-pilot-checklist.md). Status: future requirement. Implementation and Windows testing pending.
