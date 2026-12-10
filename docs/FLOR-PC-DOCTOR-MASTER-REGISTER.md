@@ -148,3 +148,9 @@ Both public apps: extend existing helper beyond search into conversational resou
 After a user asks Mr Green about a problem or learning topic, offer a relevant manufacturer/support link where verified and an optional web search for further explanations, diagrams or supporting material. Give a clear search-provider choice and editable search text. Never send the query automatically or include saved device/checklist details. External results are provider results. Keep local resource matches and the missing-result message available, and offer web search even when local resources have no match.
 
 Acceptance: check an existing guide, an unfamiliar topic with no local result, and a no-fault query. Verify that Google and Bing links contain the reviewed text, open only when tapped and use the correct provider. The no-fault path may suggest routine maintenance rather than imply a fault. Verify on the public site and record physical iPhone confirmation separately.
+
+## Windows maintenance BAT launcher — backup before updates (2026-12-10)
+
+Before installing any app, driver or system update, show the proposed change, secure the appropriate recovery files, verify a usable rollback route and obtain explicit approval. Skip changes whose recovery route is unverified. Test each change before starting another, stop on failure and never force a restart. See the [backup and rollback rules](skeleton/windows-update-backup-and-rollback.md).
+
+Status: recorded as a requirement. Launcher implementation and Windows verification are pending.
