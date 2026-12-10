@@ -6,14 +6,19 @@
 - [ ] Record what actually needs fixing and when it began. Record Windows version, storage, protection status, driver versions and recent changes. Keep private paths and recovery keys out of shared logs.
 - [ ] Use the [PowerShell reference](powershell-commands.md) and [Command Prompt reference](windows-command-prompt.md) for targeted checks. Review malware status, space, exact duplicate files and photos, and app or driver update availability as relevant.
 
+- [ ] Check resource use at idle and during the reported slowdown. Show per-app RAM, CPU and disk activity alongside SSD usage from installed apps, caches and offline models. Label live readings and installed file sizes separately. Flag active installers or driver updates that can skew the reading.
+
 ## Learn
 
 - [ ] Read each result, explain what it means and choose the smallest change that addresses the problem.
 - [ ] Review duplicates by path and content. Plan separate modes for exact duplicate folders and similar images. Wait for explicit selection before any move or deletion.
 - [ ] Review the [backup and rollback rules](../windows-update-backup-and-rollback.md). Verify recovery files, the prior version and the recovery path. For a clean install or OS upgrade, prepare the installation USB, recovery USB and verified full-system image.
 
+- [ ] List possible cleanup candidates by size and show any reliable last-used evidence. Mark missing evidence as unknown. For local AI, inventory installed models and their SSD sizes, measure RAM with the chosen model loaded, and suggest a model to keep based on available RAM and the user's needs. Identify shared components and model dependencies before suggesting removal.
+
 ## Fix
 
+- [ ] Let the user choose Keep or Review for removal. Show the estimated space recovered and any data, dependencies or settings affected. Require explicit approval for each uninstall or model removal.
 - [ ] Get approval for each change. Apply one update or repair at a time and record it. Confirm the target disk before any separately approved Windows clean install or full image restore.
 - [ ] Test what changed, including after a normal restart or sleep/wake when relevant. Keep the known-good image and check again during normal use for delayed failures.
 - [ ] If a change fails, stop and review rollback. Save newer files before restoring an old image. Keep Outlook/account diagnosis separate from Windows maintenance.
