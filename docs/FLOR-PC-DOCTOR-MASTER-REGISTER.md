@@ -160,3 +160,11 @@ Status: recorded as a requirement. Launcher implementation and Windows verificat
 Support a clean Windows installation from official bootable USB media and a separate, boot-tested recovery USB for restoring a dated, verified full-system image from external storage. Keep the last known-good image and rollback assets after installation so failures that appear later can still be recovered. Preserve files created after the image before restoring. Require owner approval and target-disk verification for destructive actions. See the [Windows backup and rollback rules](skeleton/windows-update-backup-and-rollback.md).
 
 Status: requirements recorded. Launcher workflow and physical-device verification pending.
+
+## PC Pilot maintenance checklist and command library (2026-12-10)
+
+Build the Windows maintenance workflow around Find → Learn → Fix. Include defensive malware checks, exact duplicate file and photo reporting, future duplicate-folder and similar-photo review, disk and Windows integrity checks, app and driver inventory and updates, and Windows installation and full-system recovery. Start by protecting user data. Run targeted checks before repairs. Verify the rollback route, obtain approval and test after each change, including during normal use for delayed failures. No automatic deletion, unattended disk erasure or forced restart. Public demonstrations remain simulated.
+
+See the [PC Pilot checklist](skeleton/windows-maintenance/pc-pilot-checklist.md), [PowerShell commands](skeleton/windows-maintenance/powershell-commands.md), [Command Prompt and BAT reference](skeleton/windows-maintenance/windows-command-prompt.md) and [rollback rules](skeleton/windows-update-backup-and-rollback.md).
+
+Status: documentation recorded. App integration, launcher implementation and Windows testing pending.
