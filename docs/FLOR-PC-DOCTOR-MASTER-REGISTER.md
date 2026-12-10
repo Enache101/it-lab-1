@@ -154,3 +154,9 @@ Acceptance: check an existing guide, an unfamiliar topic with no local result, a
 Before installing any app, driver or system update, show the proposed change, secure the appropriate recovery files, verify a usable rollback route and obtain explicit approval. Skip changes whose recovery route is unverified. Test each change before starting another, stop on failure and never force a restart. See the [backup and rollback rules](skeleton/windows-update-backup-and-rollback.md).
 
 Status: recorded as a requirement. Launcher implementation and Windows verification are pending.
+
+## Windows reinstall and full-system rollback (2026-12-10)
+
+Support a clean Windows installation from official bootable USB media and a separate, boot-tested recovery USB for restoring a dated, verified full-system image from external storage. Keep the last known-good image and rollback assets after installation so failures that appear later can still be recovered. Preserve files created after the image before restoring. Require owner approval and target-disk verification for destructive actions. See the [Windows backup and rollback rules](skeleton/windows-update-backup-and-rollback.md).
+
+Status: requirements recorded. Launcher workflow and physical-device verification pending.
