@@ -474,3 +474,9 @@ Mr Data: independently test the public build and record device, version, pass/fa
 - Owner screenshot shows the v0.4.17 homepage rendered with Airplane Mode on and no Wi-Fi icon. This shows the page was visible offline; a fresh offline launch was not independently confirmed.
 - Offline screenshot shows amber “Update !”; owner describes the warning as red and reports the button returned to green after reconnecting. Connectivity feedback observed; no version upgrade verified. Work: distinguish offline status from a newer release with text, not colour alone.
 - PC Pilot Checklist is visible on iPhone. The default “Your checks” list showed three numbered instructions and no completion controls. Persistence of checklist settings or progress across a version update is still unverified. Offline Search/PDF, physical update and phone-to-PC checks remain open. No app code or settings changed.
+
+### Physical iPhone follow-up: offline search and PDF — 11 December 2026
+
+- v0.4.17, iPhone in Airplane Mode with no Wi-Fi indicator: Smart Search returned **Windows storage guide (PDF)** for `Window storage PDF`. Offline search passed for this query in the open app; fresh launch remains unverified.
+- Opening the result offline did not display the PDF. Screenshots show an iOS insecure-connection warning and a Safari no-internet error. This does not establish an online HTTPS fault or the cause of the offline failure. Do not bypass the warning.
+- Work Development: verify the exact PDF target uses HTTPS online. If this guide is intended for offline use, make it available in the installed app; otherwise label it **Internet required** and give a clear offline message without opening a failing browser view. Retest on physical iPhone; no storage reset or reinstall. No code, hosting, IT Lab or private dashboard changes by Dot.
