@@ -265,3 +265,9 @@ Mr Data: independently test the public build and record device, version, pass/fa
 
 - **Pass, Dell / Edge:** Step 1 **Copy command** pasted `winver` into a browser text field, confirmed by the owner's screenshot. The command was not run. This closes the Step 1 Windows clipboard check only; iPhone Safari/Home Screen paste remains open.
 - **Windows VM deferred:** Hyper-V is available, but the host had only 4.3 GB RAM available at the latest check. No VM was created or started. Browser testing can continue separately. No app code, production settings or private dashboard changed.
+
+### Physical iPhone follow-up: offline search and PDF — 11 December 2026
+
+- v0.4.17, iPhone in Airplane Mode with no Wi-Fi indicator: Smart Search returned **Windows storage guide (PDF)** for `Window storage PDF`. Offline search passed for this query in the open app; fresh launch remains unverified.
+- Opening the result offline did not display the PDF. Screenshots show an iOS insecure-connection warning and a Safari no-internet error. This does not establish an online HTTPS fault or the cause of the offline failure. Do not bypass the warning.
+- Work Development: verify the exact PDF target uses HTTPS online. If this guide is intended for offline use, make it available in the installed app; otherwise label it **Internet required** and give a clear offline message without opening a failing browser view. Retest on physical iPhone; no storage reset or reinstall. No code, hosting, IT Lab or private dashboard changes by Dot.
