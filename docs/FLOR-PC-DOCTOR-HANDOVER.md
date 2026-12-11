@@ -505,3 +505,7 @@ Proposed phone-first lesson: three short cards, one activity per card, about fiv
 3. Ask a trusted adult. Practise saying “I got a message that asks for my password. Can you check it with me?” Explain that a child can stop and ask even if they already clicked. Use an original illustration of the conversation.
 
 Acceptance: check on a narrow phone screen with large tap targets and readable text. A learner should be able to say where their practice file went, identify a reason to pause before opening a link, and know who to ask. Keep content and media offline eligibility a design decision until the current PDF work is resolved.
+
+### Computer Basics for beginners
+
+Original first lesson copy is drafted in [Computer Basics — first steps](lessons/computer-basics-first-steps.md). It uses Find → Learn → Fix for saving and reopening homework, checking an unexpected link and asking a trusted adult. Work Development owns Learning integration after offline PDF and Back to results. Mr Idea Man owns original visual design. Artwork, mobile integration and device testing are pending. No production change.
