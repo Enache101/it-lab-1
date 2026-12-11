@@ -172,3 +172,25 @@ Status: documentation recorded. App integration, launcher implementation and Win
 ## PC Pilot resource and cleanup review (2026-12-10)
 
 Add a read-only view of per-app RAM, CPU and disk activity, plus storage used by installed apps, caches and offline AI models. Distinguish live readings from disk footprint, note update activity, and label last use as unknown where evidence is unavailable. Suggest a suitable installed local AI model based on available RAM and user needs. Let users review Keep or Remove options with estimated savings, dependencies and explicit approval before changes. See the [PC Pilot Checklist](skeleton/windows-maintenance/pc-pilot-checklist.md). Status: future requirement. Implementation and Windows testing pending.
+
+## 11 December 2026 — Delivery checklist and Development DNA
+
+### Completed and recorded
+
+- [x] Public trial v0.4.13 deployed as Sites v17, source `b3810221f4311fea9c202e03473103de62ac6495`. Dot confirmed signed-out cloud Chrome access, the manual PC Pilot Checklist and a working Windows storage PDF result. The approved Apple touch icon is served.
+- [x] Live features include Tips & Tricks and Magazine, predictive local Smart Search, Mr Green and public PDF retrieval, the Learning Mind Map, optional skill selection, manual PC Pilot Checklist, Lite/Standard/Enhanced modes, the Update control, repair video, simulated Find–Learn–Fix and Continue on PC public-link controls. Device-level acceptance remains open below.
+- [x] Checked the publish queue. Sites v17 is the latest saved public build. Design preview v5 (`5a862377`) is separate. The accessible Enache101 source mirror reaches v0.3.0 (`43df339a`); e505 access returned 404, so unseen work there is unverified.
+
+### Next work in order
+
+- [ ] **Work · iPhone Home Screen update.** Inspect install metadata and the missing manifest. Verify name, icon and version in Safari and the existing Home Screen app. Save a checklist item, update in place, reopen and compare progress. Preserve the existing installation and saved data. Dot records the real iPhone result.
+- [ ] **Work · Offline use (PC-019).** After an online visit, reopen in airplane mode and exercise the checklist, core lessons, local search and basic Mr Green guidance. Verify a clear fallback for online-only features and unavailable downloads. Idea Man specifies which lessons and PDFs are available offline by default.
+- [ ] **Work · Phone-to-PC sharing (PC-059/060).** Send a public guide via native iPhone sharing and open it on a receiving PC. Verify clipboard contents and manual URL fallback, including when sharing is unavailable or cancelled. Share only the selected public link. Dot records both devices and the destination.
+- [ ] **Dot · Compatibility.** After the iPhone checks, cover Android, older and newer PCs, portrait and landscape, PDF open/download and denied permissions. Record actual devices and label browser emulation separately.
+- [ ] **Idea Man · Later decisions.** Set the offline content list and decide whether QR/code pairing or progress transfer is needed. Track the permanent domain separately and use the current public address for the in-place update test.
+- [ ] **Work · Separate Windows maintenance track.** Start with read-only inventory and the documented launcher checklist. Verify backup and rollback before any approved write or repair. Public trial repairs stay off, and Smart Scheduler and real OS repair remain outside the verified trial.
+
+### How to record future work
+
+- Work claims implementation before editing shared areas. Idea Man owns design and acceptance criteria. Dot records independent checks. Check for overlap on the manifest, Update control, offline storage and Continue on PC before starting.
+- For each change record the requirement ID, owner, status and date, design decision, affected files, branch and commit, build and deployment, test result and device, blocker, next step and rollback. Mark an item complete when the recorded evidence meets its acceptance criteria. Keep the existing requirements and release history as the Development DNA record.
