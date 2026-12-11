@@ -32,3 +32,12 @@ Start with Windows version, free SSD space and RAM, then review Defender, GPT4Al
 ### Find → Learn → Fix command guide — v0.4.17
 
 Work Development published source `b7c316fc22db6d4b79517adf6da725b341b0f7e0`. Find includes Task Manager checks for live CPU, disk and startup alongside storage, RAM, protection and inventory. Learn explains how to compare evidence. Fix suggests the smallest action and offers a clearly labelled manual Defender quick scan for suspected malware. The public site does not run commands or automate repairs. Local step-order and final scan command checks passed. Next: hands-on Windows checks and iPhone clipboard verification. Extend symptom coverage in future using the same order.
+
+### Device history and before-and-after comparison — 11 December 2026
+
+- **Find:** Before each approved change, record the symptom, test conditions, relevant readings and current app or driver version in a dated Before folder.
+- **Learn:** Verify the recovery route before a change. Save the previous trusted installer or driver package and any needed settings or data backup. Record the exact version and recovery instructions. For Windows changes, link to the verified full-system image and recovery media. Skip a change if its recovery route cannot be verified.
+- **Fix:** Change one item at a time and repeat the same check under comparable conditions. Save the results in After and record what improved, what did not, and any later recurrence. Keep the last known-good recovery files. Require explicit approval before removing anything or restoring a backup.
+- **Device DNA folder:** Keep Before, After and Recovery records on the user's device or approved backup drive. Keep personal logs, screenshots, installers, recovery keys and backup images out of GitHub and the public trial. Record only requirements and redacted test evidence in GitHub.
+
+Owner: Work Development. Status: future requirement. Folder creation, comparison and recovery workflow are not implemented in the public trial. Keep automated repairs off.
