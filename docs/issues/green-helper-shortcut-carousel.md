@@ -17,3 +17,7 @@ Both public apps display ten suggestions inside the empty Green Helper search fi
 | Mr. PC Doctor | [0.4.9](https://flor-the-pc-doctor.swiftlatte64.chatgpt.site/?release=0.4.9#assistant) | `9ce5d8835d10741024696f89b4c34e43f2e0c041` |
 
 Live desktop Chrome checks: the IT Lab carousel reached Scrum framework and typing Sc showed the Scrum lesson and PDF. PC Doctor rotated back to Windows storage PDF and submitting it returned the guide. Physical iPhone verification remains pending.
+
+## Main Smart Search rollout — 11 December 2026
+
+Extend the shared in-field suggestion carousel to the main Smart Search bar. Mr. PC Doctor is first, with rotating suggestions in Smart Search and Mr Green. Preserve typed and dictated queries, reduced motion and one-second right-to-left rotation. IT Lab's main Smart Search carousel is deferred until IT Lab work resumes next year. Its Green Helper carousel remains available.
