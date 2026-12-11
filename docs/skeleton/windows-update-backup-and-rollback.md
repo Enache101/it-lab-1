@@ -24,3 +24,12 @@ References: [Microsoft System Restore](https://support.microsoft.com/en-us/windo
 - For a Windows 11 to Windows 10 reversal, treat Windows' built-in Go back option as time-limited, usually 10 days. Plan around the verified pre-upgrade disk image. Before reconnecting a restored Windows 10 system, confirm applicable support or ESU coverage and advise the owner of the security trade-off. Do not promise a rollback if no working recovery route is available.
 
 References: [Microsoft installation media](https://support.microsoft.com/en-us/windows/deployment/install-upgrade/create-installation-media-for-windows), [Microsoft Go back](https://support.microsoft.com/en-us/windows/deployment/install-upgrade/go-back-to-the-previous-version-of-windows), [Veeam Agent Free](https://www.veeam.com/products/free/microsoft-windows).
+
+### Device history and before-and-after comparison — 11 December 2026
+
+- **Find:** Before each approved change, record the symptom, test conditions, relevant readings and current app or driver version in a dated Before folder.
+- **Learn:** Verify the recovery route before a change. Save the previous trusted installer or driver package and any needed settings or data backup. Record the exact version and recovery instructions. For Windows changes, link to the verified full-system image and recovery media. Skip a change if its recovery route cannot be verified.
+- **Fix:** Change one item at a time and repeat the same check under comparable conditions. Save the results in After and record what improved, what did not, and any later recurrence. Keep the last known-good recovery files. Require explicit approval before removing anything or restoring a backup.
+- **Device DNA folder:** Keep Before, After and Recovery records on the user's device or approved backup drive. Keep personal logs, screenshots, installers, recovery keys and backup images out of GitHub and the public trial. Record only requirements and redacted test evidence in GitHub.
+
+Owner: Work Development. Status: future requirement. Folder creation, comparison and recovery workflow are not implemented in the public trial. Keep automated repairs off.
