@@ -282,3 +282,7 @@ Mr Data: independently test the public build and record device, version, pass/fa
 ### Owner-reported iPhone PDF navigation gap — 11 December 2026
 
 Florin reports that the PDF opens online on his iPhone but the view offers no obvious way back to the app. Work Development: add a persistent, clearly labelled **Back to results** or **Close PDF** control in an app-owned reader or guide view. Restore the previous search text, results and position without resetting checklist state. Ensure page navigation is available for multi-page guides if the reader does not provide it. Keep **Open in Safari** or **Download PDF** optional rather than relying on browser chrome as the only route back. Test the Windows storage guide from Smart Search on physical iPhone Home Screen and Safari, including opening a second result after returning. Coordinate with the offline recovery work; Dot to verify. Owner report, not independently reproduced; no release claimed.
+
+### Computer Basics for beginners
+
+Original first lesson copy is drafted in [Computer Basics — first steps](lessons/computer-basics-first-steps.md). It uses Find → Learn → Fix for saving and reopening homework, checking an unexpected link and asking a trusted adult. Work Development owns Learning integration after offline PDF and Back to results. Mr Idea Man owns original visual design. Artwork, mobile integration and device testing are pending. No production change.
