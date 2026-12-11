@@ -491,3 +491,17 @@ Mr Data: independently test the public build and record device, version, pass/fa
 ### Owner-reported iPhone PDF navigation gap — 11 December 2026
 
 Florin reports that the PDF opens online on his iPhone but the view offers no obvious way back to the app. Work Development: add a persistent, clearly labelled **Back to results** or **Close PDF** control in an app-owned reader or guide view. Restore the previous search text, results and position without resetting checklist state. Ensure page navigation is available for multi-page guides if the reader does not provide it. Keep **Open in Safari** or **Download PDF** optional rather than relying on browser chrome as the only route back. Test the Windows storage guide from Smart Search on physical iPhone Home Screen and Safari, including opening a second result after returning. Coordinate with the offline recovery work; Dot to verify. Owner report, not independently reproduced; no release claimed.
+
+### Future Learning lesson — Helping Kids Get Started with Computers
+
+Owner: Work Development. Design: coordinate with Mr Idea Man before creating artwork. Status: planned, no build or device tests yet. Queue after offline PDF and Back to results fixes.
+
+Reference lead: “Help your kids with computer”, possibly a desktop folder or browser item on Florin’s Dell. No matching Library title was identified. Ask for a link, file name or screenshot when available and review it only to note useful topics. Write all examples, activities and illustrations from scratch. Preserve existing source attribution where appropriate and do not reuse its wording, art or layout.
+
+Proposed phone-first lesson: three short cards, one activity per card, about five minutes total. Practise with example files and inert messages.
+
+1. Save and find homework. Save a practice document as `My-Weather-Homework.docx` in a `Schoolwork` folder. Close it and use the folder or search to find and open it again. Use an original folder-and-file illustration.
+2. Spot a suspicious link. Compare a mock school message with an unexpected message claiming “Your homework will be deleted today. Sign in here.” Ask what feels wrong. Keep the link inactive and explain how to open the school portal through the usual route. Use original message cards.
+3. Ask a trusted adult. Practise saying “I got a message that asks for my password. Can you check it with me?” Explain that a child can stop and ask even if they already clicked. Use an original illustration of the conversation.
+
+Acceptance: check on a narrow phone screen with large tap targets and readable text. A learner should be able to say where their practice file went, identify a reason to pause before opening a link, and know who to ask. Keep content and media offline eligibility a design decision until the current PDF work is resolved.
