@@ -232,3 +232,15 @@ Work Development published source `b7c316fc22db6d4b79517adf6da725b341b0f7e0`. Fi
 - **Device DNA folder:** Keep Before, After and Recovery records on the user's device or approved backup drive. Keep personal logs, screenshots, installers, recovery keys and backup images out of GitHub and the public trial. Record only requirements and redacted test evidence in GitHub.
 
 Owner: Work Development. Status: future requirement. Folder creation, comparison and recovery workflow are not implemented in the public trial. Keep automated repairs off.
+
+### Mr Green plain-English conversations — 11 December 2026
+
+Users should be able to speak naturally or type, describe a symptom in their own words and continue with follow-ups. Offer optional spoken replies and editable transcripts. Provide a typing fallback when the microphone is unavailable or declined. Keep approved Mr Green appearance.
+
+- Find: Acknowledge the symptom in simple terms. Ask one short question at a time when needed. Retain the relevant context within the conversation.
+- Learn: Explain what each check can tell the user and what remains uncertain. Explain technical terms only when needed.
+- Fix: Give one safe action at a time, wait for the result and adapt. Explain where to click, what to expect and when to stop. For changes, follow existing backup, approval and rollback rules. Keep automated repairs off in the public trial.
+
+Acceptance: Test a spoken and typed “My laptop gets slow when I open Chrome”, follow with “It started yesterday”, and check that the answer uses the earlier context without jumping to an unrelated issue. Test microphone denial, transcript correction, optional spoken playback, one-step guidance and clear offline fallback. Do not represent dictation or search results as a full conversation.
+
+Owner: Work Development. Status: future requirement. Build and device verification pending.
