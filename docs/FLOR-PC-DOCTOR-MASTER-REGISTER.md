@@ -286,3 +286,7 @@ Florin reports that the PDF opens online on his iPhone but the view offers no ob
 ### Computer Basics for beginners
 
 Original first lesson copy is drafted in [Computer Basics — first steps](lessons/computer-basics-first-steps.md). It uses Find → Learn → Fix for saving and reopening homework, checking an unexpected link and asking a trusted adult. Work Development owns Learning integration after offline PDF and Back to results. Mr Idea Man owns original visual design. Artwork, mobile integration and device testing are pending. No production change.
+
+### Learning paths for all ages and experience levels
+
+Use existing self-selected levels as changeable starting preferences, with optional skill checks and progression by topic. Apply the [adaptive learning rules](skeleton/adaptive-learning-path.md) to Computer Basics and future lessons. Status: design requirement. Build and testing follow the offline PDF and Back to results work.
