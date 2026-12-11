@@ -433,3 +433,15 @@ Work Development published source `b7c316fc22db6d4b79517adf6da725b341b0f7e0`. Fi
 Owner: Work Development. Status: future requirement. Folder creation, comparison and recovery workflow are not implemented in the public trial. Keep automated repairs off.
 
 **Mr Dot — independent verification request from Florin:** Open the [public Mr. PC Doctor trial](https://flor-the-pc-doctor.swiftlatte64.chatgpt.site/?release=0.4.17#commands). Check Find → Learn → Fix, the basic slowdown checks, the manual Defender scan wording and one-command copying. Use the home Dell if your session is already connected, and leave the browser open on Mr. PC Doctor afterwards. Do not run installs, repairs or deletions during this review. Record the release, device and browser, pass/fail results, blocker and next step here and in the master checklist. Device access and independent results have not yet been confirmed.
+
+### Mr Green plain-English conversations — 11 December 2026
+
+Users should be able to speak naturally or type, describe a symptom in their own words and continue with follow-ups. Offer optional spoken replies and editable transcripts. Provide a typing fallback when the microphone is unavailable or declined. Keep approved Mr Green appearance.
+
+- Find: Acknowledge the symptom in simple terms. Ask one short question at a time when needed. Retain the relevant context within the conversation.
+- Learn: Explain what each check can tell the user and what remains uncertain. Explain technical terms only when needed.
+- Fix: Give one safe action at a time, wait for the result and adapt. Explain where to click, what to expect and when to stop. For changes, follow existing backup, approval and rollback rules. Keep automated repairs off in the public trial.
+
+Acceptance: Test a spoken and typed “My laptop gets slow when I open Chrome”, follow with “It started yesterday”, and check that the answer uses the earlier context without jumping to an unrelated issue. Test microphone denial, transcript correction, optional spoken playback, one-step guidance and clear offline fallback. Do not represent dictation or search results as a full conversation.
+
+Owner: Work Development. Status: future requirement. Build and device verification pending.
