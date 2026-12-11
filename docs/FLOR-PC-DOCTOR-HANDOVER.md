@@ -393,3 +393,7 @@ Florin requested a quick handover and is relaying the same request through the t
 - For each change record the requirement ID, owner, status and date, design decision, affected files, branch and commit, build and deployment, test result and device, blocker, next step and rollback. Mark an item complete when the recorded evidence meets its acceptance criteria. Keep the existing requirements and release history as the Development DNA record.
 
 [Master register checklist](FLOR-PC-DOCTOR-MASTER-REGISTER.md#11-december-2026--delivery-checklist-and-development-dna)
+
+### Mr Green visual approval — 11 December 2026
+
+- [x] Florin confirmed that the Mr. PC Doctor Green Helper looks as intended. Use the current appearance as the approved visual reference for future work. Functional acceptance remains tracked in the delivery checklist.
