@@ -418,3 +418,7 @@ Keep automated repairs off in the public trial. Keep IT Lab and the private dash
 ### Ordered Windows command walkthrough — v0.4.16
 
 Start with Windows version, free SSD space and RAM, then review Defender, GPT4All if relevant, app updates and driver packages. Display one read-only command at a time and let the user read the result before moving to the adjacent step. Keep repairs separate. Work Development published source `1e9efe09c133f59d6308ef9bc7eb6aa4e2e8bd1e`; local navigation checks passed. Physical iPhone and Windows verification are pending.
+
+### Find → Learn → Fix command guide — v0.4.17
+
+Work Development published source `b7c316fc22db6d4b79517adf6da725b341b0f7e0`. Find includes Task Manager checks for live CPU, disk and startup alongside storage, RAM, protection and inventory. Learn explains how to compare evidence. Fix suggests the smallest action and offers a clearly labelled manual Defender quick scan for suspected malware. The public site does not run commands or automate repairs. Local step-order and final scan command checks passed. Next: hands-on Windows checks and iPhone clipboard verification. Extend symptom coverage in future using the same order.
