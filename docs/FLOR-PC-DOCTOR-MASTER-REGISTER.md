@@ -244,3 +244,13 @@ Users should be able to speak naturally or type, describe a symptom in their own
 Acceptance: Test a spoken and typed “My laptop gets slow when I open Chrome”, follow with “It started yesterday”, and check that the answer uses the earlier context without jumping to an unrelated issue. Test microphone denial, transcript correction, optional spoken playback, one-step guidance and clear offline fallback. Do not represent dictation or search results as a full conversation.
 
 Owner: Work Development. Status: future requirement. Build and device verification pending.
+
+### Verification and isolated Windows testing — 11 December 2026
+
+Work Development verified that the live endpoint reports v0.4.17 and serves the PC Pilot Checklist, Mr Green and the ordered command guide, including the manual Defender scan. Earlier local command navigation checks passed. This is an availability check; independent functional, installed-iPhone and physical PC tests remain pending. No newer build was confirmed waiting to publish.
+
+Work Development next: test existing iPhone Home Screen update and saved progress first, then offline reopening, checklist and search, and finally open a shared public guide on a real PC. An actual upgrade test needs an older installed version and a newer available build. Keep public automated repairs off.
+
+Mr Idea Man: use the approved Mr Green design. Specify offline lessons/PDFs and unavailable-resource states. QR pairing, progress transfer and offline resource selection remain design decisions. Coordinate the resource list with Work Development before editing the offline scope.
+
+Mr Data: independently test the public build and record device, version, pass/fail, blocker and next action. Work Development owns setting up a disposable Windows test VM with a checkpoint and a sanitised profile approximating the owner's laptop. Follow the [VM verification protocol](skeleton/windows-maintenance/vm-verification.md) before testing any change on a real device. A connected Windows host with virtualisation support and an installed iPhone are needed. VM provisioning and independent verification are pending. Keep IT Lab and the private dashboard untouched.
