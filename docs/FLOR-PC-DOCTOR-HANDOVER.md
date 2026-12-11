@@ -509,3 +509,11 @@ Acceptance: check on a narrow phone screen with large tap targets and readable t
 ### Computer Basics for beginners
 
 Original first lesson copy is drafted in [Computer Basics — first steps](lessons/computer-basics-first-steps.md). It uses Find → Learn → Fix for saving and reopening homework, checking an unexpected link and asking a trusted adult. Work Development owns Learning integration after offline PDF and Back to results. Mr Idea Man owns original visual design. Artwork, mobile integration and device testing are pending. No production change.
+
+### Owner request: Windows won’t start — Recovery USB guide (11 December 2026)
+
+Planned phone-first Learning guide; Work Development owns implementation, Mr Idea Man visual flow, Dot verifies. Queue behind current iPhone PDF fixes. No repair automation or bundled Windows images.
+
+- **Find:** Distinguish a Windows blue-screen stop code from BIOS/UEFI and from a device that will not power on. Start with built-in Windows Recovery Environment if available; USB is a fallback, not a universal fix.
+- **Learn:** Explain recovery drive vs. bootable installation media. An iPhone can store or transfer a file, but copying an ISO to a normal USB does not make it bootable. Do not promise iPhone-only creation. Use the official Microsoft or device-maker process, confirm Windows version/architecture and hardware, and recommend preparing a clearly labelled blank USB on a working Windows PC in advance. Warn that creating media can erase the selected USB. Link to [Microsoft media instructions](https://support.microsoft.com/en-gb/windows/deployment/install-upgrade/create-installation-media-for-windows) and [Microsoft recovery options](https://support.microsoft.com/en-gb/windows/experience/backup-recovery/recovery-options-in-windows).
+- **Fix:** Guide users towards repair tools before reset/reinstall; show the backup and private BitLocker recovery-key checkpoint before any destructive choice. Never collect recovery keys. Avoid BIOS or security-setting changes as a default and never offer automatic repair in the public trial. Make the guide available to save in advance on a phone and test the recovery decision flow on a disposable Windows VM with a checkpoint first; physical USB boot and OEM menus require separate verification. Do not test changes on the owner’s real Dell.
