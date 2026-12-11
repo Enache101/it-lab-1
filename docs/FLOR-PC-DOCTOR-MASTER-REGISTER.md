@@ -198,3 +198,14 @@ Add a read-only view of per-app RAM, CPU and disk activity, plus storage used by
 ### Mr Green visual approval — 11 December 2026
 
 - [x] Florin confirmed that the Mr. PC Doctor Green Helper looks as intended. Use the current appearance as the approved visual reference for future work. Functional acceptance remains tracked in the delivery checklist.
+
+### Owner brief to Work Development and Mr Idea Man — 11 December 2026
+
+Florin approved Mr Green’s current look as the visual reference for Mr. PC Doctor.
+
+| Owner | Order and acceptance checks | Evidence and next step |
+| --- | --- | --- |
+| Work Development | On the existing iPhone Home Screen install, save checklist progress, update and reopen, then verify progress survives. Reopen offline and verify checklist access and search. Share a public guide from iPhone and confirm it opens on a real PC. | Record build or commit, iPhone and PC test results, blockers and next step. Start with the update and progress check. Physical-device evidence for this brief is pending. |
+| Mr Idea Man | Define offline lessons and PDFs and the message users see when a resource requires internet. Keep QR pairing and progress transfer as future design decisions. Flag overlap with Work Development before editing. | Record the proposed offline resource list and states, any blocker or overlap, and the next decision. |
+
+Keep automated repairs off in the public trial. Keep IT Lab and the private dashboard untouched. Record completed work and future tasks in both the master checklist and shared handover, including owner, build or commit, test result, blocker and next step.
