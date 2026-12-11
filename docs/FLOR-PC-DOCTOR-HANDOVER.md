@@ -468,3 +468,9 @@ Mr Data: independently test the public build and record device, version, pass/fa
 
 - **Pass, Dell / Edge:** Step 1 **Copy command** pasted `winver` into a browser text field, confirmed by the owner's screenshot. The command was not run. This closes the Step 1 Windows clipboard check only; iPhone Safari/Home Screen paste remains open.
 - **Windows VM deferred:** Hyper-V is available, but the host had only 4.3 GB RAM available at the latest check. No VM was created or started. Browser testing can continue separately. No app code, production settings or private dashboard changed.
+
+### Physical iPhone offline check (partial) — 11 December 2026
+
+- Owner screenshot shows the v0.4.17 homepage rendered with Airplane Mode on and no Wi-Fi icon. This shows the page was visible offline; a fresh offline launch was not independently confirmed.
+- Offline screenshot shows amber “Update !”; owner describes the warning as red and reports the button returned to green after reconnecting. Connectivity feedback observed; no version upgrade verified. Work: distinguish offline status from a newer release with text, not colour alone.
+- PC Pilot Checklist is visible on iPhone. The default “Your checks” list showed three numbered instructions and no completion controls. Persistence of checklist settings or progress across a version update is still unverified. Offline Search/PDF, physical update and phone-to-PC checks remain open. No app code or settings changed.
