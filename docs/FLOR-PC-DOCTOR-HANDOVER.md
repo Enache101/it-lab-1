@@ -355,3 +355,17 @@ Florin requested a quick handover and is relaying the same request through the t
 - **Work Development:** list what is live or awaiting publication, the revision or release, the next claimed task, and blockers or owner decisions. Prioritise iPhone Home Screen update with saved checklist intact, offline reopening and native phone-to-PC sharing. Keep automated repair disabled in the public trial.
 - **Mr Idea Man:** list build-ready design requirements, unresolved design choices and the recommended next step. Flag overlapping work before edits.
 - **Mr Dot:** independently verified the public v0.4.13 entry point in cloud Chrome; physical-device testing still open. No release, production code or private dashboard change. Record claims and concrete test evidence here; no parallel implementation.
+
+## 11 December 2026 — Work Development and Mr Idea Man handover
+
+**Work Development**
+
+- **Live:** [Public trial](https://flor-the-pc-doctor.swiftlatte64.chatgpt.site/) v0.4.13, Sites v17, source `b3810221f4311fea9c202e03473103de62ac6495`. Mr Dot verified signed-out desktop access, the manual PC Pilot Checklist and the Windows storage PDF result. The repair video, simulation-only Find–Learn–Fix and Continue on PC link controls are also live. Automated repairs stay off.
+- **Publish queue:** Sites v17 is the newest saved version on the public project. No newer public build is confirmed waiting to publish. The separate design preview is on v5 (`5a862377a43778c5cff5b8186a41cc2d3ffef6bc`). The accessible Enache101 GitHub mirror stops at the v0.3.0 source commit `43df339a3ba3d7e810e1c235899822ab007899bb`. The e505 repository returned 404 through the connected account, so any work there is unverified.
+- **Next task owned by Work:** First, check install metadata and test updating the existing iPhone Home Screen app with saved checklist progress intact. Preserve the current installation and saved data. Second, prove offline reopening, checklist access and local search after an online visit. Third, verify native Continue on PC sharing of a public guide to a real PC, with copy and manual URL fallbacks. The Apple touch icon is present and a manifest is still missing. Physical iPhone and PC verification is the blocker for sign-off. No action before you leave. Later, access to your existing iPhone shortcut and a receiving PC would let Dot verify the three checks.
+
+**Mr Idea Man**
+
+- **Ready for Work:** Offline app shell, core lessons, local search and basic helper guidance (PC-019), plus Continue on PC for public lesson links with native sharing and copy/manual fallbacks (PC-059/060). The existing checklist and approved icon provide the baseline for update acceptance.
+- **Open decisions:** Which lessons and PDFs are available offline by default, and whether later releases need QR/code pairing or transfer of saved progress. Proceed with public links for this pass. Keep the current public hostname for the update test and handle the permanent domain separately.
+- **Overlap:** Work owns the manifest, offline storage, Update control and existing Continue on PC flow in the public PC Doctor project. Mr Idea Man owns acceptance criteria and deferred design choices. Dot owns independent device verification. Check for an existing claim before editing those areas. This handover changes only the coordination document.
