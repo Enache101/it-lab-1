@@ -496,7 +496,7 @@ Florin reports that the PDF opens online on his iPhone but the view offers no ob
 
 Owner: Work Development. Design: coordinate with Mr Idea Man before creating artwork. Status: planned, no build or device tests yet. Queue after offline PDF and Back to results fixes.
 
-Reference lead: “Help your kids with computer”, possibly a desktop folder or browser item on Florin’s Dell. No matching Library title was identified. Ask for a link, file name or screenshot when available and review it only to note useful topics. Write all examples, activities and illustrations from scratch. Preserve existing source attribution where appropriate and do not reuse its wording, art or layout.
+Reference reviewed: *Help Your Kids with Computer Science*, DK (Dorling Kindersley), 2018. Relevant topics are local and cloud storage, searching for files, phishing and online safety conversations. Use these only to inform topic selection. Add a simple prompt to notice the save location before closing a file, and use an inert mock message to practise checking with a trusted adult through a known route. Create all examples, activities, artwork and layout independently. Keep the supplied PDF private.
 
 Proposed phone-first lesson: three short cards, one activity per card, about five minutes total. Practise with example files and inert messages.
 
