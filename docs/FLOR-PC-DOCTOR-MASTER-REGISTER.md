@@ -194,3 +194,7 @@ Add a read-only view of per-app RAM, CPU and disk activity, plus storage used by
 
 - Work claims implementation before editing shared areas. Idea Man owns design and acceptance criteria. Dot records independent checks. Check for overlap on the manifest, Update control, offline storage and Continue on PC before starting.
 - For each change record the requirement ID, owner, status and date, design decision, affected files, branch and commit, build and deployment, test result and device, blocker, next step and rollback. Mark an item complete when the recorded evidence meets its acceptance criteria. Keep the existing requirements and release history as the Development DNA record.
+
+### Mr Green visual approval — 11 December 2026
+
+- [x] Florin confirmed that the Mr. PC Doctor Green Helper looks as intended. Use the current appearance as the approved visual reference for future work. Functional acceptance remains tracked in the delivery checklist.
