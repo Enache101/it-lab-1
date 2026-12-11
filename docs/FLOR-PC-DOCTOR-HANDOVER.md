@@ -369,3 +369,27 @@ Florin requested a quick handover and is relaying the same request through the t
 - **Ready for Work:** Offline app shell, core lessons, local search and basic helper guidance (PC-019), plus Continue on PC for public lesson links with native sharing and copy/manual fallbacks (PC-059/060). The existing checklist and approved icon provide the baseline for update acceptance.
 - **Open decisions:** Which lessons and PDFs are available offline by default, and whether later releases need QR/code pairing or transfer of saved progress. Proceed with public links for this pass. Keep the current public hostname for the update test and handle the permanent domain separately.
 - **Overlap:** Work owns the manifest, offline storage, Update control and existing Continue on PC flow in the public PC Doctor project. Mr Idea Man owns acceptance criteria and deferred design choices. Dot owns independent device verification. Check for an existing claim before editing those areas. This handover changes only the coordination document.
+
+## 11 December 2026 — Delivery checklist and Development DNA
+
+### Completed and recorded
+
+- [x] Public trial v0.4.13 deployed as Sites v17, source `b3810221f4311fea9c202e03473103de62ac6495`. Dot confirmed signed-out cloud Chrome access, the manual PC Pilot Checklist and a working Windows storage PDF result. The approved Apple touch icon is served.
+- [x] Live features include Tips & Tricks and Magazine, predictive local Smart Search, Mr Green and public PDF retrieval, the Learning Mind Map, optional skill selection, manual PC Pilot Checklist, Lite/Standard/Enhanced modes, the Update control, repair video, simulated Find–Learn–Fix and Continue on PC public-link controls. Device-level acceptance remains open below.
+- [x] Checked the publish queue. Sites v17 is the latest saved public build. Design preview v5 (`5a862377`) is separate. The accessible Enache101 source mirror reaches v0.3.0 (`43df339a`); e505 access returned 404, so unseen work there is unverified.
+
+### Next work in order
+
+- [ ] **Work · iPhone Home Screen update.** Inspect install metadata and the missing manifest. Verify name, icon and version in Safari and the existing Home Screen app. Save a checklist item, update in place, reopen and compare progress. Preserve the existing installation and saved data. Dot records the real iPhone result.
+- [ ] **Work · Offline use (PC-019).** After an online visit, reopen in airplane mode and exercise the checklist, core lessons, local search and basic Mr Green guidance. Verify a clear fallback for online-only features and unavailable downloads. Idea Man specifies which lessons and PDFs are available offline by default.
+- [ ] **Work · Phone-to-PC sharing (PC-059/060).** Send a public guide via native iPhone sharing and open it on a receiving PC. Verify clipboard contents and manual URL fallback, including when sharing is unavailable or cancelled. Share only the selected public link. Dot records both devices and the destination.
+- [ ] **Dot · Compatibility.** After the iPhone checks, cover Android, older and newer PCs, portrait and landscape, PDF open/download and denied permissions. Record actual devices and label browser emulation separately.
+- [ ] **Idea Man · Later decisions.** Set the offline content list and decide whether QR/code pairing or progress transfer is needed. Track the permanent domain separately and use the current public address for the in-place update test.
+- [ ] **Work · Separate Windows maintenance track.** Start with read-only inventory and the documented launcher checklist. Verify backup and rollback before any approved write or repair. Public trial repairs stay off, and Smart Scheduler and real OS repair remain outside the verified trial.
+
+### How to record future work
+
+- Work claims implementation before editing shared areas. Idea Man owns design and acceptance criteria. Dot records independent checks. Check for overlap on the manifest, Update control, offline storage and Continue on PC before starting.
+- For each change record the requirement ID, owner, status and date, design decision, affected files, branch and commit, build and deployment, test result and device, blocker, next step and rollback. Mark an item complete when the recorded evidence meets its acceptance criteria. Keep the existing requirements and release history as the Development DNA record.
+
+[Master register checklist](FLOR-PC-DOCTOR-MASTER-REGISTER.md#11-december-2026--delivery-checklist-and-development-dna)
