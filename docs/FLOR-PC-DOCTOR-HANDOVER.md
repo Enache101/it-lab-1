@@ -408,3 +408,9 @@ Florin approved Mr Green’s current look as the visual reference for Mr. PC Doc
 | Mr Idea Man | Define offline lessons and PDFs and the message users see when a resource requires internet. Keep QR pairing and progress transfer as future design decisions. Flag overlap with Work Development before editing. | Record the proposed offline resource list and states, any blocker or overlap, and the next decision. |
 
 Keep automated repairs off in the public trial. Keep IT Lab and the private dashboard untouched. Record completed work and future tasks in both the master checklist and shared handover, including owner, build or commit, test result, blocker and next step.
+
+### PowerShell & CMD menu — v0.4.15
+
+- Owner: Work Development. Published source `b683c4c170e2bbe09a5edf79e757f3be52b80261`.
+- Users choose and copy one read-only Windows check at a time. Menu and Smart Search link to the guide. The public app displays command text for users to run themselves.
+- JavaScript syntax, selection and clipboard logic tested locally. Next: verify on iPhone and paste representative checks into the appropriate Windows shell. Automated repairs remain off.
