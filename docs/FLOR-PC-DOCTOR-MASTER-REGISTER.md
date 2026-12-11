@@ -215,3 +215,7 @@ Keep automated repairs off in the public trial. Keep IT Lab and the private dash
 - Owner: Work Development. Published source `b683c4c170e2bbe09a5edf79e757f3be52b80261`.
 - Users choose and copy one read-only Windows check at a time. Menu and Smart Search link to the guide. The public app displays command text for users to run themselves.
 - JavaScript syntax, selection and clipboard logic tested locally. Next: verify on iPhone and paste representative checks into the appropriate Windows shell. Automated repairs remain off.
+
+### Ordered Windows command walkthrough — v0.4.16
+
+Start with Windows version, free SSD space and RAM, then review Defender, GPT4All if relevant, app updates and driver packages. Display one read-only command at a time and let the user read the result before moving to the adjacent step. Keep repairs separate. Work Development published source `1e9efe09c133f59d6308ef9bc7eb6aa4e2e8bd1e`; local navigation checks passed. Physical iPhone and Windows verification are pending.
