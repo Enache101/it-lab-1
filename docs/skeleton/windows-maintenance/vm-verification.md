@@ -17,3 +17,9 @@
 - Test the existing installed iPhone Home Screen app on a physical iPhone: update and reopen with saved checklist progress, then reopen offline and check access and search. Share a public guide from iPhone, then open it on a real PC. Use test progress, and preserve existing user data.
 
 Report release or commit, tester, device or VM profile, steps, expected and actual result, evidence, blocker and next step. Mark unrun tests pending.
+
+## Separate the VM and the public service
+
+Start with a read-only Hyper-V readiness check on the Dell. Enable host features and reboot only at an agreed time. Use a disposable guest and a baseline checkpoint. Give it internet only when a test requires it. Do not expose remote access to the internet or connect the public app to the test guest or home PC. Use independent staging resources and test credentials. Keep automated repairs off in the public trial.
+
+Treat browser HTML and JavaScript as public. Keep secrets, signing keys and privileged operations server-side. Validate inputs and enforce permissions server-side. Keep public users away from arbitrary command execution, source changes and deployment. Verify these controls in staging before trusting submissions or enabling any new integration.
