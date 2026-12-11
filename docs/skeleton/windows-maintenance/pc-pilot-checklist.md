@@ -24,3 +24,7 @@
 - [ ] If a change fails, stop and review rollback. Save newer files before restoring an old image. Keep Outlook/account diagnosis separate from Windows maintenance.
 
 Future app behaviour: show the checklist under Find → Learn → Fix. Indicate which commands are read-only, scan-triggering or modifying, where they run, whether elevation applies and what to expect. Public app examples remain clearly labelled simulations. A downloaded launcher must get separate approval before applying changes. Validate on Windows 10 and 11 before release.
+
+### Ordered Windows command walkthrough — v0.4.16
+
+Start with Windows version, free SSD space and RAM, then review Defender, GPT4All if relevant, app updates and driver packages. Display one read-only command at a time and let the user read the result before moving to the adjacent step. Keep repairs separate. Work Development published source `1e9efe09c133f59d6308ef9bc7eb6aa4e2e8bd1e`; local navigation checks passed. Physical iPhone and Windows verification are pending.
