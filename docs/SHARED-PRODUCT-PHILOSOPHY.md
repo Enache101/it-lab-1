@@ -7,3 +7,6 @@ See [friendly experience requirements](FRIENDLY-EXPERIENCE-AND-PROGRESSIVE-DISCL
 
 ## PC-084 — Conversation-first adaptive assistance
 See [friendly experience requirements](FRIENDLY-EXPERIENCE-AND-PROGRESSIVE-DISCLOSURE.md): Green Helper first, quick/guided/visual/technical preferences independent of skill, accessible media, minimal interaction and approved automation for busy users. Recorded; implementation and verification pending.
+
+## PC-085 — Inclusive by default, no personal interrogation (owner correction, 2026-12-12)
+Supersedes any PC-084 suggestion to ask whether a user is tired, busy, disabled or about personal circumstances. Conversation-first default is concise, friendly, accessible, visual where useful, low-interaction and privacy-minimising for everyone. No mandatory onboarding questionnaire or personal circumstance/health/disability questions, no inference of such traits. Optional unobtrusive controls for voice, visual explanations, text size and technical detail, without requiring reasons or mode selection. Ask only task-relevant questions and necessary permission/safety confirmations; never omit material warnings. Apply shared principle to both apps and future projects. Test first launch without questionnaire, accessibility, optional controls and necessary consent. Recorded; implementation and independent verification pending.
