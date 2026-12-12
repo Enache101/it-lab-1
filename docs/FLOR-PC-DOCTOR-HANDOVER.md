@@ -553,3 +553,6 @@ See [Smart Script Generator](SMART-SCRIPT-GENERATOR.md): dynamically assemble ve
 
 ## PC-075 — Universal Diagnostic Engine
 See [Smart Script Generator](SMART-SCRIPT-GENERATOR.md) for canonical baseline diagnostics, conversational script assembly, consent and verification requirements. Recorded; implementation and testing pending.
+
+## PC-076/077 — Desktop Companion and portable diagnostic reports
+See [Desktop Companion and Diagnostic Reports](DESKTOP-COMPANION-AND-DIAGNOSTIC-REPORTS.md) for controlled PowerShell execution/output capture, scoped consent, local evidence analysis, printable PDF and user-approved WhatsApp/email sharing. Requirements recorded; implementation and independent verification pending.
