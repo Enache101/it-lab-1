@@ -7,3 +7,6 @@ Generate selectable-text printable PDF and optional structured local report from
 
 ## PC-078–080 — Permission Manager, Cleanup Crew and File Organiser
 See [canonical requirements](PERMISSIONS-CLEANUP-AND-FILE-ORGANISER.md): authorised restriction preflight before substantive diagnostics, scoped access, duplicate and cleanup review, reversible organisation and privacy-minimised PDF audit reports. Recorded; implementation and independent tests pending.
+
+## PC-083 — Friendly experience and progressive disclosure
+See [friendly experience requirements](FRIENDLY-EXPERIENCE-AND-PROGRESSIVE-DISCLOSURE.md): simple first-time experience, optional advanced controls, accessible visual explanations and beginner/professional PDF views. Reuse appropriate principles across apps. Recorded; implementation and independent tests pending.
