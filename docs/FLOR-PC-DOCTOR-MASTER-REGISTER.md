@@ -331,3 +331,6 @@ Canonical policy: [USER-RESPONSIBILITY-AND-SAFE-USAGE.md](USER-RESPONSIBILITY-AN
 
 ## PC-073 — Shared product philosophy and bidirectional learning reuse
 See [shared philosophy](SHARED-PRODUCT-PHILOSOPHY.md) and [BM522 learning policy](BM522-USER-RESPONSIBILITY-AND-LEARNING.md). Reuse visual learning, practice, feedback, accessibility, offline knowledge and freshness; preserve domain boundaries. Recorded, implementation pending.
+
+## PC-074 — Smart Script Generator
+See [Smart Script Generator](SMART-SCRIPT-GENERATOR.md): dynamically assemble verified task-specific procedures, explicit approval, conditional execution, progress, logs, verification and notification. Requirements recorded; implementation and independent tests pending.
