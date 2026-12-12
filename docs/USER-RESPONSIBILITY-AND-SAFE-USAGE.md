@@ -22,3 +22,6 @@ Adopt BM522 visual explanations, practice exercises, knowledge checks, feedback 
 
 ## PC-074 — Smart Script Generator
 See [Smart Script Generator](SMART-SCRIPT-GENERATOR.md): dynamically assemble verified task-specific procedures, explicit approval, conditional execution, progress, logs, verification and notification. Requirements recorded; implementation and independent tests pending.
+
+## PC-075 — Universal Diagnostic Engine
+See [Smart Script Generator](SMART-SCRIPT-GENERATOR.md) for canonical baseline diagnostics, conversational script assembly, consent and verification requirements. Recorded; implementation and testing pending.
