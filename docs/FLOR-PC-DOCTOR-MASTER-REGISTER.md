@@ -364,3 +364,6 @@ Outstanding on the outside, powerful on the inside. Like a welcoming ready-to-li
 
 ## PC-087 — Integrated product vision and command centre (2026-12-12)
 See [owner vision and team handover](PC-DOCTOR-PRODUCT-VISION-2026-12-12.md). Consolidates today's requirements, Mansion Philosophy, original Green Helper conversation-first interface and coordinated diagnostic engines. Work builds, Dot independently verifies. Demonstration only; real integration and release pending. Owner forwards team messages.
+
+## PC-088 — Smart Memory and Computer Health DNA
+See [Smart Memory requirements](SMART-MEMORY-AND-COMPUTER-HEALTH-DNA.md): consent-based local-first case history, recurring problem recognition, ongoing case resumption, evidence-linked recall, profile isolation, customer-controlled retention/export/deletion and optional sync. Never store customer records in GitHub or repeat repairs without fresh evidence and approval. Recorded; implementation and independent verification pending.
