@@ -498,3 +498,6 @@ Applies to BM522 Exam Preparation, Mr. PC Doctor and future Executive Board/soft
 
 ## Shared product policy — 2026-12-12
 Canonical [shared philosophy](SHARED-PRODUCT-PHILOSOPHY.md), [BM522 learning and responsibility](BM522-USER-RESPONSIBILITY-AND-LEARNING.md), and [PC Doctor safe usage](USER-RESPONSIBILITY-AND-SAFE-USAGE.md). Reuse bidirectionally with domain-specific safeguards; implementation and verification pending. No deployment changes.
+
+## PC-087 — Integrated product vision and command centre (2026-12-12)
+See [owner vision and team handover](PC-DOCTOR-PRODUCT-VISION-2026-12-12.md). Consolidates today's requirements, Mansion Philosophy, original Green Helper conversation-first interface and coordinated diagnostic engines. Work builds, Dot independently verifies. Demonstration only; real integration and release pending. Owner forwards team messages.
