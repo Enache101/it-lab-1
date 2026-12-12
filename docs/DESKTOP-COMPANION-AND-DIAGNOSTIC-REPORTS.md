@@ -13,3 +13,6 @@ See [friendly experience requirements](FRIENDLY-EXPERIENCE-AND-PROGRESSIVE-DISCL
 
 ## PC-084 — Conversation-first adaptive assistance
 See [friendly experience requirements](FRIENDLY-EXPERIENCE-AND-PROGRESSIVE-DISCLOSURE.md): Green Helper first, quick/guided/visual/technical preferences independent of skill, accessible media, minimal interaction and approved automation for busy users. Recorded; implementation and verification pending.
+
+## PC-088 — Smart Memory and Computer Health DNA
+See [Smart Memory requirements](SMART-MEMORY-AND-COMPUTER-HEALTH-DNA.md): consent-based local-first case history, recurring problem recognition, ongoing case resumption, evidence-linked recall, profile isolation, customer-controlled retention/export/deletion and optional sync. Never store customer records in GitHub or repeat repairs without fresh evidence and approval. Recorded; implementation and independent verification pending.
