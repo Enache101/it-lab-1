@@ -568,3 +568,6 @@ See [Permission Manager](PERMISSIONS-CLEANUP-AND-FILE-ORGANISER.md). Investigate
 
 ## PC-083 — Friendly experience and progressive disclosure
 See [friendly experience requirements](FRIENDLY-EXPERIENCE-AND-PROGRESSIVE-DISCLOSURE.md): simple first-time experience, optional advanced controls, accessible visual explanations and beginner/professional PDF views. Reuse appropriate principles across apps. Recorded; implementation and independent tests pending.
+
+## PC-084 — Conversation-first adaptive assistance
+See [friendly experience requirements](FRIENDLY-EXPERIENCE-AND-PROGRESSIVE-DISCLOSURE.md): Green Helper first, quick/guided/visual/technical preferences independent of skill, accessible media, minimal interaction and approved automation for busy users. Recorded; implementation and verification pending.
