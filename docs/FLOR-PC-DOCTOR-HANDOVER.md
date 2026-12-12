@@ -559,3 +559,6 @@ See [Desktop Companion and Diagnostic Reports](DESKTOP-COMPANION-AND-DIAGNOSTIC-
 
 ## PC-078–080 — Permission Manager, Cleanup Crew and File Organiser
 See [canonical requirements](PERMISSIONS-CLEANUP-AND-FILE-ORGANISER.md): authorised restriction preflight before substantive diagnostics, scoped access, duplicate and cleanup review, reversible organisation and privacy-minimised PDF audit reports. Recorded; implementation and independent tests pending.
+
+## PC-081 — Administrator and user account audit
+See [Permission Manager requirements](PERMISSIONS-CLEANUP-AND-FILE-ORGANISER.md). Identify multiple administrators and dependencies, distinguish legitimate accounts, prevent lockout, require explicit approval for any changes and report evidence. Recorded; implementation and tests pending.
