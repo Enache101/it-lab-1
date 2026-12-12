@@ -13,3 +13,6 @@ Review register, existing source and approved assets before editing. Review conv
 Test actual releases, conversation-first UX, accessibility without questionnaires, genuine diagnostic evidence, permission and repair approval, script safety, profile scope, file protection, PDF accuracy, offline and older-device performance, background/notification behavior, cancellation and rollback. Audit Development DNA and distinguish proposed, implemented, published and independently verified. Do not approve public automated repairs without evidence and owner approval.
 
 Status: owner direction recorded; prototype demonstration reported, real integration and release verification outstanding. Messages prepared for owner to forward, not sent directly.
+
+## PC-088 — Smart Memory and Computer Health DNA
+See [Smart Memory requirements](SMART-MEMORY-AND-COMPUTER-HEALTH-DNA.md): consent-based local-first case history, recurring problem recognition, ongoing case resumption, evidence-linked recall, profile isolation, customer-controlled retention/export/deletion and optional sync. Never store customer records in GitHub or repeat repairs without fresh evidence and approval. Recorded; implementation and independent verification pending.
