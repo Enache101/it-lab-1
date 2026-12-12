@@ -19,3 +19,6 @@ Work Development implements; Mr Idea Man designs; Mr Dot independently verifies.
 
 ## Cross-project learning reuse
 Adopt BM522 visual explanations, practice exercises, knowledge checks, feedback and progressive learning paths for PC Doctor; practice/simulation must be clearly distinguished from actual diagnostics. Shared baseline: [Shared product philosophy](SHARED-PRODUCT-PHILOSOPHY.md). Academic-specific policy: [BM522 learning](BM522-USER-RESPONSIBILITY-AND-LEARNING.md).
+
+## PC-074 — Smart Script Generator
+See [Smart Script Generator](SMART-SCRIPT-GENERATOR.md): dynamically assemble verified task-specific procedures, explicit approval, conditional execution, progress, logs, verification and notification. Requirements recorded; implementation and independent tests pending.
