@@ -346,3 +346,6 @@ See [canonical requirements](PERMISSIONS-CLEANUP-AND-FILE-ORGANISER.md): authori
 
 ## PC-081 — Administrator and user account audit
 See [Permission Manager requirements](PERMISSIONS-CLEANUP-AND-FILE-ORGANISER.md). Identify multiple administrators and dependencies, distinguish legitimate accounts, prevent lockout, require explicit approval for any changes and report evidence. Recorded; implementation and tests pending.
+
+## PC-082 — Cross-profile diagnostic and verification
+See [Permission Manager](PERMISSIONS-CLEANUP-AND-FILE-ORGANISER.md). Investigate recurrence across user accounts, distinguish machine-wide and profile-specific faults, verify each affected authorised profile and report untested scope. Recorded; implementation and tests pending.
