@@ -494,4 +494,4 @@ Applies to BM522 Exam Preparation, Mr. PC Doctor and future Executive Board/soft
 ## Search visibility and release checks
 
 - [BM522 Exam Preparation release 84 and SEO checklist](BM522-RELEASE-84.md)
-- [Mr. PC Doctor release and SEO checklist](https://github.com/Enache101/flor-the-pc-doctor/blob/main/docs/SEO-CHECKLIST.md)
+- [Mr. PC Doctor release and SEO checklist (private GitHub access required)](https://github.com/Enache101/flor-the-pc-doctor/blob/main/docs/SEO-CHECKLIST.md)
