@@ -547,3 +547,6 @@ Separate Advanced & Business Centre from general learning. Self-selected Beginne
 
 ## PC-072 — Affordable self-repair and continuous learning policy
 Canonical policy: [USER-RESPONSIBILITY-AND-SAFE-USAGE.md](USER-RESPONSIBILITY-AND-SAFE-USAGE.md). Owner directs affordable self-repair, learning during repair, continuous Find–Learn–Fix cycle with verification and safe escalation, and dedicated user responsibility file. Status: policy recorded; implementation/legal review/independent tests pending.
+
+## PC-074 — Smart Script Generator
+See [Smart Script Generator](SMART-SCRIPT-GENERATOR.md): dynamically assemble verified task-specific procedures, explicit approval, conditional execution, progress, logs, verification and notification. Requirements recorded; implementation and independent tests pending.
