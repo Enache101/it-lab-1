@@ -16,3 +16,6 @@ Separate centre for BIOS/UEFI, authorised business policies, accounts, networkin
 Offline packs, local search and guided troubleshooting without API key; explain when internet is needed for live prices, current repair providers and advisories. Versioned validated knowledge, source and review dates, model/OS applicability, stale warnings, incremental updates and rollback; preserve valid legacy guidance. New device companion from unboxing through retirement.
 ## Accountability
 Work Development implements; Mr Idea Man designs; Mr Dot independently verifies. Record decisions, code, tests and release evidence in Development DNA. Related requirements PC-040, PC-045, PC-049–051, PC-060–071. Status: policy draft recorded; implementation, legal review and verification pending.
+
+## Cross-project learning reuse
+Adopt BM522 visual explanations, practice exercises, knowledge checks, feedback and progressive learning paths for PC Doctor; practice/simulation must be clearly distinguished from actual diagnostics. Shared baseline: [Shared product philosophy](SHARED-PRODUCT-PHILOSOPHY.md). Academic-specific policy: [BM522 learning](BM522-USER-RESPONSIBILITY-AND-LEARNING.md).
