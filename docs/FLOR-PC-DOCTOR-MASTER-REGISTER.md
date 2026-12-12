@@ -349,3 +349,6 @@ See [Permission Manager requirements](PERMISSIONS-CLEANUP-AND-FILE-ORGANISER.md)
 
 ## PC-082 — Cross-profile diagnostic and verification
 See [Permission Manager](PERMISSIONS-CLEANUP-AND-FILE-ORGANISER.md). Investigate recurrence across user accounts, distinguish machine-wide and profile-specific faults, verify each affected authorised profile and report untested scope. Recorded; implementation and tests pending.
+
+## PC-083 — Friendly experience and progressive disclosure
+See [friendly experience requirements](FRIENDLY-EXPERIENCE-AND-PROGRESSIVE-DISCLOSURE.md): simple first-time experience, optional advanced controls, accessible visual explanations and beginner/professional PDF views. Reuse appropriate principles across apps. Recorded; implementation and independent tests pending.
