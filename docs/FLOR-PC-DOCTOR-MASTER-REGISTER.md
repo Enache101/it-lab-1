@@ -328,3 +328,6 @@ Separate Advanced & Business Centre from general learning. Self-selected Beginne
 
 ## PC-072 — Affordable self-repair and continuous learning policy
 Canonical policy: [USER-RESPONSIBILITY-AND-SAFE-USAGE.md](USER-RESPONSIBILITY-AND-SAFE-USAGE.md). Owner directs affordable self-repair, learning during repair, continuous Find–Learn–Fix cycle with verification and safe escalation, and dedicated user responsibility file. Status: policy recorded; implementation/legal review/independent tests pending.
+
+## PC-073 — Shared product philosophy and bidirectional learning reuse
+See [shared philosophy](SHARED-PRODUCT-PHILOSOPHY.md) and [BM522 learning policy](BM522-USER-RESPONSIBILITY-AND-LEARNING.md). Reuse visual learning, practice, feedback, accessibility, offline knowledge and freshness; preserve domain boundaries. Recorded, implementation pending.
