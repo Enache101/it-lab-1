@@ -511,3 +511,8 @@ See [owner vision and team handover](PC-DOCTOR-PRODUCT-VISION-2026-12-12.md). Co
 ### Legacy bookmark retest — 2026-12-13
 
 In cloud Chrome the original GitHub Pages bookmark redirected within GitHub Pages to `/it-lab-1/current/` and opened the old **IT Lab 1** homepage. The served marker remained **54**. The custom domain opened **BM522 Exam Preparation** and served **84**, with the Green Helper present and a QR download link visible. This confirms the release split at the old bookmark; the QR image itself and existing iPhone/Android installations and saved progress were not verified. No refresh guidance or Microsoft Store sign-off; no changes to either app or deployment.
+
+### Public QR verification — 2026-12-14
+
+- **Passed:** Decoded the QR displayed on the actual public v84 home page (`student-qr-v10.png`, 656 × 656) and the file obtained via its Download QR control (`IT-Lab-Student-QR-v10.png`, 900 × 856). Both encode `https://itlab.florinenache.com/`. In cloud Chrome the public home opened as BM522 Exam Preparation without a sign-in prompt; its served marker was 84.
+- **Still outstanding:** physical camera scan, including any printed/legacy QR, and in-place iPhone/Android upgrade preserving synthetic progress. The separate GitHub Pages release marker remains 54. No refresh recommendation, Store sign-off or change to the deployments.
